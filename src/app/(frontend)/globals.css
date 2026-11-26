@@ -2544,6 +2544,10 @@ button {
   background: #e3f1e8;
   color: #1f5a35;
 }
+.status[data-status="returnRequested"] {
+  background: #fbf0dc;
+  color: #7a5212;
+}
 .status[data-status="cancelled"],
 .status[data-status="refunded"] {
   background: #ececec;

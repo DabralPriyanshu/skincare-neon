@@ -7,6 +7,8 @@
  */
 
 /**
+ * Completed = shipped (the customer gets a “shipped” email and can ask for a return for 7 days). Refunded / Cancelled also email the customer. Refunds themselves are made in Stripe.
+ *
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "OrderStatus".
  */

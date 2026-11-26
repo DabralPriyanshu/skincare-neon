@@ -12,7 +12,7 @@ import { fmt, formatDate } from "@/i18n/format";
 import { getI18n } from "@/i18n/server";
 import { getCurrentUser, getPayloadClient } from "@/lib/payload";
 import { productImages } from "@/lib/product";
-import { returnDeadline, returnState } from "@/lib/returns";
+import { returnDeadline, returnState, shopperStatus } from "@/lib/returns";
 import type { Order } from "@/payload-types";
 
 import { ReturnRequest } from "./ReturnRequest";
@@ -81,8 +81,8 @@ export default async function OrderPage({ params, searchParams }: Props) {
       <section className="panel">
         <div className="panel__row">
           <h2 className="panel__title">{fmt(t.orders.number, { id: order.id })}</h2>
-          <span className="status" data-status={order.status}>
-            {statusLabel(t, order.status)}
+          <span className="status" data-status={shopperStatus(order)}>
+            {statusLabel(t, shopperStatus(order))}
           </span>
         </div>
         <p className="muted">{fmt(t.orders.placedOn, { date: formatDate(locale, order.createdAt) })}</p>
@@ -123,6 +123,7 @@ export default async function OrderPage({ params, searchParams }: Props) {
             <p className="muted">{fmt(t.orders.returns.requested, { date: formatDate(locale, order.returnRequestedAt) })}</p>
           )}
           {returns === "closed" && <p className="muted">{t.orders.returns.closed}</p>}
+          {returns === "refunded" && <p className="muted">{t.orders.returns.refunded}</p>}
         </section>
       )}
 

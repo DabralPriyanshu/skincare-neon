@@ -40,6 +40,23 @@ export const stampShippedAt: CollectionBeforeChangeHook<Order> = ({ data, origin
   return data;
 };
 
+/**
+ * The status shoppers see. A shipped order with a return request shows "Return requested" until the shop
+ * sets it to Refunded (or back to something else).
+ */
+export function shopperStatus(order: Pick<Order, "status" | "returnRequestedAt">): string {
+  if (order.status === "completed" && order.returnRequestedAt) return "returnRequested";
+  return order.status ?? "";
+}
+
+/** Clearer names for the order statuses in the admin; the stored values stay the same. */
+export const STATUS_LABELS: Record<string, string> = {
+  processing: "Processing (paid, to pack)",
+  completed: "Completed (shipped)",
+  cancelled: "Cancelled",
+  refunded: "Refunded",
+};
+
 /** The last moment a return can be requested, or null when the order hasn't shipped. */
 export function returnDeadline(order: Pick<Order, "status" | "shippedAt" | "updatedAt">): Date | null {
   if (order.status !== "completed") return null;
@@ -48,9 +65,11 @@ export function returnDeadline(order: Pick<Order, "status" | "shippedAt" | "upda
   return new Date(shipped.getTime() + RETURN_DAYS * 24 * 60 * 60 * 1000);
 }
 
-export type ReturnState = "open" | "requested" | "closed" | "none";
+export type ReturnState = "open" | "requested" | "refunded" | "closed" | "none";
 
 export function returnState(order: Pick<Order, "status" | "shippedAt" | "updatedAt" | "returnRequestedAt">, now = new Date()): ReturnState {
+  if (order.status === "refunded") return "refunded";
+  if (order.status === "cancelled") return "none";
   if (order.returnRequestedAt) return "requested";
   const deadline = returnDeadline(order);
   if (!deadline) return "none";

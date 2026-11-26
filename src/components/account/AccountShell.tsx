@@ -6,6 +6,7 @@ import { checkRole } from "@/access";
 import { getI18n } from "@/i18n/server";
 import { formatCHF } from "@/lib/currency";
 import { getCurrentUser } from "@/lib/payload";
+import { shopperStatus } from "@/lib/returns";
 import type { Order } from "@/payload-types";
 
 export async function AccountShell({ current, title, children }: { current: string; title: string; children: React.ReactNode }) {
@@ -51,8 +52,8 @@ export async function OrderRow({ order }: { order: Order }) {
       <span className="order-row__id">{fmt(t.orders.number, { id: order.id })}</span>
       <span className="muted">{formatDate(locale, order.createdAt)}</span>
       <span className="muted">{plural(locale, count, t.orders.items)}</span>
-      <span className="status" data-status={order.status}>
-        {statusLabel(t, order.status)}
+      <span className="status" data-status={shopperStatus(order)}>
+        {statusLabel(t, shopperStatus(order))}
       </span>
       <span className="price">{formatCHF(order.amount)}</span>
     </Link>

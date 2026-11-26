@@ -34,7 +34,7 @@ import { currenciesConfig } from "@/lib/currency";
 import { sendOrderEmails } from "@/lib/emails";
 import { keepErrorDetails } from "@/lib/errorResponse";
 import { resilientPg } from "@/lib/pg";
-import { returnFields, stampShippedAt } from "@/lib/returns";
+import { returnFields, stampShippedAt, STATUS_LABELS } from "@/lib/returns";
 import { shopStripe } from "@/lib/stripe";
 import { migrations } from "@/migrations";
 
@@ -43,12 +43,26 @@ const env = process.env;
 
 const cloudinaryEnabled = Boolean(env.CLOUDINARY_CLOUD_NAME && env.CLOUDINARY_API_KEY && env.CLOUDINARY_API_SECRET);
 
+// Payload only accepts the login cookie on saves whose Origin exactly matches an allowed address. A trailing
+// slash in NEXT_PUBLIC_SERVER_URL, or opening the admin on one of Vercel's own addresses, would otherwise
+// make every save fail with "You are not allowed to perform this action".
+const https = (host?: string) => (host ? `https://${host}` : "");
+const serverURL = (env.NEXT_PUBLIC_SERVER_URL || https(env.VERCEL_PROJECT_PRODUCTION_URL)).trim().replace(/\/+$/, "");
+const allowedOrigins = [
+  ...new Set(
+    [serverURL, https(env.VERCEL_PROJECT_PRODUCTION_URL), https(env.VERCEL_BRANCH_URL), https(env.VERCEL_URL)].filter(Boolean),
+  ),
+];
+
 export default buildConfig({
-  serverURL: env.NEXT_PUBLIC_SERVER_URL || "",
+  serverURL,
+  csrf: allowedOrigins,
+  cors: allowedOrigins,
   admin: {
     user: Users.slug,
     meta: { titleSuffix: ` · ${BRAND} admin` },
     importMap: { baseDir: path.resolve(dirname) },
+    components: { beforeNavLinks: ["/components/admin/ViewSiteLink#ViewSiteLink"] },
   },
   // Admin screens in the editor's own language (picked from their browser, changeable under Account).
   i18n: { supportedLanguages: { en, de, fr, it }, fallbackLanguage: "en" },
@@ -105,14 +119,32 @@ export default buildConfig({
       orders: {
         ordersCollectionOverride: ({ defaultCollection }) => ({
           ...defaultCollection,
-          admin: { ...defaultCollection.admin, group: "Orders" },
+          admin: {
+            ...defaultCollection.admin,
+            group: "Orders",
+            defaultColumns: ["id", "customer", "amount", "status", "returnRequestedAt", "createdAt"],
+          },
           hooks: {
             ...defaultCollection.hooks,
             beforeChange: [...(defaultCollection.hooks?.beforeChange ?? []), stampShippedAt],
             afterChange: [...(defaultCollection.hooks?.afterChange ?? []), sendOrderEmails],
           },
           fields: [
-            ...defaultCollection.fields,
+            ...defaultCollection.fields.map((field) =>
+              field.type === "select" && field.name === "status"
+                ? {
+                    ...field,
+                    options: field.options.map((o) =>
+                      typeof o === "string" ? { label: STATUS_LABELS[o] ?? o, value: o } : { ...o, label: STATUS_LABELS[o.value] ?? o.label },
+                    ),
+                    admin: {
+                      ...field.admin,
+                      description:
+                        "Completed = shipped (the customer gets a “shipped” email and can ask for a return for 7 days). Refunded / Cancelled also email the customer. Refunds themselves are made in Stripe.",
+                    },
+                  }
+                : field,
+            ),
             {
               // Lets guests open their own order page from the confirmation link without an account.
               name: "accessToken",

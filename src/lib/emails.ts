@@ -8,7 +8,7 @@ import { BRAND } from "./brand";
 import { formatCHF } from "./currency";
 import { shippingFor } from "./shipping";
 
-const site = () => process.env.NEXT_PUBLIC_SERVER_URL || "http://localhost:3000";
+const site = () => (process.env.NEXT_PUBLIC_SERVER_URL || "http://localhost:3000").trim().replace(/\/+$/, "");
 const escape = (s: unknown) => String(s ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 
 const TEXT = {
@@ -41,6 +41,10 @@ const TEXT = {
     returnSubject: "Return request for order #{id} received",
     returnIntro: "We’ve received your return request. We’ll email you with the next steps, usually within 1–2 working days.",
     returnReason: "Your reason",
+    refundedSubject: "Refund for order #{id}",
+    refunded: "We’ve refunded your order to the payment method you used. Depending on your bank or card, it can take 5–10 working days to show.",
+    cancelledSubject: "Order #{id} cancelled",
+    cancelled: "Your order has been cancelled. If you were charged, the money goes back to the payment method you used. Questions? Just reply to this email.",
     perks: "Saved addresses · faster checkout · all your orders in one place",
     picks: "Most-loved formulas",
     shopAll: "Shop all products",
@@ -79,6 +83,10 @@ const TEXT = {
     returnSubject: "Rücksendeanfrage für Bestellung #{id} erhalten",
     returnIntro: "Wir haben deine Rücksendeanfrage erhalten. Wir melden uns per E-Mail mit den nächsten Schritten, meist innerhalb von 1–2 Werktagen.",
     returnReason: "Dein Grund",
+    refundedSubject: "Rückerstattung für Bestellung #{id}",
+    refunded: "Wir haben den Betrag auf dein ursprüngliches Zahlungsmittel zurückerstattet. Je nach Bank oder Karte kann es 5–10 Werktage dauern, bis er sichtbar ist.",
+    cancelledSubject: "Bestellung #{id} storniert",
+    cancelled: "Deine Bestellung wurde storniert. Falls du schon belastet wurdest, geht das Geld auf dein ursprüngliches Zahlungsmittel zurück. Fragen? Antworte einfach auf diese E-Mail.",
     perks: "Gespeicherte Adressen · schnellerer Checkout · alle Bestellungen an einem Ort",
     picks: "Unsere Lieblinge",
     shopAll: "Alle Produkte ansehen",
@@ -117,6 +125,10 @@ const TEXT = {
     returnSubject: "Demande de retour pour la commande n° {id} reçue",
     returnIntro: "Nous avons bien reçu votre demande de retour. Nous vous écrirons avec les prochaines étapes, généralement sous 1 à 2 jours ouvrés.",
     returnReason: "Votre motif",
+    refundedSubject: "Remboursement de la commande n° {id}",
+    refunded: "Nous avons remboursé votre commande sur le moyen de paiement utilisé. Selon votre banque ou carte, cela peut prendre 5 à 10 jours ouvrés.",
+    cancelledSubject: "Commande n° {id} annulée",
+    cancelled: "Votre commande a été annulée. Si vous avez été débité, le montant sera remboursé sur le moyen de paiement utilisé. Une question ? Répondez simplement à cet e-mail.",
     perks: "Adresses enregistrées · commande plus rapide · toutes vos commandes au même endroit",
     picks: "Nos incontournables",
     shopAll: "Voir tous les produits",
@@ -445,11 +457,15 @@ export async function sendReturnEmails(payload: Payload, order: Order, reason: s
   }
 }
 
-/** Order confirmation + shop alert when an order is created; a "shipped" email when it is set to Completed. */
+/**
+ * Order confirmation + shop alert when an order is created; then one email to the shopper each time an admin
+ * moves the order to Completed (shipped), Refunded or Cancelled.
+ */
 export const sendOrderEmails: CollectionAfterChangeHook<Order> = async ({ doc, previousDoc, operation, req }) => {
   const created = operation === "create";
-  const shipped = operation === "update" && doc.status === "completed" && previousDoc?.status !== "completed";
-  if (!created && !shipped) return doc;
+  const changedTo = (status: NonNullable<Order["status"]>) => operation === "update" && doc.status === status && previousDoc?.status !== status;
+  const update = changedTo("completed") ? "shipped" : changedTo("refunded") ? "refunded" : changedTo("cancelled") ? "cancelled" : null;
+  if (!created && !update) return doc;
 
   const { payload } = req;
   // "Shipped" is triggered by an admin, whose own language says nothing about the shopper's.
@@ -465,7 +481,9 @@ export const sendOrderEmails: CollectionAfterChangeHook<Order> = async ({ doc, p
 
     const jobs: Promise<unknown>[] = [];
     if (to) {
-      const subject = fill(created ? t.orderSubject : t.shippedSubject, { id: order.id });
+      const kind = created ? "order" : update!;
+      const subject = fill(t[`${kind}Subject`], { id: order.id });
+      const next = created ? "created" : update === "shipped" ? "shipped" : undefined;
       jobs.push(
         payload.sendEmail({
           to,
@@ -473,7 +491,7 @@ export const sendOrderEmails: CollectionAfterChangeHook<Order> = async ({ doc, p
           html: layout({
             locale,
             title: subject,
-            body: orderBody(order, locale, created ? t.order : t.shipped, { payment, next: created ? "created" : "shipped" }),
+            body: orderBody(order, locale, t[kind], { payment, next }),
             button: { label: t.orderButton, href },
           }),
         }),
