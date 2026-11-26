@@ -10,6 +10,7 @@ import type { Product } from "@/payload-types";
 
 import { AddToBag } from "./AddToBag";
 import { Price } from "./Price";
+import { WishlistButton } from "./WishlistButton";
 
 export function ProductBuy({ product }: { product: Product }) {
   const { t } = useI18n();
@@ -69,6 +70,7 @@ export function ProductBuy({ product }: { product: Product }) {
         openBag
         disabled={variants.length > 0 && !variant}
       />
+      <WishlistButton className="heart-wide" productId={product.id} name={product.title} withLabel />
     </div>
   );
 }

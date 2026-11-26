@@ -12,8 +12,9 @@ import { bagCount, bagLines } from "@/lib/cart";
 import { BRAND } from "@/lib/brand";
 import { useAuth } from "@/providers/Auth";
 import { useBagUI } from "@/providers/BagUI";
+import { useWishlist } from "@/providers/Wishlist";
 
-import { BagIcon, CloseIcon, MenuIcon, SearchIcon, UserIcon } from "./Icons";
+import { BagIcon, CloseIcon, HeartIcon, MenuIcon, SearchIcon, UserIcon } from "./Icons";
 import { LanguageSelect, LanguageSwitch } from "./LanguageSelect";
 
 type NavItem = { label: string; href: string };
@@ -48,7 +49,7 @@ export function Header() {
     { label: t.site.about, href: "/about" },
     { label: t.site.contact, href: "/contact" },
   ];
-  const MOBILE: NavItem[] = [...LEFT, ...RIGHT, { label: t.header.myOrders, href: "/orders" }];
+  const MOBILE: NavItem[] = [...LEFT, ...RIGHT, { label: t.wishlist.title, href: "/wishlist" }, { label: t.header.myOrders, href: "/orders" }];
 
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -58,6 +59,7 @@ export function Header() {
   const { user } = useAuth();
   const { setOpen: setBagOpen, bump } = useBagUI();
   const count = bagCount(bagLines(cart));
+  const liked = useWishlist().ids.length;
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -114,6 +116,14 @@ export function Header() {
           </span>
           <Link className="icon-btn" href="/shop?focus=search" aria-label={t.header.search}>
             <SearchIcon />
+          </Link>
+          <Link className="icon-btn header__wish" href="/wishlist" aria-label={plural(locale, liked, t.wishlist.headerLabel)}>
+            <HeartIcon />
+            {liked > 0 && (
+              <span className="bag__count" aria-hidden="true">
+                {liked}
+              </span>
+            )}
           </Link>
           <Link className="icon-btn header__account" href={user ? "/account" : "/login"} aria-label={user ? t.header.account : t.header.login}>
             <UserIcon />

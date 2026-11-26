@@ -51,8 +51,8 @@ export const LeafIcon = () => (
 export const ShieldIcon = () => (
   <Svg><path d="M12 3.5 5 6v5.5c0 4.4 2.9 7.6 7 9 4.1-1.4 7-4.6 7-9V6z" /><path d="m9 12 2.2 2.2L15.5 10" /></Svg>
 );
-export const HeartIcon = () => (
-  <Svg><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z" /></Svg>
+export const HeartIcon = ({ filled = false }: { filled?: boolean }) => (
+  <Svg fill={filled ? "currentColor" : "none"}><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z" /></Svg>
 );
 export const DropIcon = () => (
   <Svg><path d="M12 3.5s6 6.2 6 10.3a6 6 0 0 1-12 0C6 9.700 12 3.500 12 3.500z" /></Svg>

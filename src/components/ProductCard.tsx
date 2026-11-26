@@ -12,6 +12,7 @@ import type { Product } from "@/payload-types";
 import { AddToBag } from "./AddToBag";
 import { Korean } from "./Korean";
 import { Price } from "./Price";
+import { WishlistButton } from "./WishlistButton";
 
 type Props = { product: Product; sizes?: string; priority?: boolean };
 
@@ -47,6 +48,7 @@ export function ProductCard({ product, sizes = "(min-width: 1100px) 25vw, (min-w
           {badge ? <span className="seal">{badge}</span> : null}
           {stock <= 0 ? <span className="seal seal--muted">{t.product.soldOut}</span> : null}
         </div>
+        <WishlistButton productId={product.id} name={product.title} />
         {product.enableVariants ? (
           <Link href={href} className="btn btn--primary pcard__quick">
             {t.product.chooseOptions}

@@ -10,6 +10,7 @@ import { currenciesConfig } from "@/lib/currency";
 
 import { AuthProvider } from "./Auth";
 import { BagUIProvider } from "./BagUI";
+import { WishlistProvider } from "./Wishlist";
 
 type Props = { locale: Locale; messages: Messages; children: React.ReactNode };
 
@@ -38,7 +39,9 @@ export function Providers({ locale, messages, children }: Props) {
         paymentMethods={[stripeAdapterClient({ publishableKey: process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY || "" })]}
       >
         <AuthProvider>
-          <BagUIProvider>{children}</BagUIProvider>
+          <BagUIProvider>
+            <WishlistProvider>{children}</WishlistProvider>
+          </BagUIProvider>
         </AuthProvider>
       </EcommerceProvider>
     </I18nProvider>

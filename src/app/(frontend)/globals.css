@@ -402,6 +402,7 @@ button {
   }
   .header__tools .nav-desk {
     margin-inline-end: auto;
+    padding-inline-end: clamp(8px, 1.2vw, 20px);
   }
   .nav-desk ul {
     display: flex;
@@ -1823,6 +1824,129 @@ button {
 }
 .pcard__tags .seal {
   position: static;
+}
+
+/* ───────────── Wishlist ───────────── */
+/* Leave room for the heart in the photo's top-right corner. */
+.pcard__tags {
+  right: 60px;
+}
+.heart {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--ink);
+  cursor: pointer;
+  transition: color 180ms var(--ease-out), border-color 180ms var(--ease-out), transform 320ms var(--ease-spring);
+}
+.pcard__art .heart svg {
+  width: 20px;
+  height: 20px;
+}
+.heart:hover {
+  color: var(--rose);
+  border-color: var(--pink-300);
+}
+.heart:active {
+  transform: scale(0.9);
+}
+.heart:focus-visible,
+.heart-wide:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.heart[data-liked="true"],
+.heart-wide[data-liked="true"] svg {
+  color: var(--rose);
+}
+.heart[data-liked="true"] svg,
+.heart-wide[data-liked="true"] svg {
+  animation: heart-pop 420ms var(--ease-spring);
+}
+@keyframes heart-pop {
+  40% {
+    transform: scale(1.25);
+  }
+}
+.heart-wide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px 16px;
+  border: 1px solid var(--pink-300);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 180ms var(--ease-out), border-color 180ms var(--ease-out);
+}
+.heart-wide:hover {
+  background: var(--pink-50);
+  border-color: var(--gold);
+}
+.header__wish {
+  display: none;
+}
+@media (min-width: 900px) {
+  .header__wish {
+    display: inline-grid;
+  }
+}
+.wish-empty {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  max-width: 420px;
+  margin: 24px auto 0;
+  padding: 48px 24px;
+  text-align: center;
+  background: var(--paper);
+  border: 1px solid var(--pink-200);
+  border-radius: var(--r-lg);
+}
+.wish-empty__icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--pink-50);
+  color: var(--rose);
+}
+.wish-empty__title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+.wish-empty .btn {
+  margin-top: 8px;
+}
+.wish-note {
+  margin-top: 24px;
+  text-align: center;
+}
+@media (prefers-reduced-motion: reduce) {
+  .heart[data-liked="true"] svg,
+  .heart-wide[data-liked="true"] svg {
+    animation: none;
+  }
 }
 .seal--sale {
   background: var(--rose);
