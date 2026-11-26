@@ -180,7 +180,7 @@ export const en = {
   shop: {
     title: "Shop all",
     description: "Every formula in the range.",
-    count: { one: "{n} formula", other: "{n} formulas" },
+    count: { one: "{n} product", other: "{n} products" },
     matching: "matching “{q}”",
     searchLabel: "Search products",
     placeholder: "Search serums, sun care, centella…",
