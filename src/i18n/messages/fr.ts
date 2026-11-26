@@ -42,6 +42,8 @@ export const fr: Messages = {
     shop: "Voir tous les produits",
     routine: "Composer ma routine",
     imageAlt: "Flacons de soin coréens, un cushion et un pot de crème sur un plateau en marbre avec une orchidée",
+    pauseVideo: "Mettre la vidéo en pause",
+    playVideo: "Lire la vidéo",
   },
   trust: {
     label: "Nos engagements",

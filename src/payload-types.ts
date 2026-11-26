@@ -1099,6 +1099,24 @@ export interface Home {
       }[]
     | null;
   /**
+   * Shown as a slowly moving strip on the homepage. Use real reviews from customers (with their permission); while this list is empty, sample reviews are shown.
+   */
+  reviews?:
+    | {
+        /**
+         * e.g. “Laura M.”
+         */
+        name: string;
+        rating: number;
+        /**
+         * e.g. “Sensitive skin · Zürich”
+         */
+        detail?: string | null;
+        quote: string;
+        id?: string | null;
+      }[]
+    | null;
+  /**
    * Sets are ordinary products (with their own stock). Pick up to two.
    */
   sets?: (number | Product)[] | null;
@@ -1130,6 +1148,15 @@ export interface HomeSelect<T extends boolean = true> {
         korean?: T;
         product?: T;
         note?: T;
+        id?: T;
+      };
+  reviews?:
+    | T
+    | {
+        name?: T;
+        rating?: T;
+        detail?: T;
+        quote?: T;
         id?: T;
       };
   sets?: T;

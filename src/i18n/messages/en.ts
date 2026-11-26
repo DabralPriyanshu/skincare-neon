@@ -43,6 +43,8 @@ export const en = {
     shop: "Shop all products",
     routine: "Build your routine",
     imageAlt: "Korean skincare bottles, a cushion compact and a cream jar on a marble tray with an orchid",
+    pauseVideo: "Pause background video",
+    playVideo: "Play background video",
   },
   trust: {
     label: "Our standards",

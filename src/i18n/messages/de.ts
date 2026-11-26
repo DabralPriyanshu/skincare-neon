@@ -42,6 +42,8 @@ export const de: Messages = {
     shop: "Alle Produkte ansehen",
     routine: "Routine zusammenstellen",
     imageAlt: "Koreanische Pflegeflaschen, ein Cushion und ein Cremetiegel auf einem Marmortablett mit Orchidee",
+    pauseVideo: "Hintergrundvideo anhalten",
+    playVideo: "Hintergrundvideo abspielen",
   },
   trust: {
     label: "Unsere Standards",

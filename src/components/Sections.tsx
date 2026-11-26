@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import type { CSSProperties } from "react";
 
 import { INGREDIENTS, REVIEWS } from "@/data/sample-content";
 import { fmt, plural } from "@/i18n/format";
@@ -281,27 +282,47 @@ function Stars({ n, label }: { n: number; label: string }) {
   );
 }
 
-function ReviewCard({ index, lead, t }: { index: number; lead?: boolean; t: Messages }) {
-  const r = REVIEWS[index];
-  const text = t.reviews.items[index] ?? { quote: r.quote, skin: r.skin };
+export type ReviewItem = { name: string; rating: number; quote: string; detail?: string | null };
+
+function ReviewCard({ review, t }: { review: ReviewItem; t: Messages }) {
   return (
-    <figure className={lead ? "review review--lead" : "review"}>
-      <blockquote>&ldquo;{text.quote}&rdquo;</blockquote>
-      <figcaption>
-        <Stars n={r.stars} label={t.reviews.stars} />
-        <span className="review__who">
-          {r.name} <span>· {fmt(t.reviews.skin, { skin: text.skin })}</span>
+    <figure className="rv">
+      <Stars n={review.rating} label={t.reviews.stars} />
+      <blockquote className="rv__quote">&ldquo;{review.quote}&rdquo;</blockquote>
+      <figcaption className="rv__who">
+        <span className="rv__avatar" aria-hidden="true">
+          {review.name.trim().charAt(0)}
+        </span>
+        <span>
+          <span className="rv__name">{review.name}</span>
+          {review.detail && <span className="rv__detail">{review.detail}</span>}
         </span>
       </figcaption>
     </figure>
   );
 }
 
-export async function Reviews() {
+/** Sample reviews from the original template, shown only until the shop adds its own in the admin. */
+function sampleReviews(t: Messages): ReviewItem[] {
+  return REVIEWS.map((r, i) => {
+    const text = t.reviews.items[i] ?? { quote: r.quote, skin: r.skin };
+    return { name: r.name, rating: r.stars, quote: text.quote, detail: fmt(t.reviews.skin, { skin: text.skin }) };
+  });
+}
+
+/**
+ * Reviews drifting slowly left to right in an endless strip (paused on hover or keyboard focus, still for
+ * people who prefer less motion). The list is repeated so the loop never shows a gap.
+ */
+export async function Reviews({ reviews }: { reviews: ReviewItem[] }) {
   const { t } = await getI18n();
+  const items = reviews.length ? reviews : sampleReviews(t);
+  if (!items.length) return null;
+  // Enough copies to fill wide screens; the animation moves exactly one half of the track.
+  const half = Array.from({ length: Math.max(2, Math.ceil(8 / items.length)) }, () => items).flat();
   return (
-    <section className="section" id="reviews" aria-labelledby="rev-title">
-      <div className="section__head">
+    <section className="section reviews-band" id="reviews" aria-labelledby="rev-title">
+      <div className="section__head section__head--center">
         <div>
           <Korean className="ko--section">{SECTION_KO.reviews}</Korean>
           <h2 id="rev-title" className="section__title">
@@ -309,13 +330,15 @@ export async function Reviews() {
           </h2>
         </div>
       </div>
-      <div className="reviews">
-        <ReviewCard index={0} lead t={t} />
-        <div className="reviews__side">
-          {REVIEWS.slice(1).map((r, i) => (
-            <ReviewCard key={r.name} index={i + 1} t={t} />
+      <div className="marquee" style={{ "--marquee-s": `${half.length * 9}s` } as CSSProperties}>
+        <ul className="marquee__track" role="list">
+          {[...half, ...half].map((r, i) => (
+            // Screen readers hear each review once; the repeats are only there to keep the strip moving.
+            <li key={i} aria-hidden={i >= items.length || undefined}>
+              <ReviewCard review={r} t={t} />
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
     </section>
   );

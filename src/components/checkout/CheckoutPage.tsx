@@ -258,7 +258,7 @@ export function CheckoutPage() {
                 clientSecret: payment.clientSecret,
                 locale,
                 // The card form lives in Stripe's frame, so it loads the shop's font itself.
-                fonts: [{ cssSrc: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" }],
+                fonts: [{ cssSrc: "https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;600&display=swap" }],
                 appearance: {
                   theme: "stripe",
                   variables: {
@@ -266,7 +266,7 @@ export function CheckoutPage() {
                     colorText: "#1c1c1c",
                     colorDanger: "#b32e5c",
                     borderRadius: "12px",
-                    fontFamily: "Inter, system-ui, sans-serif",
+                    fontFamily: "'Red Hat Display', system-ui, sans-serif",
                     spacingUnit: "4px",
                   },
                 },

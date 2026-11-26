@@ -52,6 +52,28 @@ export const Home: GlobalConfig = {
       ],
     },
     {
+      name: "reviews",
+      type: "array",
+      label: "Customer reviews",
+      labels: { singular: "Review", plural: "Reviews" },
+      admin: {
+        description:
+          "Shown as a slowly moving strip on the homepage. Use real reviews from customers (with their permission); while this list is empty, sample reviews are shown.",
+        initCollapsed: true,
+      },
+      fields: [
+        {
+          type: "row",
+          fields: [
+            { name: "name", type: "text", required: true, admin: { width: "50%", description: "e.g. “Laura M.”" } },
+            { name: "rating", type: "number", min: 1, max: 5, defaultValue: 5, required: true, admin: { width: "20%" } },
+            { name: "detail", type: "text", localized: true, admin: { width: "30%", description: "e.g. “Sensitive skin · Zürich”" } },
+          ],
+        },
+        { name: "quote", type: "textarea", required: true, localized: true },
+      ],
+    },
+    {
       name: "sets",
       type: "relationship",
       relationTo: "products",

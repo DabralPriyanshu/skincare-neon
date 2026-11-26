@@ -7,7 +7,7 @@
   /* Header height; the homepage hero slides under it. Larger on desktop (see Header). */
   --header-h: 78px;
   --ink: #1c1c1c;
-  --ink-2: #5e5852;
+  --ink-2: #4a433d;
   --line: rgba(28, 28, 28, 0.12);
   --pink-50: #f7f2eb;
   --pink-100: #f1e8dc;
@@ -20,7 +20,7 @@
   --gold-soft: #e8c8a0;
   --star: #8a6244;
 
-  --font-body: var(--font-sans), "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-body: var(--font-sans), "Red Hat Display", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-display: var(--font-display-face), "Cormorant Garamond", Georgia, serif;
   --font-hangul: var(--font-ko), "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
 
@@ -3478,18 +3478,42 @@ h2,
    Every product card has the same height and the same rows whatever the product data: brand, category
    and name/description are clipped to a fixed number of lines, and every photo sits in the same frame. */
 
-/* Type: Inter carries the body; medium weights instead of bold keep it light, as on the client's site. */
+/* Type: Red Hat Display carries the body. A touch heavier than regular so it reads clearly on any screen. */
 body {
-  font-weight: 400;
-  letter-spacing: -0.003em;
+  font-weight: 450;
+  letter-spacing: 0;
 }
 .btn,
 .btn--lg {
   font-size: 0.8125rem;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0.1em;
 }
 .price {
+  font-weight: 600;
+}
+.nav-desk a,
+.langswitch__btn,
+.trust__list li,
+.pcard__brand,
+.pdp__brand,
+.pcard__cat,
+.cat__count,
+.perks li {
+  font-weight: 600;
+}
+.nav-desk a,
+.nav a {
+  color: var(--ink);
+}
+.pcard__name {
+  font-weight: 600;
+}
+.hero__lede,
+.section__intro,
+.pcard__meta,
+.pdp__desc,
+.step__text p {
   font-weight: 500;
 }
 
@@ -3663,6 +3687,242 @@ body {
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--ink-2);
+}
+
+/* ───────────── Hero: skincare film behind a cream veil, headline centred ───────────── */
+.hero--film {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: clamp(560px, 92svh, 900px);
+  padding: calc(var(--header-h) + 24px) var(--gutter) 64px;
+  overflow: hidden;
+  background: var(--pink-50) url("/videos/hero-poster.jpg") center / cover no-repeat;
+  text-align: center;
+}
+.hero__film {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 60% 40%;
+}
+/* Cream veil: keeps the brand's light look and the dark headline readable over any frame. */
+.hero__veil {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    radial-gradient(ellipse 60% 55% at 50% 52%, rgba(250, 247, 242, 0.88) 0%, rgba(250, 247, 242, 0.62) 60%, rgba(250, 247, 242, 0.35) 100%),
+    linear-gradient(180deg, rgba(250, 249, 246, 0.55) 0%, rgba(250, 249, 246, 0) 30%, rgba(250, 249, 246, 0) 75%, var(--ground) 100%);
+}
+.hero--film .hero__bubbles {
+  z-index: 1;
+}
+.hero--film .hero__inner {
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+}
+.hero--film .hero__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 46rem;
+}
+.hero--film .hero__title {
+  font-weight: 500;
+  max-width: 16ch;
+  margin-inline: auto;
+  text-wrap: balance;
+}
+.hero--film .hero__lede {
+  max-width: 40ch;
+  margin-inline: auto;
+  color: var(--ink);
+}
+.hero--film .hero__actions {
+  justify-content: center;
+}
+@media (max-width: 699px) {
+  .hero--film {
+    display: flex;
+    min-height: 86svh;
+    padding-top: calc(var(--header-h) + 16px);
+  }
+  .hero--film .hero__actions .btn {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+/* Pause / play for the background film. */
+.hero__filmbtn {
+  position: absolute;
+  right: var(--gutter);
+  bottom: 28px;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid rgba(138, 98, 68, 0.3);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.8);
+  color: var(--rose);
+  cursor: pointer;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  transition: background-color 180ms var(--ease-out);
+}
+.hero__filmbtn:hover {
+  background: #fff;
+}
+
+/* ───────────── Reviews: an endless strip drifting left to right ───────────── */
+.reviews-band {
+  max-width: none;
+  padding-inline: 0;
+  background: linear-gradient(180deg, var(--ground) 0%, var(--pink-50) 50%, var(--ground) 100%);
+}
+.reviews-band .section__head {
+  max-width: var(--max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+.marquee {
+  overflow: hidden;
+  padding-block: 8px 24px;
+  /* Cards fade in and out at the screen edges. */
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 8%, #000 92%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 8%, #000 92%, transparent 100%);
+}
+.marquee__track {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+  animation: marquee-ltr var(--marquee-s, 60s) linear infinite;
+}
+.marquee:hover .marquee__track,
+.marquee:focus-within .marquee__track {
+  animation-play-state: paused;
+}
+@keyframes marquee-ltr {
+  from {
+    transform: translateX(calc(-50% - 10px));
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+/* The strip keeps moving for everyone (the client asked for it); it pauses under the pointer or keyboard
+   focus, and runs slower for people whose device asks for less motion. */
+@media (prefers-reduced-motion: reduce) {
+  /* Must beat the site-wide "stop all animation" rule, which uses !important. */
+  .marquee__track {
+    animation-duration: calc(var(--marquee-s, 60s) * 1.6) !important;
+  }
+}
+.rv {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: clamp(280px, 30vw, 380px);
+  height: 100%;
+  margin: 0;
+  padding: 26px 26px 22px;
+  background: var(--paper);
+  border: 1px solid var(--pink-200);
+  border-radius: var(--r-lg);
+  box-shadow: 0 14px 28px -22px rgba(90, 64, 40, 0.45);
+}
+.rv .stars {
+  display: inline-flex;
+  gap: 2px;
+  color: var(--gold);
+}
+.rv__quote {
+  flex: 1;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  line-height: 1.4;
+  color: var(--ink);
+}
+.rv__who {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--pink-100);
+}
+.rv__avatar {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--pink-100);
+  color: var(--rose);
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+}
+.rv__name {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.rv__detail {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--ink-2);
+}
+
+/* Homepage routine: the product name gets the full width and the add button sits under it, so a long
+   button label (German "Hinzufügen") never squeezes the name into one word per line. */
+.step__product {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  grid-template-areas:
+    "art text"
+    "art add";
+  column-gap: 14px;
+  row-gap: 10px;
+  align-items: center;
+  padding: 14px;
+}
+.step__art {
+  grid-area: art;
+  position: relative;
+  width: 56px;
+  overflow: hidden;
+  background: #fff;
+}
+.step__art img {
+  object-fit: contain;
+}
+.step__product > div:nth-child(2) {
+  grid-area: text;
+}
+.step__pname {
+  display: -webkit-box;
+  overflow: hidden;
+  font-weight: 500;
+  line-height: 1.35;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+.step__add {
+  grid-area: add;
+  justify-self: start;
+  min-height: 36px;
+  padding: 0 14px;
+  font-size: 0.75rem;
 }
 
 /* Product page: three small promises under the buttons. */

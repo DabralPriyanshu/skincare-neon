@@ -1,9 +1,9 @@
 import { Carousel } from "@/components/Carousel";
 import { Hero } from "@/components/Hero";
 import {
-  BrandsStrip,
   CategoryTiles,
   Ingredients,
+  Reviews,
   Routine,
   Story,
   TrustStrip,
@@ -13,7 +13,6 @@ import {
 import { getI18n } from "@/i18n/server";
 import { SECTION_KO } from "@/lib/korean";
 import { getPayloadClient } from "@/lib/payload";
-import { brandsInShop } from "@/lib/brands";
 import { productImages } from "@/lib/product";
 import type { Category, Product } from "@/payload-types";
 
@@ -58,7 +57,7 @@ export default async function HomePage() {
     bestsellers = tagged.docs;
   }
 
-  const [newest, brands, categories, all] = await Promise.all([
+  const [newest, categories, all] = await Promise.all([
     payload.find({
       collection: "products",
       where: { _status: { equals: "published" } },
@@ -67,7 +66,6 @@ export default async function HomePage() {
       depth: 1,
       locale,
     }),
-    brandsInShop(locale),
     payload.find({ collection: "categories", limit: 50, depth: 0, locale }),
     payload.find({
       collection: "products",
@@ -100,9 +98,9 @@ export default async function HomePage() {
         more={{ href: "/shop?badge=bestseller", label: t.site.viewAll }}
       />
       <CategoryTiles tiles={tiles} />
-      <div className="band">
-        <BrandsStrip brands={brands.map(({ brand }) => brand)} />
-      </div>
+      <Reviews
+        reviews={(home.reviews ?? []).map((r) => ({ name: r.name, rating: r.rating, quote: r.quote, detail: r.detail }))}
+      />
       <Routine steps={steps} />
       <Ingredients />
       <Carousel id="new" korean={SECTION_KO.newest} title={t.home.newest} products={newest.docs} more={{ href: "/shop?sort=newest", label: t.site.viewAll }} />
