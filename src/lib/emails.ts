@@ -183,7 +183,7 @@ function footerHTML(locale: Locale) {
 }
 
 function layout({ locale, title, body, button, footer = true }: Layout) {
-  return `<!doctype html><html lang="${locale}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0;padding:24px 12px;background:#f7f2eb;font-family:'Google Sans',Arial,sans-serif;color:#111111;line-height:1.6">
+  return `<!doctype html><html lang="${locale}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0;padding:24px 12px;background:#f7f2eb;font-family:Inter,'Helvetica Neue',Arial,sans-serif;color:#111111;line-height:1.6">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border:${PINK_LINE};border-radius:24px">
 <tr><td style="padding:28px 32px 0;font-size:20px;font-weight:700"><a href="${escape(site())}" style="color:#111111;text-decoration:none">${escape(BRAND)}</a><span style="color:#8a6244;font-size:13px;font-weight:500;padding-left:10px" lang="ko">한국 스킨케어</span></td></tr>

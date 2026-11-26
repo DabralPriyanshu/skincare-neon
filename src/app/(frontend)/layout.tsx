@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Google_Sans, Noto_Sans_KR } from "next/font/google";
+import { Cormorant_Garamond, Inter, Noto_Sans_KR } from "next/font/google";
 
 import { AnnouncementBar } from "@/components/AnnouncementBar";
 import { CartDrawer } from "@/components/CartDrawer";
@@ -15,11 +15,11 @@ import { Providers } from "@/providers/Providers";
 
 import "./globals.css";
 
-const googleSans = Google_Sans({
+// Body text, as on the client's own site: a clean, even sans that stays crisp at small sizes on Windows too.
+const inter = Inter({
   variable: "--font-sans",
   subsets: ["latin", "latin-ext"],
   display: "swap",
-  adjustFontFallback: false, // Next has no metrics for Google Sans
 });
 
 // Headings, as on the client's own site.
@@ -31,7 +31,7 @@ const cormorant = Cormorant_Garamond({
   display: "swap",
 });
 
-// Hangul captions only; Google Sans has no Korean glyphs.
+// Hangul captions only; Inter has no Korean glyphs.
 const notoKR = Noto_Sans_KR({
   variable: "--font-ko",
   weight: ["400", "500"],
@@ -72,7 +72,7 @@ export default async function FrontendLayout({ children }: { children: React.Rea
   const t = messages[locale];
   const announcements = await getAnnouncements(locale);
   return (
-    <html lang={locale} className={`${googleSans.variable} ${cormorant.variable} ${notoKR.variable}`}>
+    <html lang={locale} className={`${inter.variable} ${cormorant.variable} ${notoKR.variable}`}>
       <body>
         <a className="skip" href="#main">
           {t.common.skip}

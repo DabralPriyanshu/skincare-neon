@@ -16,6 +16,9 @@ import { WishlistButton } from "./WishlistButton";
 
 type Props = { product: Product; sizes?: string; priority?: boolean };
 
+/** Keeps an empty row at full height (a plain space would collapse). */
+const EMPTY = " ";
+
 /**
  * The first photo shows by default; on hover (or keyboard focus) the second photo
  * crossfades in and the add button slides up, as on the reference store.
@@ -58,21 +61,24 @@ export function ProductCard({ product, sizes = "(min-width: 1100px) 25vw, (min-w
         )}
       </div>
       <div className="pcard__body">
-        {brand && <p className="pcard__brand">{brand.name}</p>}
-        {category && (
-          <p className="pcard__cat">
-            {category.title}
-            <Korean>{categoryKorean(category.slug)}</Korean>
-          </p>
-        )}
-        <h3 className="pcard__name">
+        {/* Every row is always there (empty when the product has no value) so all cards line up. */}
+        <p className="pcard__brand">{brand?.name ?? EMPTY}</p>
+        <p className="pcard__cat">
+          {category ? (
+            <>
+              {category.title}
+              <Korean>{categoryKorean(category.slug)}</Korean>
+            </>
+          ) : (
+            EMPTY
+          )}
+        </p>
+        <h3 className="pcard__name" title={product.title}>
           <Link href={href} className="pcard__link">
             {product.title}
           </Link>
         </h3>
-        {(product.tagline || product.size) && (
-          <p className="pcard__meta">{[product.tagline, product.size].filter(Boolean).join(" · ")}</p>
-        )}
+        <p className="pcard__meta">{[product.tagline, product.size].filter(Boolean).join(" · ") || EMPTY}</p>
         <div className="pcard__buy">
           <Price price={price} compareAt={compareAt} off={off} />
           {low && <span className="pcard__low">{fmt(t.product.stockLow, { n: stock })}</span>}
