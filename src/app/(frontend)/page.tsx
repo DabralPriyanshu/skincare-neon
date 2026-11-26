@@ -1,17 +1,45 @@
 import { Carousel } from "@/components/Carousel";
 import { Hero } from "@/components/Hero";
-import { BrandsStrip, Ingredients, Routine, Story, TrustStrip, type RoutineStep } from "@/components/Sections";
+import {
+  BrandsStrip,
+  CategoryTiles,
+  Ingredients,
+  Routine,
+  Story,
+  TrustStrip,
+  type CategoryTile,
+  type RoutineStep,
+} from "@/components/Sections";
 import { getI18n } from "@/i18n/server";
 import { SECTION_KO } from "@/lib/korean";
 import { getPayloadClient } from "@/lib/payload";
 import { brandsInShop } from "@/lib/brands";
-import type { Product } from "@/payload-types";
+import { productImages } from "@/lib/product";
+import type { Category, Product } from "@/payload-types";
 
 // Stock and prices change from the admin at any time, so the homepage is rendered per request.
 export const dynamic = "force-dynamic";
 
 const isProduct = (p: unknown): p is Product =>
   typeof p === "object" && p !== null && (p as Product)._status === "published";
+
+// Routine order: how a shopper would build their skincare, then the extras.
+const CATEGORY_ORDER = ["cleansers", "toners", "serums", "moisturisers", "suncare", "treatments", "eyes", "lips", "body", "hair", "sets"];
+
+/** One tile per category with products, pictured by its bestseller (or first product with a photo). */
+function categoryTiles(categories: Category[], products: Product[]): CategoryTile[] {
+  const rank = (slug: string) => (CATEGORY_ORDER.indexOf(slug) + 1 || 99);
+  return categories
+    .map((c) => {
+      const inCat = products.filter((p) => (p.categories ?? []).some((pc) => (typeof pc === "object" ? pc.id : pc) === c.id));
+      const pick = [...inCat].sort((a, b) => Number(b.badge === "bestseller") - Number(a.badge === "bestseller")).find((p) => productImages(p)[0]);
+      const img = pick ? productImages(pick)[0] : undefined;
+      return { slug: c.slug ?? "", title: c.title, count: inCat.length, image: img && { url: img.url, alt: img.alt } };
+    })
+    .filter((tile) => tile.count > 0 && tile.slug)
+    .sort((a, b) => rank(a.slug) - rank(b.slug))
+    .slice(0, 10);
+}
 
 export default async function HomePage() {
   const { locale, t } = await getI18n();
@@ -30,7 +58,7 @@ export default async function HomePage() {
     bestsellers = tagged.docs;
   }
 
-  const [newest, brands] = await Promise.all([
+  const [newest, brands, categories, all] = await Promise.all([
     payload.find({
       collection: "products",
       where: { _status: { equals: "published" } },
@@ -40,7 +68,17 @@ export default async function HomePage() {
       locale,
     }),
     brandsInShop(locale),
+    payload.find({ collection: "categories", limit: 50, depth: 0, locale }),
+    payload.find({
+      collection: "products",
+      where: { _status: { equals: "published" } },
+      pagination: false,
+      depth: 1,
+      locale,
+      select: { categories: true, gallery: true, badge: true },
+    }),
   ]);
+  const tiles = categoryTiles(categories.docs, all.docs as Product[]);
 
   const steps: RoutineStep[] = (home.routine ?? []).map((s) => ({
     title: s.title,
@@ -61,6 +99,7 @@ export default async function HomePage() {
         products={bestsellers}
         more={{ href: "/shop?badge=bestseller", label: t.site.viewAll }}
       />
+      <CategoryTiles tiles={tiles} />
       <div className="band">
         <BrandsStrip brands={brands.map(({ brand }) => brand)} />
       </div>

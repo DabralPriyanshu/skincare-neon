@@ -56,6 +56,9 @@ export const en = {
   home: {
     bestsellers: "Most-loved formulas",
     bestsellersIntro: "The ones people reorder.",
+    categoriesTitle: "Shop by category",
+    categoriesIntro: "Find the next step for your routine.",
+    categoryCount: { one: "{n} product", other: "{n} products" },
     newest: "New to the shelf",
   },
   carousel: {
@@ -145,6 +148,7 @@ export const en = {
     back: "All products",
     notFound: "Product not found",
     vat: "Incl. Swiss VAT · free shipping from CHF 80",
+    perks: ["Free shipping from CHF 80", "TWINT, card, Apple Pay", "7-day returns"],
     size: "Size",
     optionSoldOut: "(sold out)",
     stockOut: "Sold out. Check back soon.",

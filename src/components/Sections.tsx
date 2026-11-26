@@ -2,12 +2,12 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { INGREDIENTS, REVIEWS } from "@/data/sample-content";
-import { fmt } from "@/i18n/format";
+import { fmt, plural } from "@/i18n/format";
 import type { Messages } from "@/i18n/messages";
 import { getI18n } from "@/i18n/server";
 import { BRAND } from "@/lib/brand";
 import { formatCHF } from "@/lib/currency";
-import { SECTION_KO } from "@/lib/korean";
+import { categoryKorean, SECTION_KO } from "@/lib/korean";
 import { priceOf, productImages, stockOf } from "@/lib/product";
 import type { Brand, Product } from "@/payload-types";
 
@@ -33,6 +33,43 @@ export async function TrustStrip() {
             </li>
           );
         })}
+      </ul>
+    </section>
+  );
+}
+
+export type CategoryTile = { slug: string; title: string; count: number; image?: { url: string; alt?: string | null } };
+
+/** "Shop by category": one photo tile per category that has products, linking to its shop filter. */
+export async function CategoryTiles({ tiles }: { tiles: CategoryTile[] }) {
+  if (tiles.length < 3) return null;
+  const { locale, t } = await getI18n();
+  return (
+    <section className="section cats" id="categories" aria-labelledby="cats-title">
+      <div className="section__head">
+        <div>
+          <Korean className="ko--section">{SECTION_KO.categories}</Korean>
+          <h2 id="cats-title" className="section__title">
+            {t.home.categoriesTitle}
+          </h2>
+          <p className="section__intro">{t.home.categoriesIntro}</p>
+        </div>
+      </div>
+      <ul className="cats__grid" role="list">
+        {tiles.map((c) => (
+          <li key={c.slug}>
+            <Link className="cat" href={`/shop?category=${encodeURIComponent(c.slug)}`}>
+              <span className="cat__art">
+                {c.image && <Image src={c.image.url} alt="" fill sizes="(min-width: 1100px) 20vw, (min-width: 700px) 30vw, 45vw" className="cat__img" />}
+              </span>
+              <span className="cat__text">
+                <Korean className="cat__ko">{categoryKorean(c.slug)}</Korean>
+                <span className="cat__name">{c.title}</span>
+                <span className="cat__count">{plural(locale, c.count, t.home.categoryCount)}</span>
+              </span>
+            </Link>
+          </li>
+        ))}
       </ul>
     </section>
   );

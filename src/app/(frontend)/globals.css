@@ -3573,6 +3573,165 @@ body {
   font-size: 1rem;
   font-weight: 600;
 }
+/* Homepage: shop by category. Photo tiles, five across on desktop, swipeable on phones. */
+.cats__grid {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 46%;
+  gap: 12px;
+  margin-inline: calc(-1 * var(--gutter));
+  padding: 4px var(--gutter) 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--gutter);
+  scrollbar-width: none;
+}
+.cats__grid::-webkit-scrollbar {
+  display: none;
+}
+.cats__grid > li {
+  scroll-snap-align: start;
+}
+@media (min-width: 700px) {
+  .cats__grid {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-inline: 0;
+    padding: 0;
+    overflow: visible;
+    gap: clamp(12px, 1.6vw, 20px);
+  }
+}
+@media (min-width: 1100px) {
+  .cats__grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+.cat {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  background: var(--paper);
+  border: 1px solid var(--pink-200);
+  border-radius: var(--r-lg);
+  text-decoration: none;
+  transition: transform 300ms var(--ease-out), box-shadow 300ms var(--ease-out), border-color 300ms var(--ease-out);
+}
+.cat:hover {
+  transform: translateY(-3px);
+  border-color: var(--pink-300);
+  box-shadow: 0 18px 32px -18px rgba(90, 64, 40, 0.35);
+}
+.cat__art {
+  position: relative;
+  display: block;
+  aspect-ratio: 1 / 1;
+  /* White like the packshots themselves, so no photo shows as a box. */
+  background: #fff;
+}
+.cat__img {
+  object-fit: contain;
+  padding: 14%;
+  transition: transform 600ms var(--ease-out);
+}
+.cat:hover .cat__img {
+  transform: scale(1.06);
+}
+.cat__text {
+  display: grid;
+  gap: 2px;
+  padding: 14px 16px 18px;
+  text-align: center;
+  border-top: 1px solid var(--pink-100);
+}
+.cat__ko {
+  display: block;
+  min-height: 1.4em;
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+.cat__name {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--ink);
+}
+.cat__count {
+  font-size: 0.6875rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+/* Product page: three small promises under the buttons. */
+.perks {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--pink-200);
+}
+.perks li {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  line-height: 1.35;
+  text-align: center;
+  color: var(--ink-2);
+}
+.perks svg {
+  color: var(--rose);
+}
+
+/* Phones: price and "Add to bag" pinned to the bottom once the main button has scrolled away. */
+.buybar {
+  display: none;
+}
+@media (max-width: 899px) {
+  .buybar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 40;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px var(--gutter) calc(10px + env(safe-area-inset-bottom));
+    background: rgba(255, 255, 255, 0.94);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    border-top: 1px solid var(--pink-200);
+    box-shadow: 0 -10px 30px -20px rgba(90, 64, 40, 0.4);
+    transform: translateY(110%);
+    transition: transform 320ms var(--ease-out);
+  }
+  .buybar[data-show="true"] {
+    transform: none;
+  }
+  .buybar__info {
+    display: grid;
+    flex: 1;
+    min-width: 0;
+  }
+  .buybar__name {
+    overflow: hidden;
+    font-size: 0.8125rem;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    color: var(--ink-2);
+  }
+  .buybar .btn {
+    flex: none;
+    min-height: 44px;
+    padding-inline: 20px;
+  }
+}
+
 /* Header: a soft frosted bar once the page scrolls under it. */
 .header[data-solid="true"] {
   background: rgba(250, 249, 246, 0.86);

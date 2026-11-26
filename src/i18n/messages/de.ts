@@ -55,6 +55,9 @@ export const de: Messages = {
   home: {
     bestsellers: "Unsere Lieblinge",
     bestsellersIntro: "Die Produkte, die am häufigsten nachgekauft werden.",
+    categoriesTitle: "Nach Kategorie shoppen",
+    categoriesIntro: "Finde den nächsten Schritt für deine Routine.",
+    categoryCount: { one: "{n} Produkt", other: "{n} Produkte" },
     newest: "Neu im Regal",
   },
   carousel: {
@@ -144,6 +147,7 @@ export const de: Messages = {
     back: "Alle Produkte",
     notFound: "Produkt nicht gefunden",
     vat: "Inkl. MwSt. · kostenloser Versand ab CHF 80",
+    perks: ["Gratis Versand ab CHF 80", "TWINT, Karte, Apple Pay", "7 Tage Rückgabe"],
     size: "Grösse",
     optionSoldOut: "(ausverkauft)",
     stockOut: "Ausverkauft. Schau bald wieder vorbei.",

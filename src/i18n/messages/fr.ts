@@ -55,6 +55,9 @@ export const fr: Messages = {
   home: {
     bestsellers: "Les plus aimés",
     bestsellersIntro: "Ceux que l’on rachète encore et encore.",
+    categoriesTitle: "Acheter par catégorie",
+    categoriesIntro: "Trouvez la prochaine étape de votre routine.",
+    categoryCount: { one: "{n} produit", other: "{n} produits" },
     newest: "Nouveautés",
   },
   carousel: {
@@ -144,6 +147,7 @@ export const fr: Messages = {
     back: "Tous les produits",
     notFound: "Produit introuvable",
     vat: "TVA incluse · livraison gratuite dès CHF 80",
+    perks: ["Livraison offerte dès CHF 80", "TWINT, carte, Apple Pay", "Retour sous 7 jours"],
     size: "Contenance",
     optionSoldOut: "(épuisé)",
     stockOut: "Épuisé. Revenez bientôt.",

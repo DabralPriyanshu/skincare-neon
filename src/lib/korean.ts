@@ -12,6 +12,7 @@ const CATEGORY_KO: Record<string, string> = {
   hair: "헤어 케어",
   body: "바디 케어",
   lips: "립 케어",
+  eyes: "아이 케어",
 };
 
 export const categoryKorean = (slug?: string | null) => (slug ? CATEGORY_KO[slug] : undefined);
@@ -28,6 +29,7 @@ export const SECTION_KO = {
   shop: "모든 제품",
   hero: "한국 스킨케어",
   brands: "브랜드",
+  categories: "카테고리",
 } as const;
 
 export function productCategory(product: Pick<Product, "categories">) {

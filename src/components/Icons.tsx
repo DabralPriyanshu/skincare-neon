@@ -81,6 +81,15 @@ export const EyeIcon = () => (
 export const EyeOffIcon = () => (
   <Svg><path d="M4 4l16 16" /><path d="M9.900 5.800A9 9 0 0 1 12 5.500c6 0 9.500 6.500 9.500 6.500a17 17 0 0 1-3 3.800M6.300 7.400A16.500 16.500 0 0 0 2.500 12S6 18.500 12 18.500a9 9 0 0 0 4.300-1.100" /><path d="M9.900 9.900a3 3 0 0 0 4.200 4.200" /></Svg>
 );
+export const TruckIcon = () => (
+  <Svg width="18" height="18"><path d="M3 6.5h11v9H3zM14 9.5h3.5l3 3v3H14" /><circle cx="7" cy="17" r="1.8" /><circle cx="17" cy="17" r="1.8" /></Svg>
+);
+export const CardIcon = () => (
+  <Svg width="18" height="18"><rect x="3" y="5.5" width="18" height="13" rx="2" /><path d="M3 10h18M7 15h3" /></Svg>
+);
+export const ReturnIcon = () => (
+  <Svg width="18" height="18"><path d="M9 7 5 11l4 4" /><path d="M5 11h9a5 5 0 0 1 0 10h-2" /></Svg>
+);
 export const CheckIcon = () => (
   <Svg><path d="m5 12.5 4.5 4.5L19 7.5" /></Svg>
 );
