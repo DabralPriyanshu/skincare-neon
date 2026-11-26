@@ -7,6 +7,7 @@ import { ChevronLeftIcon } from "@/components/Icons";
 import { Korean } from "@/components/Korean";
 import { ProductBuy } from "@/components/ProductBuy";
 import { ProductCard } from "@/components/ProductCard";
+import { ProductDescription } from "@/components/ProductDescription";
 import { ProductGallery } from "@/components/ProductGallery";
 import type { Locale } from "@/i18n/config";
 import { getI18n } from "@/i18n/server";
@@ -92,7 +93,7 @@ export default async function ProductPage({ params }: Props) {
             <p className="pdp__meta">{[product.tagline, product.size].filter(Boolean).join(" · ")}</p>
           )}
           <ProductBuy product={product} />
-          {product.description && <p className="pdp__desc">{product.description}</p>}
+          {product.description && <ProductDescription text={product.description} />}
 
           <div className="pdp__details">
             {product.howToUse && (

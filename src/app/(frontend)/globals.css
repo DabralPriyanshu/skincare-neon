@@ -3573,6 +3573,133 @@ body {
   font-size: 1rem;
   font-weight: 600;
 }
+/* Header: a soft frosted bar once the page scrolls under it. */
+.header[data-solid="true"] {
+  background: rgba(250, 249, 246, 0.86);
+  -webkit-backdrop-filter: saturate(1.4) blur(14px);
+  backdrop-filter: saturate(1.4) blur(14px);
+  border-bottom-color: rgba(138, 98, 68, 0.14);
+}
+
+/* Trust strip: the four promises evenly spaced (2 × 2 on phones). */
+.trust__list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 20px;
+  padding-block: 28px;
+}
+@media (min-width: 900px) {
+  .trust__list {
+    grid-template-columns: repeat(4, auto);
+    justify-content: space-between;
+  }
+}
+.trust__list li {
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Product page: the photos stay in view while the details scroll past. */
+@media (min-width: 900px) {
+  .pdp__info {
+    position: static;
+  }
+  .pdp > .gallery {
+    position: sticky;
+    top: calc(var(--header-h) + 24px);
+    align-self: start;
+  }
+}
+.gallery__main,
+.gallery__thumb {
+  background: #fff;
+  border: 1px solid var(--pink-200);
+}
+.gallery__img,
+.gallery__img--fit {
+  object-fit: contain;
+  padding: 7%;
+}
+.gallery__thumb img,
+.gallery__thumb img.gallery__img--fit {
+  object-fit: contain;
+  padding: 8%;
+}
+.gallery__thumb[aria-current="true"] {
+  border-color: var(--rose);
+  box-shadow: 0 0 0 1px var(--rose);
+}
+.pdp__title {
+  font-weight: 500;
+}
+.pdp__desc {
+  max-width: 60ch;
+  font-size: 0.9875rem;
+  line-height: 1.75;
+}
+.pdp__desc > p + p {
+  margin-top: 0.9em;
+}
+.pdp__desc-head {
+  margin: 22px 0 10px;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--rose);
+}
+.pdp__benefits {
+  display: grid;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+.pdp__benefits li {
+  position: relative;
+  padding-left: 26px;
+}
+.pdp__benefits li::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 0.55em;
+  width: 10px;
+  height: 6px;
+  border-left: 1.6px solid var(--rose);
+  border-bottom: 1.6px solid var(--rose);
+  transform: rotate(-45deg);
+}
+.pdp__details summary {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* Footer: quiet links that underline on hover. */
+.footer__cols a {
+  text-decoration: none;
+  transition: color 180ms var(--ease-out);
+}
+.footer__cols a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+.footer__cols h3 {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.footer__brand {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
 @media (max-width: 699px) {
   .pcard__media {
     inset: 7%;
