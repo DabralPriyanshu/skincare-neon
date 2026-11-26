@@ -38,6 +38,9 @@ const TEXT = {
     next2: "You get an email as soon as it ships.",
     next3: "Swiss Post delivers it to your door.",
     shippedNote: "Swiss Post usually delivers within 1–3 working days.",
+    returnSubject: "Return request for order #{id} received",
+    returnIntro: "We’ve received your return request. We’ll email you with the next steps, usually within 1–2 working days.",
+    returnReason: "Your reason",
     perks: "Saved addresses · faster checkout · all your orders in one place",
     picks: "Most-loved formulas",
     shopAll: "Shop all products",
@@ -73,6 +76,9 @@ const TEXT = {
     next2: "Sobald sie verschickt ist, bekommst du eine E-Mail.",
     next3: "Die Schweizerische Post liefert sie zu dir nach Hause.",
     shippedNote: "Die Post liefert in der Regel innerhalb von 1–3 Werktagen.",
+    returnSubject: "Rücksendeanfrage für Bestellung #{id} erhalten",
+    returnIntro: "Wir haben deine Rücksendeanfrage erhalten. Wir melden uns per E-Mail mit den nächsten Schritten, meist innerhalb von 1–2 Werktagen.",
+    returnReason: "Dein Grund",
     perks: "Gespeicherte Adressen · schnellerer Checkout · alle Bestellungen an einem Ort",
     picks: "Unsere Lieblinge",
     shopAll: "Alle Produkte ansehen",
@@ -108,6 +114,9 @@ const TEXT = {
     next2: "Vous recevez un e-mail dès son expédition.",
     next3: "La Poste suisse la livre chez vous.",
     shippedNote: "La Poste livre généralement sous 1 à 3 jours ouvrés.",
+    returnSubject: "Demande de retour pour la commande n° {id} reçue",
+    returnIntro: "Nous avons bien reçu votre demande de retour. Nous vous écrirons avec les prochaines étapes, généralement sous 1 à 2 jours ouvrés.",
+    returnReason: "Votre motif",
     perks: "Adresses enregistrées · commande plus rapide · toutes vos commandes au même endroit",
     picks: "Nos incontournables",
     shopAll: "Voir tous les produits",
@@ -387,6 +396,53 @@ ${showPrices ? total(t.subtotal, formatCHF(sum)) : ""}${showPrices ? total(t.shi
   return `<p style="margin:0 0 18px">${escape(intro)}</p><p style="margin:0 0 4px;font-weight:700">${escape(fill(t.orderNo, { id: order.id }))}</p>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-top:${PINK_LINE}">${rows}${totals}</table>
 ${address ? `<p style="margin:20px 0 4px;font-weight:700">${escape(t.shipTo)}</p><p style="margin:0">${address}</p>` : ""}${steps}`;
+}
+
+/**
+ * A shopper asked to return an order: the shop gets the request (Reply answers the shopper) and the shopper
+ * gets a confirmation. Throws when the shop's email can't be sent, so the shopper is told to try again.
+ */
+export async function sendReturnEmails(payload: Payload, order: Order, reason: string, locale: Locale) {
+  const t = TEXT[locale];
+  const customer = order.customer && typeof order.customer === "object" ? order.customer : null;
+  const to = order.customerEmail || customer?.email || undefined;
+  const shop = process.env.STORE_NOTIFICATION_EMAIL || process.env.NEXT_PUBLIC_CONTACT_EMAIL;
+  if (!shop) throw new Error("No shop address: set STORE_NOTIFICATION_EMAIL.");
+  const reasonHTML = `<p style="margin:0 0 18px;padding:12px 16px;background:#f7f2eb;border-radius:14px;white-space:pre-wrap">${escape(reason)}</p>`;
+
+  await payload.sendEmail({
+    to: shop,
+    ...(to ? { replyTo: to } : {}),
+    subject: `Return request: order #${order.id}`,
+    html: layout({
+      locale: "en",
+      title: `Return request for order #${order.id}`,
+      body:
+        `<p style="margin:0 0 10px">${escape(to ?? "A customer")} asked to return this order. Reply to this email to answer them.</p>` +
+        `<p style="margin:0 0 4px;font-weight:700">Reason</p>${reasonHTML}` +
+        orderBody(order, "en", "Order details:"),
+      button: { label: "Open in admin", href: `${site()}/admin/collections/orders/${order.id}` },
+      footer: false,
+    }),
+  });
+
+  if (to) {
+    const subject = fill(t.returnSubject, { id: order.id });
+    try {
+      await payload.sendEmail({
+        to,
+        subject: `${BRAND}: ${subject}`,
+        html: layout({
+          locale,
+          title: subject,
+          body: `<p style="margin:0 0 18px">${escape(t.returnIntro)}</p><p style="margin:0 0 4px;font-weight:700">${escape(t.returnReason)}</p>${reasonHTML}${orderBody(order, locale, "")}`,
+        }),
+      });
+    } catch (err) {
+      // The shop already has the request; a missing confirmation shouldn't make the shopper send it twice.
+      payload.logger.error({ err, msg: "Could not send return confirmation" });
+    }
+  }
 }
 
 /** Order confirmation + shop alert when an order is created; a "shipped" email when it is set to Completed. */

@@ -12,7 +12,10 @@ import { fmt, formatDate } from "@/i18n/format";
 import { getI18n } from "@/i18n/server";
 import { getCurrentUser, getPayloadClient } from "@/lib/payload";
 import { productImages } from "@/lib/product";
+import { returnDeadline, returnState } from "@/lib/returns";
 import type { Order } from "@/payload-types";
+
+import { ReturnRequest } from "./ReturnRequest";
 
 export async function generateMetadata(): Promise<Metadata> {
   const { t } = await getI18n();
@@ -49,6 +52,8 @@ export default async function OrderPage({ params, searchParams }: Props) {
   });
   const order = docs[0] as Order | undefined;
   if (!order) notFound();
+  const returns = returnState(order);
+  const deadline = returnDeadline(order);
 
   return (
     <div className="page page--narrow">
@@ -107,6 +112,19 @@ export default async function OrderPage({ params, searchParams }: Props) {
           </div>
         </dl>
       </section>
+
+      {returns !== "none" && (
+        <section className="panel">
+          <h2 className="panel__title">{t.orders.returns.title}</h2>
+          {returns === "open" && deadline && (
+            <ReturnRequest orderId={order.id} email={email} accessToken={accessToken} deadline={formatDate(locale, deadline.toISOString())} />
+          )}
+          {returns === "requested" && order.returnRequestedAt && (
+            <p className="muted">{fmt(t.orders.returns.requested, { date: formatDate(locale, order.returnRequestedAt) })}</p>
+          )}
+          {returns === "closed" && <p className="muted">{t.orders.returns.closed}</p>}
+        </section>
+      )}
 
       {order.shippingAddress && (
         <section className="panel">

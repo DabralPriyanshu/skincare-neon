@@ -4,6 +4,8 @@
      The --pink-* names are kept so existing rules pick up the new tones; they are now creams and sands. */
   --ground: #faf9f6;
   --paper: #ffffff;
+  /* Header height; the homepage hero slides under it. Larger on desktop (see Header). */
+  --header-h: 78px;
   --ink: #1c1c1c;
   --ink-2: #5e5852;
   --line: rgba(28, 28, 28, 0.12);
@@ -241,7 +243,7 @@ button {
   transition: background-color 240ms var(--ease-out), border-color 240ms var(--ease-out);
 }
 .header[data-overlay="true"] {
-  margin-bottom: -78px;
+  margin-bottom: calc(-1 * var(--header-h));
 }
 .header[data-solid="true"] {
   background: var(--ground);
@@ -252,7 +254,7 @@ button {
   max-width: var(--max);
   margin: 0 auto;
   padding: 10px var(--gutter);
-  min-height: 78px;
+  min-height: var(--header-h);
   display: grid;
   grid-template-columns: auto 1fr auto;
   align-items: center;
@@ -344,52 +346,131 @@ button {
   }
 }
 
+/* Desktop-only parts of the header; phones and tablets use the menu button and the dropdown .nav instead. */
+.header__left,
+.nav-desk {
+  display: none;
+}
 @media (min-width: 900px) {
+  .header__account {
+    display: inline-grid;
+  }
+}
+
+/* Two link groups, the pills and the icons need room either side of the logo, so the full layout starts on laptops. */
+@media (min-width: 1180px) {
+  :root {
+    --header-h: 104px;
+  }
   .header__inner {
     grid-template-columns: 1fr auto 1fr;
-    gap: 32px;
+    gap: clamp(16px, 2vw, 32px);
   }
-  .nav {
+  .header__menu,
+  .nav,
+  .header__lang-mobile {
+    display: none !important;
+  }
+  .header__left {
     grid-column: 1;
     grid-row: 1;
-    justify-self: start;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(16px, 2vw, 32px);
   }
   .logo {
     grid-column: 2;
     grid-row: 1;
     justify-self: center;
   }
+  /* Thin lines either side of the logo, as on the client's own site. */
+  .logo::before,
+  .logo::after {
+    content: "";
+    width: clamp(12px, 1.6vw, 24px);
+    height: 1px;
+    background: var(--pink-300);
+  }
   .header__tools {
     grid-column: 3;
     grid-row: 1;
+    gap: 4px;
   }
-  .header__menu {
-    display: none;
-  }
-  .nav {
+  .nav-desk {
     display: block;
-    position: static;
-    padding: 0;
-    border: 0;
-    background: none;
   }
-  .nav ul {
+  .header__tools .nav-desk {
+    margin-inline-end: auto;
+  }
+  .nav-desk ul {
     display: flex;
-    gap: clamp(16px, 2.2vw, 36px);
+    gap: clamp(14px, 2vw, 32px);
   }
-  .nav a {
+  .nav-desk a {
+    display: block;
     padding: 10px 2px;
-    border: 0;
-    font-size: 0.9375rem;
-    background: linear-gradient(var(--rose), var(--rose)) left bottom / 0 2px no-repeat;
-    transition: background-size 240ms var(--ease-out);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 180ms var(--ease-out);
   }
-  .nav a:hover {
-    background-size: 100% 2px;
+  .nav-desk a:hover,
+  .nav-desk a[aria-current="page"] {
+    color: var(--gold);
   }
   .header__account {
     display: inline-grid;
   }
+}
+
+/* Desktop language pills: "DE FR EN", the current one filled. */
+.langswitch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+}
+.langswitch[data-pending="true"] {
+  opacity: 0.55;
+}
+.langswitch__icon {
+  margin: 0 4px 0 6px;
+  color: var(--ink-2);
+}
+.langswitch__btn {
+  min-width: 34px;
+  height: 26px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out);
+}
+.langswitch__btn:hover:not([aria-pressed="true"]) {
+  color: var(--ink);
+  background: var(--pink-50);
+}
+.langswitch__btn[aria-pressed="true"] {
+  background: var(--gold);
+  color: var(--paper);
+  cursor: default;
+}
+.langswitch__btn:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 1px;
 }
 
 /* ───────────── Layout helpers ───────────── */
@@ -1004,7 +1085,7 @@ button {
   display: flex;
   align-items: center;
   min-height: clamp(640px, calc(100svh - 40px), 880px);
-  padding-top: 78px;
+  padding-top: var(--header-h);
   overflow: hidden;
   background: linear-gradient(180deg, var(--pink-100) 0%, var(--pink-50) 100%);
 }
@@ -1135,27 +1216,6 @@ button {
 @media (min-width: 900px) {
   .story {
     grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-  }
-}
-
-/* ───────────── Header extras ───────────── */
-.header__track {
-  display: none;
-  padding: 10px 12px;
-  font-size: 0.9375rem;
-  font-weight: 500;
-  text-decoration: none;
-}
-.header__track:hover {
-  text-decoration: underline;
-  text-underline-offset: 0.25em;
-}
-@media (min-width: 900px) {
-  .header__track {
-    display: inline-block;
-  }
-  .nav__mobile-only {
-    display: none;
   }
 }
 
@@ -1564,6 +1624,27 @@ button {
 }
 .panel + .panel {
   margin-top: 20px;
+}
+
+/* Order page: return request */
+.return-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+}
+.return-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+.return-done {
+  padding: 14px 18px;
+  border-radius: var(--r-md);
+  background: var(--pink-50);
+  border: 1px solid var(--pink-200);
 }
 .panel__title {
   display: flex;
@@ -2921,6 +3002,12 @@ h2,
   .logo__img {
     width: 52px;
     height: 52px;
+  }
+}
+@media (min-width: 1180px) {
+  .logo__img {
+    width: 84px;
+    height: 84px;
   }
 }
 .nav a {

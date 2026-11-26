@@ -14,18 +14,42 @@ import { useAuth } from "@/providers/Auth";
 import { useBagUI } from "@/providers/BagUI";
 
 import { BagIcon, CloseIcon, MenuIcon, SearchIcon, UserIcon } from "./Icons";
-import { LanguageSelect } from "./LanguageSelect";
+import { LanguageSelect, LanguageSwitch } from "./LanguageSelect";
 
+type NavItem = { label: string; href: string };
+
+function NavLinks({ items, pathname }: { items: NavItem[]; pathname: string }) {
+  return (
+    <ul role="list">
+      {items.map((item) => (
+        <li key={item.href}>
+          <Link href={item.href} aria-current={pathname === item.href ? "page" : undefined}>
+            {item.label}
+          </Link>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/**
+ * Desktop: Home · Shop · Brands and the language pills on the left, the logo in the middle,
+ * Guide · About · Contact and the icons on the right. Phones: menu button, logo, icons.
+ */
 export function Header() {
   const { locale, t } = useI18n();
-  const NAV = [
+  const LEFT: NavItem[] = [
+    { label: t.site.home, href: "/" },
     { label: t.site.shop, href: "/shop" },
     { label: t.site.brands, href: "/brands" },
+  ];
+  const RIGHT: NavItem[] = [
     { label: t.site.guide, href: "/guide" },
     { label: t.site.about, href: "/about" },
     { label: t.site.contact, href: "/contact" },
-    { label: t.header.myOrders, href: "/orders", mobileOnly: true },
   ];
+  const MOBILE: NavItem[] = [...LEFT, ...RIGHT, { label: t.header.myOrders, href: "/orders" }];
+
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
@@ -70,27 +94,24 @@ export function Header() {
           {open ? <CloseIcon /> : <MenuIcon />}
         </button>
 
+        <div className="header__left">
+          <nav className="nav-desk" aria-label={t.header.mainMenu}>
+            <NavLinks items={LEFT} pathname={pathname} />
+          </nav>
+          <LanguageSwitch />
+        </div>
+
         <Link className="logo" href="/" aria-label={fmt(t.header.home, { brand: BRAND })}>
           <Image className="logo__img" src="/images/zkb/logo.webp" alt="" width={160} height={160} priority />
         </Link>
 
-        <nav id="site-nav" className="nav" data-open={open} aria-label={t.header.mainMenu}>
-          <ul role="list">
-            {NAV.map((item) => (
-              <li key={item.href} className={item.mobileOnly ? "nav__mobile-only" : undefined}>
-                <Link href={item.href} aria-current={pathname === item.href ? "page" : undefined}>
-                  {item.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </nav>
-
         <div className="header__tools">
-          <Link className="header__track" href="/orders">
-            {t.header.myOrders}
-          </Link>
-          <LanguageSelect />
+          <nav className="nav-desk" aria-label={t.header.mainMenu}>
+            <NavLinks items={RIGHT} pathname={pathname} />
+          </nav>
+          <span className="header__lang-mobile">
+            <LanguageSelect />
+          </span>
           <Link className="icon-btn" href="/shop?focus=search" aria-label={t.header.search}>
             <SearchIcon />
           </Link>
@@ -113,6 +134,10 @@ export function Header() {
             )}
           </button>
         </div>
+
+        <nav id="site-nav" className="nav" data-open={open} aria-label={t.header.mainMenu}>
+          <NavLinks items={MOBILE} pathname={pathname} />
+        </nav>
       </div>
     </header>
   );

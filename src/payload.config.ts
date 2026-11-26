@@ -34,6 +34,7 @@ import { currenciesConfig } from "@/lib/currency";
 import { sendOrderEmails } from "@/lib/emails";
 import { keepErrorDetails } from "@/lib/errorResponse";
 import { resilientPg } from "@/lib/pg";
+import { returnFields, stampShippedAt } from "@/lib/returns";
 import { shopStripe } from "@/lib/stripe";
 import { migrations } from "@/migrations";
 
@@ -107,6 +108,7 @@ export default buildConfig({
           admin: { ...defaultCollection.admin, group: "Orders" },
           hooks: {
             ...defaultCollection.hooks,
+            beforeChange: [...(defaultCollection.hooks?.beforeChange ?? []), stampShippedAt],
             afterChange: [...(defaultCollection.hooks?.afterChange ?? []), sendOrderEmails],
           },
           fields: [
@@ -122,6 +124,7 @@ export default buildConfig({
                 beforeValidate: [({ value, operation }) => (operation === "create" || !value ? crypto.randomUUID() : value)],
               },
             },
+            ...returnFields,
           ],
         }),
       },

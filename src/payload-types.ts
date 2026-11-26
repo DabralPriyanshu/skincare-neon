@@ -258,6 +258,12 @@ export interface Order {
   amount?: number | null;
   currency?: 'CHF' | null;
   accessToken?: string | null;
+  /**
+   * Set when the status changes to Completed. The customer can ask for a return for 7 days after this.
+   */
+  shippedAt?: string | null;
+  returnRequestedAt?: string | null;
+  returnReason?: string | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -965,6 +971,9 @@ export interface OrdersSelect<T extends boolean = true> {
   amount?: T;
   currency?: T;
   accessToken?: T;
+  shippedAt?: T;
+  returnRequestedAt?: T;
+  returnReason?: T;
   updatedAt?: T;
   createdAt?: T;
 }

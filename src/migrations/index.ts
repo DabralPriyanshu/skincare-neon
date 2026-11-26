@@ -2,6 +2,7 @@ import * as migration_20261105_074825_initial from './20261105_074825_initial';
 import * as migration_20261105_101518_localization from './20261105_101518_localization';
 import * as migration_20261126_051813_cloudinary_object_key from './20261126_051813_cloudinary_object_key';
 import * as migration_20261126_065233_brands_pages_faq_drop_italian from './20261126_065233_brands_pages_faq_drop_italian';
+import * as migration_20261126_102419_order_returns from './20261126_102419_order_returns';
 
 export const migrations = [
   {
@@ -22,6 +23,11 @@ export const migrations = [
   {
     up: migration_20261126_065233_brands_pages_faq_drop_italian.up,
     down: migration_20261126_065233_brands_pages_faq_drop_italian.down,
-    name: '20261126_065233_brands_pages_faq_drop_italian'
+    name: '20261126_065233_brands_pages_faq_drop_italian',
+  },
+  {
+    up: migration_20261126_102419_order_returns.up,
+    down: migration_20261126_102419_order_returns.down,
+    name: '20261126_102419_order_returns'
   },
 ];
