@@ -21,7 +21,7 @@ const BUBBLES = [
 /**
  * Full-width skincare film behind a soft cream veil, with the headline centred on top.
  * The video is muted and looping, so browsers autoplay it; a small button pauses it.
- * Video: Mixkit "A young woman gently rubs cream on her face" (#51177), Mixkit Stock Video Free License.
+ * Video: Mixkit "A young woman applies skincare moisturizing cream on her face" (#50426), Mixkit Stock Video Free License.
  */
 export async function Hero({ title, lede }: { title?: string | null; lede?: string | null }) {
   const { t } = await getI18n();

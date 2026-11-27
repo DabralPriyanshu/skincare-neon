@@ -4557,3 +4557,47 @@ body {
 .gallery__img--small {
   padding: 19% !important;
 }
+
+/* ═══════════════ Pixel polish: rhythm and footer ═══════════════ */
+/* Tighter, even spacing between homepage sections (was up to ~200px of empty space). */
+.section {
+  padding-block: clamp(40px, 5vw, 72px);
+}
+.section + .section,
+.promo-wrap {
+  padding-top: clamp(24px, 3vw, 44px);
+}
+.promo-wrap {
+  padding-bottom: clamp(24px, 3vw, 44px);
+}
+.section__head {
+  margin-bottom: clamp(22px, 2.6vw, 36px);
+}
+
+/* Footer: deep berry instead of charcoal, so it belongs to the pink theme. */
+.footer {
+  background: linear-gradient(180deg, #3b0d24 0%, #2a0819 100%);
+  color: #fff;
+}
+.footer__cols a,
+.footer__note,
+.footer__legal {
+  color: rgba(255, 235, 244, 0.78);
+}
+.footer__cols a:hover {
+  color: #fff;
+}
+.footer__cols h3,
+.footer .ko {
+  color: #f8bbd0;
+}
+.footer__news {
+  border-bottom-color: rgba(248, 187, 208, 0.22);
+}
+.footer__legal {
+  border-top-color: rgba(248, 187, 208, 0.22);
+}
+.footer .btn--primary {
+  background: linear-gradient(135deg, #ec407a, #f48fb1);
+  color: #fff;
+}
