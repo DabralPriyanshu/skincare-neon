@@ -14,11 +14,21 @@ export function NewsletterForm() {
       onSubmit={(e) => {
         e.preventDefault();
         setDone(true);
+        // Empty the field so it's clear the address was taken.
+        e.currentTarget.reset();
       }}
     >
       <label htmlFor="news-email">{t.newsletter.label}</label>
       <div className="news__row">
-        <input id="news-email" type="email" name="email" autoComplete="email" placeholder={t.newsletter.placeholder} required />
+        <input
+          id="news-email"
+          type="email"
+          name="email"
+          autoComplete="email"
+          placeholder={t.newsletter.placeholder}
+          required
+          onInput={() => done && setDone(false)}
+        />
         <button type="submit" className="btn btn--primary">
           {t.newsletter.submit}
         </button>
