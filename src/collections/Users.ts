@@ -68,6 +68,21 @@ export const Users: CollectionConfig = {
       ],
     },
     {
+      // Set when the customer signs in with Google; links that Google account to this customer.
+      name: "googleId",
+      type: "text",
+      unique: true,
+      index: true,
+      label: "Google account ID",
+      access: { create: () => false, read: adminOnlyFieldAccess, update: () => false },
+      admin: {
+        position: "sidebar",
+        readOnly: true,
+        condition: (data) => Boolean(data?.googleId),
+        description: "This customer can sign in with Google.",
+      },
+    },
+    {
       name: "orders",
       type: "join",
       collection: "orders",

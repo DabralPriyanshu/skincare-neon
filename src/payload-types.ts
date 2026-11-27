@@ -191,6 +191,10 @@ export interface User {
    * New accounts are customers. Add “Admin” here to give this person access to the dashboard.
    */
   roles?: ('admin' | 'customer')[] | null;
+  /**
+   * This customer can sign in with Google.
+   */
+  googleId?: string | null;
   orders?: {
     docs?: (number | Order)[];
     hasNextPage?: boolean;
@@ -728,6 +732,7 @@ export interface PayloadMigration {
 export interface UsersSelect<T extends boolean = true> {
   name?: T;
   roles?: T;
+  googleId?: T;
   orders?: T;
   cart?: T;
   addresses?: T;

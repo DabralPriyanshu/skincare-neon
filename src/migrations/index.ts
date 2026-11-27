@@ -4,6 +4,7 @@ import * as migration_20261126_051813_cloudinary_object_key from './20261126_051
 import * as migration_20261126_065233_brands_pages_faq_drop_italian from './20261126_065233_brands_pages_faq_drop_italian';
 import * as migration_20261126_102419_order_returns from './20261126_102419_order_returns';
 import * as migration_20261126_124606_home_reviews from './20261126_124606_home_reviews';
+import * as migration_20261127_050857_users_google_id from './20261127_050857_users_google_id';
 
 export const migrations = [
   {
@@ -34,6 +35,11 @@ export const migrations = [
   {
     up: migration_20261126_124606_home_reviews.up,
     down: migration_20261126_124606_home_reviews.down,
-    name: '20261126_124606_home_reviews'
+    name: '20261126_124606_home_reviews',
+  },
+  {
+    up: migration_20261127_050857_users_google_id.up,
+    down: migration_20261127_050857_users_google_id.down,
+    name: '20261127_050857_users_google_id'
   },
 ];

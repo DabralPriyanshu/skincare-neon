@@ -3,6 +3,7 @@ import { Suspense } from "react";
 
 import { CreateAccountForm } from "@/components/auth/AuthForms";
 import { getI18n } from "@/i18n/server";
+import { googleEnabled } from "@/lib/googleAuth";
 
 export async function generateMetadata(): Promise<Metadata> {
   const { t } = await getI18n();
@@ -16,7 +17,7 @@ export default async function Page() {
       <h1 className="page__title">{t.auth.createTitle}</h1>
       <p className="section__intro">{t.auth.createIntro}</p>
       <Suspense>
-        <CreateAccountForm />
+        <CreateAccountForm google={googleEnabled()} />
       </Suspense>
     </div>
   );

@@ -3925,6 +3925,42 @@ body {
   font-size: 0.75rem;
 }
 
+/* Login / create account: "Continue with Google" above the email form. */
+.google-signin {
+  display: grid;
+  gap: 16px;
+}
+.btn--google {
+  gap: 12px;
+  background: #fff;
+  color: var(--ink);
+  border: 1px solid var(--pink-300);
+  letter-spacing: 0.04em;
+  text-transform: none;
+  font-size: 0.9375rem;
+}
+.btn--google:hover {
+  background: var(--pink-50);
+  border-color: var(--rose);
+}
+.google-signin__or {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 4px 0;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+.google-signin__or::before,
+.google-signin__or::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--pink-200);
+}
+
 /* Product page: three small promises under the buttons. */
 .perks {
   display: grid;
