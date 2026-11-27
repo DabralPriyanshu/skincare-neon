@@ -45,6 +45,16 @@ export const fr: Messages = {
     pauseVideo: "Mettre la vidéo en pause",
     playVideo: "Lire la vidéo",
   },
+  ticker: [
+    "Retours sous 7 jours",
+    "Le meilleur des soins coréens, sélectionné pour vous",
+  ],
+  promo: {
+    eyebrow: "Expédié depuis Zurich",
+    title: "Livraison offerte dès CHF 80",
+    text: "Composez votre routine et recevez-la partout en Suisse, avec 7 jours pour changer d’avis.",
+    cta: "Voir tous les produits",
+  },
   trust: {
     label: "Nos engagements",
     items: [
@@ -159,7 +169,7 @@ export const fr: Messages = {
     ingredients: "Ingrédients clés",
     shippingTitle: "Livraison et retours",
     shippingText:
-      "Expédition par La Poste suisse en Suisse, généralement en 2 à 4 jours ouvrés. La livraison coûte CHF 9.00 et est gratuite dès CHF 80.00 de commande. Les produits non ouverts et intacts peuvent être retournés dans les 14 jours suivant la réception ; les frais de retour sont à la charge de l’acheteur. Merci de nous contacter avant tout renvoi.",
+      "Expédition par La Poste suisse en Suisse, généralement en 2 à 4 jours ouvrés. La livraison coûte CHF 9.00 et est gratuite dès CHF 80.00 de commande. Les produits non ouverts et intacts peuvent être retournés dans les 7 jours suivant la réception ; les frais de retour sont à la charge de l’acheteur. Merci de nous contacter avant tout renvoi.",
     related: "S’associe bien avec",
     noPhoto: "Pas encore de photo",
     photos: "Photos du produit",

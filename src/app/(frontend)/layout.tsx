@@ -4,6 +4,7 @@ import { Cormorant_Garamond, Noto_Sans_KR, Red_Hat_Display } from "next/font/goo
 import { AnnouncementBar } from "@/components/AnnouncementBar";
 import { CartDrawer } from "@/components/CartDrawer";
 import { Header } from "@/components/Header";
+import { Ticker } from "@/components/Ticker";
 import { LanguagePrompt } from "@/components/LanguagePrompt";
 import { Footer } from "@/components/Sections";
 import type { Locale } from "@/i18n/config";
@@ -78,6 +79,7 @@ export default async function FrontendLayout({ children }: { children: React.Rea
           {t.common.skip}
         </a>
         <Providers locale={locale} messages={t}>
+          <Ticker />
           <AnnouncementBar messages={announcements} />
           <Header />
           <main id="main">{children}</main>

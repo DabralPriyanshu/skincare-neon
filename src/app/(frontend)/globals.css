@@ -1,24 +1,24 @@
-﻿/* ───────────── Tokens ───────────── */
+/* ───────────── Tokens ───────────── */
 :root {
   /* Zürich K Beauty: warm cream ground, near-black ink and a rose-gold accent, as on the client's own site.
      The --pink-* names are kept so existing rules pick up the new tones; they are now creams and sands. */
-  --ground: #faf9f6;
+  --ground: #fffafc;
   --paper: #ffffff;
   /* Header height; the homepage hero slides under it. Larger on desktop (see Header). */
   --header-h: 78px;
   --ink: #1c1c1c;
-  --ink-2: #4a433d;
+  --ink-2: #4a3a42;
   --line: rgba(28, 28, 28, 0.12);
-  --pink-50: #f7f2eb;
-  --pink-100: #f1e8dc;
-  --pink-200: #e6d6c2;
-  --pink-300: #d6bc9b;
+  --pink-50: #fff1f6;
+  --pink-100: #fde4ee;
+  --pink-200: #f8cadb;
+  --pink-300: #f19bbd;
   --band: var(--pink-50);
   /* Deep rose-gold: readable as text and as a button colour with white text (≥ 4.5:1). */
-  --rose: #8a6244;
-  --gold: #c5a27d;
-  --gold-soft: #e8c8a0;
-  --star: #8a6244;
+  --rose: #d81b60;
+  --gold: #ec407a;
+  --gold-soft: #f8bbd0;
+  --star: #f5a623;
 
   --font-body: var(--font-sans), "Red Hat Display", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-display: var(--font-display-face), "Cormorant Garamond", Georgia, serif;
@@ -31,7 +31,7 @@
 
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
-  --shadow-1: 0 1px 2px rgba(90, 64, 40, 0.06), 0 10px 24px -12px rgba(90, 64, 40, 0.18);
+  --shadow-1: 0 1px 2px rgba(173, 20, 87, 0.06), 0 10px 24px -12px rgba(173, 20, 87, 0.18);
 }
 
 /* ───────────── Base ───────────── */
@@ -3098,14 +3098,14 @@ h2,
   font-size: 0.8125rem;
 }
 .btn--primary {
-  background: linear-gradient(135deg, #8a6244, #a07656);
+  background: linear-gradient(135deg, #d81b60, #ec407a);
   color: #fff;
 }
 .btn--primary:hover {
-  background: linear-gradient(135deg, #73503a, #8a6244);
+  background: linear-gradient(135deg, #ad1457, #d81b60);
 }
 .btn--ghost {
-  border-color: rgba(138, 98, 68, 0.45);
+  border-color: rgba(216, 27, 96, 0.45);
   color: var(--rose);
 }
 .btn--ghost:hover {
@@ -3538,7 +3538,7 @@ body {
   box-shadow: none;
 }
 .pcard:hover {
-  box-shadow: 0 18px 32px -18px rgba(90, 64, 40, 0.35);
+  box-shadow: 0 18px 32px -18px rgba(173, 20, 87, 0.35);
 }
 .pcard__body {
   gap: 0;
@@ -3645,7 +3645,7 @@ body {
 .cat:hover {
   transform: translateY(-3px);
   border-color: var(--pink-300);
-  box-shadow: 0 18px 32px -18px rgba(90, 64, 40, 0.35);
+  box-shadow: 0 18px 32px -18px rgba(173, 20, 87, 0.35);
 }
 .cat__art {
   position: relative;
@@ -3715,8 +3715,8 @@ body {
   inset: 0;
   z-index: 1;
   background:
-    radial-gradient(ellipse 60% 55% at 50% 52%, rgba(250, 247, 242, 0.88) 0%, rgba(250, 247, 242, 0.62) 60%, rgba(250, 247, 242, 0.35) 100%),
-    linear-gradient(180deg, rgba(250, 249, 246, 0.55) 0%, rgba(250, 249, 246, 0) 30%, rgba(250, 249, 246, 0) 75%, var(--ground) 100%);
+    radial-gradient(ellipse 60% 55% at 50% 52%, rgba(255, 246, 250, 0.88) 0%, rgba(255, 246, 250, 0.62) 60%, rgba(255, 246, 250, 0.35) 100%),
+    linear-gradient(180deg, rgba(255, 250, 252, 0.55) 0%, rgba(255, 250, 252, 0) 30%, rgba(255, 250, 252, 0) 75%, var(--ground) 100%);
 }
 .hero--film .hero__bubbles {
   z-index: 1;
@@ -3769,7 +3769,7 @@ body {
   width: 40px;
   height: 40px;
   padding: 0;
-  border: 1px solid rgba(138, 98, 68, 0.3);
+  border: 1px solid rgba(216, 27, 96, 0.3);
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.8);
   color: var(--rose);
@@ -3837,7 +3837,7 @@ body {
   background: var(--paper);
   border: 1px solid var(--pink-200);
   border-radius: var(--r-lg);
-  box-shadow: 0 14px 28px -22px rgba(90, 64, 40, 0.45);
+  box-shadow: 0 14px 28px -22px rgba(173, 20, 87, 0.45);
 }
 .rv .stars {
   display: inline-flex;
@@ -4002,7 +4002,7 @@ body {
     -webkit-backdrop-filter: blur(14px);
     backdrop-filter: blur(14px);
     border-top: 1px solid var(--pink-200);
-    box-shadow: 0 -10px 30px -20px rgba(90, 64, 40, 0.4);
+    box-shadow: 0 -10px 30px -20px rgba(173, 20, 87, 0.4);
     transform: translateY(110%);
     transition: transform 320ms var(--ease-out);
   }
@@ -4030,10 +4030,10 @@ body {
 
 /* Header: a soft frosted bar once the page scrolls under it. */
 .header[data-solid="true"] {
-  background: rgba(250, 249, 246, 0.86);
+  background: rgba(255, 250, 252, 0.86);
   -webkit-backdrop-filter: saturate(1.4) blur(14px);
   backdrop-filter: saturate(1.4) blur(14px);
-  border-bottom-color: rgba(138, 98, 68, 0.14);
+  border-bottom-color: rgba(216, 27, 96, 0.14);
 }
 
 /* Trust strip: the four promises evenly spaced (2 × 2 on phones). */
@@ -4162,4 +4162,398 @@ body {
   .pcard__name {
     font-size: 0.875rem;
   }
+}
+
+/* ═══════════════ Sprint: reference-style polish (ticker, pill menu, floating trust card, card buttons, promo) ═══════════════ */
+
+/* Crisper, bolder text: whole-number weights render sharper than in-between ones, especially on Windows. */
+body {
+  font-weight: 500;
+  color: #1a1715;
+}
+.section__intro,
+.pcard__meta,
+.hero__lede,
+.pdp__desc,
+.step__text p,
+.rv__detail {
+  font-weight: 500;
+  color: #3d3631;
+}
+.pcard__name,
+.rv__name,
+.cat__count {
+  font-weight: 700;
+}
+.section__title,
+.page__title,
+.hero__title,
+.cat__name,
+.rv__quote {
+  font-weight: 600;
+}
+.btn,
+.btn--lg {
+  font-weight: 700;
+}
+
+/* Ticker above the header: the shop's promises drifting left to right. */
+.ticker {
+  overflow: hidden;
+  background: linear-gradient(90deg, #d81b60, #ec407a 50%, #d81b60);
+  color: #fff;
+}
+.ticker__track {
+  display: flex;
+  width: max-content;
+  margin: 0;
+  padding: 9px 0;
+  list-style: none;
+  animation: marquee-ltr var(--ticker-s, 50s) linear infinite;
+}
+.ticker:hover .ticker__track {
+  animation-play-state: paused;
+}
+.ticker__track li {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding-inline: 22px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.ticker__dot {
+  color: var(--gold-soft);
+  font-size: 0.75rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  /* Kept moving (the client asked for it), a little slower; beats the site-wide !important stop. */
+  .ticker__track {
+    animation-duration: calc(var(--ticker-s, 50s) * 1.5) !important;
+  }
+}
+/* The homepage hero slides under the header; the ticker sits above both. */
+.ticker + .header[data-overlay="true"],
+.ticker + .announce + .header[data-overlay="true"] {
+  margin-bottom: calc(-1 * var(--header-h));
+}
+
+/* Menu links as soft pills with a hover fill, as asked by the team. */
+@media (min-width: 1180px) {
+  .nav-desk ul {
+    gap: 6px;
+  }
+  .nav-desk a {
+    padding: 9px 16px;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    font-weight: 700;
+    transition: background-color 200ms var(--ease-out), border-color 200ms var(--ease-out), color 200ms var(--ease-out), transform 200ms var(--ease-out);
+  }
+  .nav-desk a:hover {
+    background: var(--pink-100);
+    border-color: var(--pink-300);
+    color: var(--rose);
+    transform: translateY(-1px);
+  }
+  .nav-desk a[aria-current="page"] {
+    background: var(--rose);
+    border-color: var(--rose);
+    color: #fff;
+  }
+}
+
+/* Trust strip as a floating white card over the bottom of the hero. */
+.trust {
+  position: relative;
+  z-index: 3;
+  margin-top: -56px;
+  padding-inline: var(--gutter);
+  background: transparent;
+}
+.trust__list {
+  max-width: calc(var(--max) - 2 * var(--gutter));
+  padding: 22px clamp(18px, 3vw, 40px);
+  background: #fff;
+  border: 1px solid var(--pink-200);
+  border-radius: 22px;
+  box-shadow: 0 24px 48px -28px rgba(173, 20, 87, 0.45);
+}
+.trust__list li {
+  gap: 12px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+.trust__list svg {
+  flex: none;
+  box-sizing: content-box;
+  width: 20px;
+  height: 20px;
+  padding: 10px;
+  border-radius: 50%;
+  background: var(--pink-100);
+  color: var(--rose);
+}
+@media (min-width: 900px) {
+  .trust__list li + li {
+    padding-left: clamp(12px, 2vw, 28px);
+    border-left: 1px solid var(--pink-200);
+  }
+}
+
+/* Product cards: "Add to bag" always visible under the price. */
+.pcard__cta {
+  min-height: 42px;
+  margin-top: 12px;
+  font-size: 0.75rem;
+}
+.pcard__buy {
+  padding-top: 12px;
+}
+
+/* Promo banner. */
+.promo-wrap {
+  padding-block: clamp(24px, 4vw, 48px);
+}
+.promo {
+  position: relative;
+  display: grid;
+  overflow: hidden;
+  border-radius: 28px;
+  background: linear-gradient(120deg, #d81b60 0%, #e91e63 55%, #f48fb1 100%);
+  color: #fff;
+  box-shadow: 0 30px 60px -36px rgba(173, 20, 87, 0.6);
+}
+.promo__art {
+  position: relative;
+  min-height: 220px;
+}
+.promo__img {
+  object-fit: cover;
+  object-position: 65% 60%;
+}
+.promo__text {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: 12px;
+  padding: clamp(28px, 4vw, 56px);
+}
+.promo__eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-soft);
+}
+.promo__title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 1.4rem + 2.4vw, 3.2rem);
+  font-weight: 600;
+  line-height: 1.05;
+  color: #fff;
+}
+.promo__lede {
+  max-width: 42ch;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.92);
+}
+.btn--light {
+  margin-top: 8px;
+  background: #fff;
+  color: var(--rose);
+}
+.btn--light:hover {
+  background: var(--pink-50);
+}
+@media (min-width: 900px) {
+  .promo {
+    grid-template-columns: 1.1fr 1fr;
+    min-height: 320px;
+  }
+  .promo__art {
+    -webkit-mask-image: linear-gradient(90deg, #000 70%, transparent);
+    mask-image: linear-gradient(90deg, #000 70%, transparent);
+  }
+}
+
+/* Hero text over the film: a firmer veil behind the words so they never look soft. */
+.hero__veil {
+  background:
+    radial-gradient(ellipse 58% 55% at 50% 50%, rgba(255, 246, 250, 0.94) 0%, rgba(255, 246, 250, 0.75) 60%, rgba(255, 246, 250, 0.4) 100%),
+    linear-gradient(180deg, rgba(255, 250, 252, 0.55) 0%, rgba(255, 250, 252, 0) 30%, rgba(255, 250, 252, 0) 75%, var(--ground) 100%);
+}
+.hero--film .hero__lede {
+  font-weight: 600;
+  color: #2b2420;
+}
+
+/* Phones: trust card text on one or two lines, and the film's pause button clear of the card. */
+@media (max-width: 699px) {
+  .trust__list li {
+    gap: 10px;
+    font-size: 0.75rem;
+    letter-spacing: 0.03em;
+    line-height: 1.3;
+  }
+  .trust__list svg {
+    width: 16px;
+    height: 16px;
+    padding: 8px;
+  }
+  .hero__filmbtn {
+    top: calc(var(--header-h) + 52px);
+    bottom: auto;
+  }
+}
+
+/* ═══════════════ Pink theme (as on the team's reference) ═══════════════ */
+/* Headings in Red Hat Display bold, like the reference: the thin serif looked soft/broken on Windows screens. */
+:root {
+  --font-display: var(--font-sans), "Red Hat Display", system-ui, sans-serif;
+}
+h1,
+h2,
+h3,
+.hero__title,
+.page__title,
+.section__title,
+.pdp__title,
+.footer__title,
+.footer__brand,
+.set__name,
+.step__title,
+.cat__name,
+.promo__title,
+.wish-empty__title,
+.label__en {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+.hero__title {
+  font-size: clamp(2.5rem, 1.3rem + 4vw, 4.4rem);
+  line-height: 1.04;
+}
+.section__title,
+.page__title {
+  font-size: clamp(1.75rem, 1.2rem + 1.8vw, 2.6rem);
+  line-height: 1.1;
+}
+.cat__name {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.rv__quote {
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.hero__title {
+  color: #1a1418;
+}
+
+/* Darker, firmer body text everywhere. */
+body {
+  font-weight: 500;
+  color: #1f141a;
+}
+.section__intro,
+.pcard__meta,
+.hero__lede,
+.pdp__desc,
+.step__text p,
+.rv__detail,
+.muted {
+  font-weight: 500;
+  color: #42313a;
+}
+.nav-desk a,
+.nav a,
+.trust__list li,
+.btn,
+.pcard__name,
+.pcard__brand,
+.price {
+  font-weight: 700;
+}
+.nav-desk a {
+  font-size: 0.875rem;
+}
+
+/* Pink buttons and accents. */
+.btn--primary {
+  background: linear-gradient(135deg, #d81b60, #ec407a);
+  color: #fff;
+  box-shadow: 0 10px 22px -12px rgba(216, 27, 96, 0.7);
+}
+.btn--primary:hover {
+  background: linear-gradient(135deg, #ad1457, #d81b60);
+}
+.btn--ghost {
+  background: #fff;
+  border-color: #f19bbd;
+  color: #d81b60;
+}
+.ticker {
+  background: linear-gradient(90deg, #ad1457, #d81b60 50%, #ad1457);
+}
+.promo {
+  background: linear-gradient(120deg, #d81b60 0%, #ec407a 55%, #f48fb1 100%);
+}
+.footer .btn--primary {
+  background: #f8bbd0;
+  color: #1f141a;
+}
+
+/* Hero: soft pink veil over the film, so the text stays sharp and the page reads pink like the reference. */
+.hero--film {
+  background-color: #fde4ee;
+}
+.hero__veil {
+  background:
+    radial-gradient(ellipse 58% 55% at 50% 50%, rgba(255, 246, 250, 0.94) 0%, rgba(255, 228, 240, 0.78) 60%, rgba(248, 187, 208, 0.45) 100%),
+    linear-gradient(180deg, rgba(255, 250, 252, 0.5) 0%, rgba(255, 250, 252, 0) 30%, rgba(255, 250, 252, 0) 75%, var(--ground) 100%);
+}
+
+/* Homepage FAQ: heading on the left, questions on the right. */
+.home-faq__grid {
+  display: grid;
+  gap: 28px;
+}
+.home-faq__head {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 12px;
+}
+.home-faq__list {
+  margin-top: 0;
+  padding: 8px 24px;
+  background: #fff;
+  border: 1px solid var(--pink-200);
+  border-radius: 22px;
+}
+.home-faq__list .faq__item:last-child {
+  border-bottom: 0;
+}
+@media (min-width: 900px) {
+  .home-faq__grid {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+    gap: 64px;
+  }
+  .home-faq__head {
+    position: sticky;
+    top: calc(var(--header-h) + 24px);
+  }
+}
+
+/* Product page: small source photos are not blown up to the full frame, so they stay sharp. */
+.gallery__img--small {
+  padding: 19% !important;
 }

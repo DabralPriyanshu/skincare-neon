@@ -45,6 +45,16 @@ export const de: Messages = {
     pauseVideo: "Hintergrundvideo anhalten",
     playVideo: "Hintergrundvideo abspielen",
   },
+  ticker: [
+    "Rückgabe innerhalb von 7 Tagen",
+    "Das Beste aus koreanischer Hautpflege, für dich ausgewählt",
+  ],
+  promo: {
+    eyebrow: "Versand aus Zürich",
+    title: "Gratis Versand ab CHF 80",
+    text: "Stell deine Routine zusammen und lass sie dir in die ganze Schweiz liefern, mit 7 Tagen Bedenkzeit.",
+    cta: "Alle Produkte ansehen",
+  },
   trust: {
     label: "Unsere Standards",
     items: [
@@ -159,7 +169,7 @@ export const de: Messages = {
     ingredients: "Wichtigste Inhaltsstoffe",
     shippingTitle: "Versand und Rückgabe",
     shippingText:
-      "Versand mit der Schweizerischen Post innerhalb der Schweiz, in der Regel in 2–4 Werktagen. Der Versand kostet CHF 9.00 und ist ab einem Bestellwert von CHF 80.00 kostenlos. Ungeöffnete, einwandfreie Produkte können innerhalb von 14 Tagen nach Erhalt zurückgegeben werden; die Rücksendekosten trägt der Käufer. Bitte kontaktiere uns vor der Rücksendung.",
+      "Versand mit der Schweizerischen Post innerhalb der Schweiz, in der Regel in 2–4 Werktagen. Der Versand kostet CHF 9.00 und ist ab einem Bestellwert von CHF 80.00 kostenlos. Ungeöffnete, einwandfreie Produkte können innerhalb von 7 Tagen nach Erhalt zurückgegeben werden; die Rücksendekosten trägt der Käufer. Bitte kontaktiere uns vor der Rücksendung.",
     related: "Passt gut zu",
     noPhoto: "Noch kein Foto",
     photos: "Produktfotos",

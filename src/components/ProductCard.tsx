@@ -52,13 +52,6 @@ export function ProductCard({ product, sizes = "(min-width: 1100px) 25vw, (min-w
           {stock <= 0 ? <span className="seal seal--muted">{t.product.soldOut}</span> : null}
         </div>
         <WishlistButton productId={product.id} name={product.title} />
-        {product.enableVariants ? (
-          <Link href={href} className="btn btn--primary pcard__quick">
-            {t.product.chooseOptions}
-          </Link>
-        ) : (
-          <AddToBag className="btn btn--primary pcard__quick" productId={product.id} name={product.title} stock={stock} />
-        )}
       </div>
       <div className="pcard__body">
         {/* Every row is always there (empty when the product has no value) so all cards line up. */}
@@ -83,6 +76,14 @@ export function ProductCard({ product, sizes = "(min-width: 1100px) 25vw, (min-w
           <Price price={price} compareAt={compareAt} off={off} />
           {low && <span className="pcard__low">{fmt(t.product.stockLow, { n: stock })}</span>}
         </div>
+        {/* Always visible, as on the reference design (no hover needed, works the same on phones). */}
+        {product.enableVariants ? (
+          <Link href={href} className="btn btn--primary btn--block pcard__cta">
+            {t.product.chooseOptions}
+          </Link>
+        ) : (
+          <AddToBag className="btn btn--primary btn--block pcard__cta" productId={product.id} name={product.title} stock={stock} />
+        )}
       </div>
     </article>
   );

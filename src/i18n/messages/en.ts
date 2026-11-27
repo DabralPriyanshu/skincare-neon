@@ -46,6 +46,16 @@ export const en = {
     pauseVideo: "Pause background video",
     playVideo: "Play background video",
   },
+  ticker: [
+    "Returns within 7 days",
+    "The best of Korean skincare, handpicked for you",
+  ],
+  promo: {
+    eyebrow: "Shipped from Zürich",
+    title: "Free shipping from CHF 80",
+    text: "Build your routine and get it delivered across Switzerland, with 7 days to change your mind.",
+    cta: "Shop all products",
+  },
   trust: {
     label: "Our standards",
     items: [
@@ -160,7 +170,7 @@ export const en = {
     ingredients: "Key ingredients",
     shippingTitle: "Shipping and returns",
     shippingText:
-      "Shipped with Swiss Post within Switzerland, usually in 2–4 working days. Shipping is CHF 9.00 and free from an order of CHF 80.00. Unopened, flawless products can be returned within 14 days of receipt; the return costs are borne by the buyer. Please contact us before sending anything back.",
+      "Shipped with Swiss Post within Switzerland, usually in 2–4 working days. Shipping is CHF 9.00 and free from an order of CHF 80.00. Unopened, flawless products can be returned within 7 days of receipt; the return costs are borne by the buyer. Please contact us before sending anything back.",
     related: "Pairs well with",
     noPhoto: "No photo yet",
     photos: "Product photos",

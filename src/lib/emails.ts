@@ -152,7 +152,7 @@ function localeOf(req?: Partial<PayloadRequest> | null): Locale {
 
 type Layout = { locale: Locale; title: string; body: string; button?: { label: string; href: string }; footer?: boolean };
 
-const PINK_LINE = "1px solid #e6d6c2";
+const PINK_LINE = "1px solid #f8cadb";
 
 /** Absolute image address; Gmail and other mail apps can't load relative paths. */
 function imageURL(media: number | Media | null | undefined): string | undefined {
@@ -168,8 +168,8 @@ const productLink = (product: Product) => `${site()}/products/${encodeURICompone
 
 function thumb(src: string | undefined, alt: string, size: number) {
   return src
-    ? `<img src="${escape(src)}" width="${size}" height="${size}" alt="${escape(alt)}" style="display:block;width:${size}px;height:${size}px;object-fit:contain;border-radius:12px;background:#f7f2eb;border:0">`
-    : `<div style="width:${size}px;height:${size}px;border-radius:12px;background:#f7f2eb"></div>`;
+    ? `<img src="${escape(src)}" width="${size}" height="${size}" alt="${escape(alt)}" style="display:block;width:${size}px;height:${size}px;object-fit:contain;border-radius:12px;background:#fff1f6;border:0">`
+    : `<div style="width:${size}px;height:${size}px;border-radius:12px;background:#fff1f6"></div>`;
 }
 
 function footerHTML(locale: Locale) {
@@ -183,10 +183,10 @@ function footerHTML(locale: Locale) {
 }
 
 function layout({ locale, title, body, button, footer = true }: Layout) {
-  return `<!doctype html><html lang="${locale}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0;padding:24px 12px;background:#f7f2eb;font-family:'Red Hat Display','Helvetica Neue',Arial,sans-serif;color:#111111;line-height:1.6">
+  return `<!doctype html><html lang="${locale}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0;padding:24px 12px;background:#fff1f6;font-family:'Red Hat Display','Helvetica Neue',Arial,sans-serif;color:#111111;line-height:1.6">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border:${PINK_LINE};border-radius:24px">
-<tr><td style="padding:28px 32px 0;font-size:20px;font-weight:700"><a href="${escape(site())}" style="color:#111111;text-decoration:none">${escape(BRAND)}</a><span style="color:#8a6244;font-size:13px;font-weight:500;padding-left:10px" lang="ko">한국 스킨케어</span></td></tr>
+<tr><td style="padding:28px 32px 0;font-size:20px;font-weight:700"><a href="${escape(site())}" style="color:#111111;text-decoration:none">${escape(BRAND)}</a><span style="color:#d81b60;font-size:13px;font-weight:500;padding-left:10px" lang="ko">한국 스킨케어</span></td></tr>
 <tr><td style="padding:20px 32px 32px"><h1 style="margin:0 0 14px;font-size:24px;line-height:1.25">${escape(title)}</h1>${body}
 ${button ? `<p style="margin:26px 0 0"><a href="${escape(button.href)}" style="display:inline-block;padding:13px 26px;background:#111111;color:#ffffff;text-decoration:none;border-radius:999px;font-weight:600">${escape(button.label)}</a></p>` : ""}
 </td></tr>${footer ? footerHTML(locale) : ""}</table></td></tr></table></body></html>`;
@@ -224,8 +224,8 @@ function productGrid(products: Product[]) {
     `<td width="50%" valign="top" style="padding:8px"><a href="${escape(productLink(p))}" style="color:#111111;text-decoration:none;display:block">
 ${
       firstImage(p)
-        ? `<img src="${escape(firstImage(p))}" width="230" alt="${escape(p.title)}" style="display:block;width:100%;max-width:230px;height:auto;border-radius:14px;background:#f7f2eb;border:0">`
-        : `<div style="width:100%;height:160px;border-radius:14px;background:#f7f2eb"></div>`
+        ? `<img src="${escape(firstImage(p))}" width="230" alt="${escape(p.title)}" style="display:block;width:100%;max-width:230px;height:auto;border-radius:14px;background:#fff1f6;border:0">`
+        : `<div style="width:100%;height:160px;border-radius:14px;background:#fff1f6"></div>`
     }
 <p style="margin:10px 0 2px;font-size:15px;font-weight:600;line-height:1.3">${escape(p.title)}</p>
 ${p.tagline ? `<p style="margin:0;font-size:13px;color:#595959">${escape(p.tagline)}</p>` : ""}
@@ -276,7 +276,7 @@ export const sendWelcomeEmail: CollectionAfterChangeHook<User> = async ({ doc, o
           locale,
           title: name ? `${t.hello} ${name}` : t.hello,
           body: `<p style="margin:0 0 10px">${escape(t.welcome)}</p>
-<p style="margin:0 0 24px;padding:12px 16px;background:#f7f2eb;border-radius:14px;font-size:14px">${escape(t.perks)}</p>
+<p style="margin:0 0 24px;padding:12px 16px;background:#fff1f6;border-radius:14px;font-size:14px">${escape(t.perks)}</p>
 <p style="margin:0 0 20px"><a href="${escape(`${site()}/shop`)}" style="display:inline-block;padding:13px 26px;background:#111111;color:#ffffff;text-decoration:none;border-radius:999px;font-weight:600">${escape(t.welcomeButton)}</a></p>
 ${products.length ? `<h2 style="margin:28px 0 8px;font-size:18px">${escape(t.picks)}</h2>${productGrid(products)}
 <p style="margin:16px 0 0"><a href="${escape(`${site()}/shop`)}" style="color:#111111;font-weight:600">${escape(t.shopAll)} →</a></p>` : ""}`,
@@ -398,11 +398,11 @@ ${showPrices ? total(t.subtotal, formatCHF(sum)) : ""}${showPrices ? total(t.shi
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0">${[t.next1, t.next2, t.next3]
           .map(
             (step, i) =>
-              `<tr><td width="34" valign="top" style="padding:4px 0"><span style="display:inline-block;width:24px;height:24px;line-height:24px;text-align:center;border-radius:999px;background:#f1e8dc;color:#8a6244;font-weight:700;font-size:13px">${i + 1}</span></td><td style="padding:4px 0">${escape(step)}</td></tr>`,
+              `<tr><td width="34" valign="top" style="padding:4px 0"><span style="display:inline-block;width:24px;height:24px;line-height:24px;text-align:center;border-radius:999px;background:#fde4ee;color:#d81b60;font-weight:700;font-size:13px">${i + 1}</span></td><td style="padding:4px 0">${escape(step)}</td></tr>`,
           )
           .join("")}</table>`
       : opts.next === "shipped"
-        ? `<p style="margin:18px 0 0;padding:12px 16px;background:#f7f2eb;border-radius:14px;font-size:14px">${escape(t.shippedNote)}</p>`
+        ? `<p style="margin:18px 0 0;padding:12px 16px;background:#fff1f6;border-radius:14px;font-size:14px">${escape(t.shippedNote)}</p>`
         : "";
 
   return `<p style="margin:0 0 18px">${escape(intro)}</p><p style="margin:0 0 4px;font-weight:700">${escape(fill(t.orderNo, { id: order.id }))}</p>
@@ -420,7 +420,7 @@ export async function sendReturnEmails(payload: Payload, order: Order, reason: s
   const to = order.customerEmail || customer?.email || undefined;
   const shop = process.env.STORE_NOTIFICATION_EMAIL || process.env.NEXT_PUBLIC_CONTACT_EMAIL;
   if (!shop) throw new Error("No shop address: set STORE_NOTIFICATION_EMAIL.");
-  const reasonHTML = `<p style="margin:0 0 18px;padding:12px 16px;background:#f7f2eb;border-radius:14px;white-space:pre-wrap">${escape(reason)}</p>`;
+  const reasonHTML = `<p style="margin:0 0 18px;padding:12px 16px;background:#fff1f6;border-radius:14px;white-space:pre-wrap">${escape(reason)}</p>`;
 
   await payload.sendEmail({
     to: shop,

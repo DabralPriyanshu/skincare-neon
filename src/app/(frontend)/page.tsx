@@ -3,9 +3,10 @@ import { Hero } from "@/components/Hero";
 import {
   CategoryTiles,
   Ingredients,
+  PromoBanner,
   Reviews,
   Routine,
-  Story,
+  HomeFaq,
   TrustStrip,
   type CategoryTile,
   type RoutineStep,
@@ -57,7 +58,7 @@ export default async function HomePage() {
     bestsellers = tagged.docs;
   }
 
-  const [newest, categories, all] = await Promise.all([
+  const [newest, categories, all, faqs] = await Promise.all([
     payload.find({
       collection: "products",
       where: { _status: { equals: "published" } },
@@ -75,6 +76,7 @@ export default async function HomePage() {
       locale,
       select: { categories: true, gallery: true, badge: true },
     }),
+    payload.find({ collection: "faqs", sort: "order", limit: 6, depth: 0, locale }),
   ]);
   const tiles = categoryTiles(categories.docs, all.docs as Product[]);
 
@@ -98,13 +100,14 @@ export default async function HomePage() {
         more={{ href: "/shop?badge=bestseller", label: t.site.viewAll }}
       />
       <CategoryTiles tiles={tiles} />
+      <PromoBanner />
       <Reviews
         reviews={(home.reviews ?? []).map((r) => ({ name: r.name, rating: r.rating, quote: r.quote, detail: r.detail }))}
       />
       <Routine steps={steps} />
       <Ingredients />
       <Carousel id="new" korean={SECTION_KO.newest} title={t.home.newest} products={newest.docs} more={{ href: "/shop?sort=newest", label: t.site.viewAll }} />
-      <Story />
+      <HomeFaq faqs={faqs.docs.map((f) => ({ id: f.id, question: f.question, answer: f.answer }))} />
     </>
   );
 }

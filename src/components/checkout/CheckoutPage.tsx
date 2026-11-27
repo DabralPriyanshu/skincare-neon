@@ -262,7 +262,7 @@ export function CheckoutPage() {
                 appearance: {
                   theme: "stripe",
                   variables: {
-                    colorPrimary: "#8a6244",
+                    colorPrimary: "#d81b60",
                     colorText: "#1c1c1c",
                     colorDanger: "#b32e5c",
                     borderRadius: "12px",

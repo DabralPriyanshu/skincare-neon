@@ -76,6 +76,61 @@ export async function CategoryTiles({ tiles }: { tiles: CategoryTile[] }) {
   );
 }
 
+/** Wide banner between sections, as on the reference design, with the shop's real offer (free shipping). */
+export async function PromoBanner() {
+  const { t } = await getI18n();
+  const p = t.promo;
+  return (
+    <section className="section promo-wrap" aria-labelledby="promo-title">
+      <div className="promo">
+        <div className="promo__art">
+          <Image src="/images/zkb/hero.webp" alt="" fill sizes="(min-width: 900px) 45vw, 100vw" className="promo__img" />
+        </div>
+        <div className="promo__text">
+          <p className="promo__eyebrow">{p.eyebrow}</p>
+          <h2 id="promo-title" className="promo__title">
+            {p.title}
+          </h2>
+          <p className="promo__lede">{p.text}</p>
+          <Link className="btn btn--light" href="/shop">
+            {p.cta} <span aria-hidden="true">→</span>
+          </Link>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/** Homepage FAQ: the first questions from Site > FAQ in the admin, opening in place, with a link to all of them. */
+export async function HomeFaq({ faqs }: { faqs: { id: number | string; question: string; answer: string }[] }) {
+  if (!faqs.length) return null;
+  const { t } = await getI18n();
+  return (
+    <section className="section home-faq" id="faq" aria-labelledby="home-faq-title">
+      <div className="home-faq__grid">
+        <div className="home-faq__head">
+          <Korean className="ko--section">자주 묻는 질문</Korean>
+          <h2 id="home-faq-title" className="section__title">
+            {t.site.faqTitle}
+          </h2>
+          <p className="section__intro">{t.site.faqIntro}</p>
+          <Link className="btn btn--ghost" href="/faq">
+            {t.site.viewAll} <span aria-hidden="true">→</span>
+          </Link>
+        </div>
+        <div className="faq home-faq__list">
+          {faqs.map((f, i) => (
+            <details key={f.id} className="faq__item" open={i === 0}>
+              <summary>{f.question}</summary>
+              <p>{f.answer}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 /** "Our brands": every brand that has a product in the shop, linking to its filtered shop page. */
 export async function BrandsStrip({ brands }: { brands: Pick<Brand, "id" | "name" | "slug">[] }) {
   if (!brands.length) return null;
