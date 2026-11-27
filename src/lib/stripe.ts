@@ -6,6 +6,7 @@ import Stripe from "stripe";
 import type { Transaction } from "@/payload-types";
 
 import { shippingFor } from "./shipping";
+import { stripeWebhooks } from "./stripeWebhooks";
 
 type Options = { secretKey: string; publishableKey: string; webhookSecret: string };
 type Rel = number | { id: number } | null | undefined;
@@ -51,7 +52,7 @@ async function priceLines(payload: Payload, items: CartItem[]) {
  * Here the bag and address live in our transaction record and the total is calculated from current prices.
  */
 export function shopStripe({ secretKey, publishableKey, webhookSecret }: Options): PaymentAdapter {
-  const base = stripeAdapter({ secretKey, publishableKey, webhookSecret });
+  const base = stripeAdapter({ secretKey, publishableKey, webhookSecret, webhooks: stripeWebhooks as never });
   const client = () => {
     if (!secretKey || secretKey === "sk_test_") throw new Error("STRIPE_SECRET_KEY is missing.");
     return new Stripe(secretKey);
