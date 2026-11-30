@@ -5341,9 +5341,9 @@ body {
 .hx__media {
   position: relative;
   overflow: hidden;
-  margin-top: 15px;
+  margin-top: 28px;
   /* Sized to the screen so the headline, photo and buttons all fit in the first view at 100% zoom. */
-  height: clamp(260px, calc(100svh - 470px), 560px);
+  height: clamp(260px, calc(100svh - 483px), 560px);
   border-radius: 32px;
 }
 .hx__media img {
