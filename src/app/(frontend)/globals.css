@@ -4629,7 +4629,7 @@ body {
 }
 .hero__photo {
   position: relative;
-  aspect-ratio: 5 / 4;
+  aspect-ratio: 16 / 11;
   overflow: hidden;
   border-radius: 28px;
   background: #fff;
@@ -5012,4 +5012,10 @@ body {
 }
 .hero--photo .hero__ship {
   flex-basis: 100%;
+}
+/* Desktop: the photo runs into the right gutter, keeping just enough room for the sticker. */
+@media (min-width: 900px) {
+  .hero--photo .hero__visual {
+    margin-inline-end: min(0px, calc(56px - var(--gutter) - max(0px, (100vw - var(--max)) / 2)));
+  }
 }
