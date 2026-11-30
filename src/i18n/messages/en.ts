@@ -45,6 +45,11 @@ export const en = {
     imageAlt: "Four women with closed eyes, each holding a fresh flower to her cheek",
     pauseVideo: "Pause background video",
     playVideo: "Play background video",
+    facts: {
+      label: "The shop at a glance",
+      products: { one: "{n} product", other: "{n} products" },
+      brands: { one: "{n} Korean brand", other: "{n} Korean brands" },
+    },
   },
   ticker: [
     "Returns within 7 days",

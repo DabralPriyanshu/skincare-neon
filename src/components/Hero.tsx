@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 
+import { plural } from "@/i18n/format";
 import { getI18n } from "@/i18n/server";
 import { SECTION_KO } from "@/lib/korean";
 
@@ -22,8 +23,17 @@ const BUBBLES = [
  * Split hero: headline on the left, studio photo on the right. On phones the photo stacks under the text,
  * so it never sits on top of the words.
  */
-export async function Hero({ title, lede }: { title?: string | null; lede?: string | null }) {
-  const { t } = await getI18n();
+export async function Hero({
+  title,
+  lede,
+  facts,
+}: {
+  title?: string | null;
+  lede?: string | null;
+  /** Live shop numbers shown under the buttons. */
+  facts?: { products: number; brands: number };
+}) {
+  const { locale, t } = await getI18n();
   return (
     <section className="hero hero--photo" aria-labelledby="hero-title">
       <div className="hero__bubbles" aria-hidden="true">
@@ -46,6 +56,13 @@ export async function Hero({ title, lede }: { title?: string | null; lede?: stri
               {t.site.guide}
             </Link>
           </div>
+          {facts && facts.products > 0 && (
+            <ul className="hero__facts" role="list" aria-label={t.hero.facts.label}>
+              <li>{plural(locale, facts.products, t.hero.facts.products)}</li>
+              {facts.brands > 0 && <li>{plural(locale, facts.brands, t.hero.facts.brands)}</li>}
+              <li>{t.promo.title}</li>
+            </ul>
+          )}
         </div>
         <div className="hero__photo">
           <Image

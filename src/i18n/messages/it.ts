@@ -44,6 +44,11 @@ export const it: Messages = {
     imageAlt: "Quattro donne con gli occhi chiusi, ognuna tiene un fiore fresco contro la guancia",
     pauseVideo: "Metti in pausa il video di sfondo",
     playVideo: "Riproduci il video di sfondo",
+    facts: {
+      label: "Il negozio in breve",
+      products: { one: "{n} prodotto", other: "{n} prodotti" },
+      brands: { one: "{n} marchio coreano", other: "{n} marchi coreani" },
+    },
   },
   ticker: [
     "Resi entro 7 giorni",

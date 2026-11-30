@@ -74,11 +74,15 @@ export default async function HomePage() {
       pagination: false,
       depth: 1,
       locale,
-      select: { categories: true, gallery: true, badge: true },
+      select: { categories: true, gallery: true, badge: true, brand: true },
     }),
     payload.find({ collection: "faqs", sort: "order", limit: 6, depth: 0, locale }),
   ]);
   const tiles = categoryTiles(categories.docs, all.docs as Product[]);
+  const brandIds = new Set(
+    (all.docs as Product[]).map((p) => (typeof p.brand === "object" ? p.brand?.id : p.brand)).filter(Boolean),
+  );
+  const facts = { products: all.docs.length, brands: brandIds.size };
 
   const steps: RoutineStep[] = (home.routine ?? []).map((s) => ({
     title: s.title,
@@ -89,7 +93,7 @@ export default async function HomePage() {
 
   return (
     <>
-      <Hero title={home.hero?.title} lede={home.hero?.lede} />
+      <Hero title={home.hero?.title} lede={home.hero?.lede} facts={facts} />
       <TrustStrip />
       <Carousel
         id="bestsellers"

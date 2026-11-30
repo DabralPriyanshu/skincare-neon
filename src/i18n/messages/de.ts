@@ -44,6 +44,11 @@ export const de: Messages = {
     imageAlt: "Vier Frauen mit geschlossenen Augen, jede hält eine frische Blume an ihre Wange",
     pauseVideo: "Hintergrundvideo anhalten",
     playVideo: "Hintergrundvideo abspielen",
+    facts: {
+      label: "Der Shop auf einen Blick",
+      products: { one: "{n} Produkt", other: "{n} Produkte" },
+      brands: { one: "{n} koreanische Marke", other: "{n} koreanische Marken" },
+    },
   },
   ticker: [
     "Rückgabe innerhalb von 7 Tagen",

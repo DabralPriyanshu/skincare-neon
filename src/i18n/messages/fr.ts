@@ -44,6 +44,11 @@ export const fr: Messages = {
     imageAlt: "Quatre femmes, les yeux fermés, tenant chacune une fleur fraîche contre sa joue",
     pauseVideo: "Mettre la vidéo en pause",
     playVideo: "Lire la vidéo",
+    facts: {
+      label: "La boutique en bref",
+      products: { one: "{n} produit", other: "{n} produits" },
+      brands: { one: "{n} marque coréenne", other: "{n} marques coréennes" },
+    },
   },
   ticker: [
     "Retours sous 7 jours",

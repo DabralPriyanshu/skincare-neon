@@ -4568,26 +4568,68 @@ body {
   padding: calc(var(--header-h) + 40px) 0 96px;
   background: linear-gradient(180deg, #fde4ee 0%, var(--pink-50) 60%, var(--ground) 100%);
 }
+/* The photo column is the wider one and sets the hero's height (it is taller than the copy in every language),
+   so switching language never moves the photo or the sections below. */
 .hero--photo .hero__inner {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.25fr);
   align-items: center;
-  gap: clamp(32px, 5vw, 72px);
+  gap: clamp(28px, 4vw, 56px);
 }
 .hero--photo .hero__copy {
   max-width: 34rem;
 }
 .hero--photo .hero__title {
-  max-width: 14ch;
+  max-width: 17ch;
+  font-size: clamp(2.125rem, 1.1rem + 2.4vw, 3.25rem);
+  line-height: 1.06;
+  text-wrap: balance;
 }
 .hero--photo .hero__lede {
-  max-width: 38ch;
+  max-width: 40ch;
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
   font-weight: 600;
   color: #2b2420;
+  text-wrap: pretty;
+}
+.hero--photo .hero__actions {
+  flex-wrap: wrap;
+}
+/* Live shop numbers under the buttons: "134 products · 30 Korean brands · Free shipping from CHF 80". */
+.hero__facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #5a3a4a;
+}
+.hero__facts li {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+/* A dot before every fact (not between them), so a wrapped line never starts with a stray separator. */
+.hero__facts li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  margin-inline-end: 8px;
+  border-radius: 50%;
+  background: var(--rose);
+}
+/* Small laptops: the copy can be taller than the photo, so give the row a fixed height that fits every language. */
+@media (min-width: 900px) and (max-width: 1179px) {
+  .hero--photo .hero__inner {
+    min-height: 580px;
+  }
 }
 .hero__photo {
   position: relative;
-  aspect-ratio: 3 / 2;
+  aspect-ratio: 5 / 4;
   overflow: hidden;
   border-radius: 28px;
   background: #fff;
@@ -4615,13 +4657,26 @@ body {
   .hero--photo .hero__lede {
     margin-inline: auto;
   }
-  .hero--photo .hero__actions {
+  .hero--photo .hero__actions,
+  .hero__facts {
     justify-content: center;
   }
   .hero__photo {
     width: 100%;
-    max-width: 640px;
+    max-width: 720px;
     margin-inline: auto;
+    aspect-ratio: 3 / 2;
+  }
+}
+/* Trust card: four equal columns, so the dividers sit in the same place whatever the language's label lengths. */
+@media (min-width: 900px) {
+  .trust__list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    justify-content: stretch;
+  }
+  .trust__list li {
+    min-height: 40px;
+    line-height: 1.3;
   }
 }
 @media (max-width: 699px) {
@@ -4632,6 +4687,10 @@ body {
   .hero--photo .hero__actions .btn {
     width: 100%;
     max-width: 320px;
+  }
+  .hero__facts {
+    gap: 6px 14px;
+    font-size: 0.8125rem;
   }
 }
 
