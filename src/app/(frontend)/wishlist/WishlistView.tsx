@@ -46,7 +46,7 @@ export function WishlistView() {
 
   return (
     <div className="page">
-      <header className="page__head">
+      <header className="page__head page__head--center">
         <Korean className="ko--section">찜한 제품</Korean>
         <h1 className="page__title">{w.title}</h1>
         {!loading && shown.length > 0 && <p className="section__intro">{plural(locale, shown.length, w.count)}</p>}

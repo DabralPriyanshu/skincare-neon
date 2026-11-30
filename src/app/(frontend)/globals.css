@@ -1469,6 +1469,9 @@ button {
 .page__head {
   margin-bottom: 32px;
 }
+.page__head--center {
+  text-align: center;
+}
 .page__title {
   font-size: clamp(1.875rem, 1.3rem + 2vw, 2.75rem);
   line-height: 1.1;
