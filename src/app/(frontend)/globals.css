@@ -4731,6 +4731,20 @@ body {
     margin-inline-end: 0;
   }
 }
+/* 1320–1499 px: the four icons reach a little into the right margin, so they sit further right with room between them. */
+@media (min-width: 1320px) and (max-width: 1499px) {
+  .header__tools {
+    margin-inline-end: calc(clamp(-48px, -3vw, -24px) - 20px);
+  }
+  .header__tools .icon-btn {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+  }
+  .header__tools .icon-btn + .icon-btn {
+    margin-inline-start: 8px;
+  }
+}
 
 /* ───────────── Hero polish: eyebrow pill, accented city, stat numbers, framed photo with badge and sticker ───────────── */
 .hero__eyebrow {
