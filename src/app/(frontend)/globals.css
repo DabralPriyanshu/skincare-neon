@@ -4629,7 +4629,7 @@ body {
 }
 .hero__photo {
   position: relative;
-  aspect-ratio: 1 / 0.86;
+  aspect-ratio: 1 / 0.96;
   overflow: hidden;
   border-radius: 28px;
   background: #fff;
@@ -4665,7 +4665,7 @@ body {
     width: 100%;
     max-width: 800px;
     margin-inline: auto;
-    aspect-ratio: 3 / 2;
+    aspect-ratio: 4 / 3;
   }
 }
 /* Trust card: four equal columns, so the dividers sit in the same place whatever the language's label lengths. */
@@ -4681,7 +4681,7 @@ body {
 }
 @media (max-width: 699px) {
   .hero__photo {
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 1 / 0.9;
     border-radius: 20px;
   }
   .hero--photo .hero__actions .btn {
