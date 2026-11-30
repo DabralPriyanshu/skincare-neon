@@ -4572,7 +4572,7 @@ body {
    so switching language never moves the photo or the sections below. */
 .hero--photo .hero__inner {
   display: grid;
-  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr);
+  grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.6fr);
   align-items: center;
   gap: clamp(28px, 4vw, 56px);
 }
@@ -4629,7 +4629,7 @@ body {
 }
 .hero__photo {
   position: relative;
-  aspect-ratio: 1 / 0.96;
+  aspect-ratio: 5 / 4;
   overflow: hidden;
   border-radius: 28px;
   background: #fff;
@@ -4665,7 +4665,7 @@ body {
     width: 100%;
     max-width: 800px;
     margin-inline: auto;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 3 / 2;
   }
 }
 /* Trust card: four equal columns, so the dividers sit in the same place whatever the language's label lengths. */
@@ -4681,7 +4681,7 @@ body {
 }
 @media (max-width: 699px) {
   .hero__photo {
-    aspect-ratio: 1 / 0.9;
+    aspect-ratio: 4 / 3;
     border-radius: 20px;
   }
   .hero--photo .hero__actions .btn {
