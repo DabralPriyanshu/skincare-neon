@@ -104,7 +104,7 @@ export function Header() {
         </div>
 
         <Link className="logo" href="/" aria-label={fmt(t.header.home, { brand: BRAND })}>
-          <Image className="logo__img" src="/images/zkb/logo.webp" alt="" width={160} height={160} priority />
+          <Image className="logo__img" src="/images/zkb/logo-wordmark.png" alt="" width={287} height={124} priority />
         </Link>
 
         <div className="header__tools">

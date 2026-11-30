@@ -411,7 +411,7 @@ export async function Footer() {
       </div>
       <div className="footer__cols">
         <div>
-          <Image className="footer__logo" src="/images/zkb/logo.webp" alt="" width={96} height={96} />
+          <Image className="footer__logo" src="/images/zkb/logo-wordmark.png" alt="" width={287} height={124} />
           <p className="footer__brand">{BRAND}</p>
           <Korean>{SECTION_KO.hero}</Korean>
           <p className="footer__note">{f.note}</p>
