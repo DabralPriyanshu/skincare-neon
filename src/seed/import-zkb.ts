@@ -305,7 +305,8 @@ const pageSlugs = new Set(existingPages.docs.map((p) => p.slug));
 for (const page of demoPages) {
   const slug = PAGE_SLUG[page.key];
   if (!slug || pageSlugs.has(slug)) continue;
-  const x = (page.extra ?? {}) as Record<string, string | undefined> & { guide_sections?: { title: string; body: string; visible?: boolean }[] };
+  type Sections = { title: string; body: string; visible?: boolean }[];
+  const x = (page.extra ?? {}) as Record<string, string | undefined> & { guide_sections?: Sections; en_guide_sections?: Sections; fr_guide_sections?: Sections };
   const versions: Record<Locale, { title: string; intro?: string; html: string }> = {
     de: { title: page.title, intro: page.subtitle ?? undefined, html: page.content },
     fr: { title: x.fr_title || page.title, intro: x.fr_subtitle, html: x.fr_content || "" },
@@ -313,8 +314,9 @@ for (const page of demoPages) {
   };
   if (slug === "datenschutz") versions.de.title = "Datenschutzerklärung"; // typo in the demo
   if (slug === "guide") {
-    versions.de.html += (x.guide_sections ?? []).filter((s) => s.visible !== false).map((s) => `<h2>${s.title}</h2>${s.body}`).join("");
     for (const l of ["de", "fr", "en"] as const) {
+      const sections = (l === "de" ? x.guide_sections : x[`${l}_guide_sections`]) ?? [];
+      versions[l].html += sections.filter((s) => s.visible !== false).map((s) => `<h2>${s.title}</h2>${s.body}`).join("");
       const note = l === "de" ? x.medical_notice : x[`${l}_medical_notice`];
       if (note) versions[l].html += `<blockquote>${note}</blockquote>`;
     }

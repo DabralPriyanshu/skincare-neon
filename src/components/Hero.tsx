@@ -1,10 +1,10 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 
 import { getI18n } from "@/i18n/server";
 import { SECTION_KO } from "@/lib/korean";
 
-import { HeroFilm } from "./HeroFilm";
 import { Korean } from "./Korean";
 
 // x, y, size, drift sideways, duration, delay
@@ -19,16 +19,13 @@ const BUBBLES = [
 ];
 
 /**
- * Full-width skincare film behind a soft cream veil, with the headline centred on top.
- * The video is muted and looping, so browsers autoplay it; a small button pauses it.
- * Video: Mixkit "A young woman applies skincare moisturizing cream on her face" (#50426), Mixkit Stock Video Free License.
+ * Split hero: headline on the left, studio photo on the right. On phones the photo stacks under the text,
+ * so it never sits on top of the words.
  */
 export async function Hero({ title, lede }: { title?: string | null; lede?: string | null }) {
   const { t } = await getI18n();
   return (
-    <section className="hero hero--film" aria-labelledby="hero-title">
-      <HeroFilm />
-      <div className="hero__veil" aria-hidden="true" />
+    <section className="hero hero--photo" aria-labelledby="hero-title">
       <div className="hero__bubbles" aria-hidden="true">
         {BUBBLES.map(([x, y, s, dx, d, delay]) => (
           <span key={x + y} style={{ "--x": x, "--y": y, "--s": s, "--dx": dx, "--d": d, "--delay": delay } as CSSProperties} />
@@ -49,6 +46,16 @@ export async function Hero({ title, lede }: { title?: string | null; lede?: stri
               {t.site.guide}
             </Link>
           </div>
+        </div>
+        <div className="hero__photo">
+          <Image
+            src="/images/hero-flowers.jpg"
+            alt={t.hero.imageAlt}
+            fill
+            priority
+            quality={90}
+            sizes="(min-width: 900px) 50vw, 100vw"
+          />
         </div>
       </div>
     </section>

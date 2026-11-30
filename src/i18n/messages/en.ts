@@ -18,7 +18,7 @@ export const en = {
   },
   lang: {
     label: "Language",
-    welcome: "Welcome · Willkommen · Bienvenue",
+    welcome: "Welcome · Willkommen · Bienvenue · Benvenuti",
     title: "Choose your language",
     note: "You can change it any time at the top of the page.",
   },
@@ -42,7 +42,7 @@ export const en = {
     lede: "Korean-formulated routines, made simple and gentle on every skin.",
     shop: "Shop all products",
     routine: "Build your routine",
-    imageAlt: "Korean skincare bottles, a cushion compact and a cream jar on a marble tray with an orchid",
+    imageAlt: "Four women with closed eyes, each holding a fresh flower to her cheek",
     pauseVideo: "Pause background video",
     playVideo: "Play background video",
   },

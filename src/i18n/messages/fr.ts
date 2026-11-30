@@ -17,7 +17,7 @@ export const fr: Messages = {
   },
   lang: {
     label: "Langue",
-    welcome: "Welcome · Willkommen · Bienvenue",
+    welcome: "Welcome · Willkommen · Bienvenue · Benvenuti",
     title: "Choisissez votre langue",
     note: "Vous pouvez la changer à tout moment en haut de la page.",
   },
@@ -41,7 +41,7 @@ export const fr: Messages = {
     lede: "Des routines de formulation coréenne, simples et douces pour toutes les peaux.",
     shop: "Voir tous les produits",
     routine: "Composer ma routine",
-    imageAlt: "Flacons de soin coréens, un cushion et un pot de crème sur un plateau en marbre avec une orchidée",
+    imageAlt: "Quatre femmes, les yeux fermés, tenant chacune une fleur fraîche contre sa joue",
     pauseVideo: "Mettre la vidéo en pause",
     playVideo: "Lire la vidéo",
   },

@@ -17,7 +17,7 @@ export const de: Messages = {
   },
   lang: {
     label: "Sprache",
-    welcome: "Welcome · Willkommen · Bienvenue",
+    welcome: "Welcome · Willkommen · Bienvenue · Benvenuti",
     title: "Wähle deine Sprache",
     note: "Du kannst sie jederzeit oben auf der Seite ändern.",
   },
@@ -41,7 +41,7 @@ export const de: Messages = {
     lede: "Koreanisch formulierte Routinen, einfach und sanft zu jeder Haut.",
     shop: "Alle Produkte ansehen",
     routine: "Routine zusammenstellen",
-    imageAlt: "Koreanische Pflegeflaschen, ein Cushion und ein Cremetiegel auf einem Marmortablett mit Orchidee",
+    imageAlt: "Vier Frauen mit geschlossenen Augen, jede hält eine frische Blume an ihre Wange",
     pauseVideo: "Hintergrundvideo anhalten",
     playVideo: "Hintergrundvideo abspielen",
   },

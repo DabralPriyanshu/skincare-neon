@@ -1,5 +1,5 @@
 /** Languages offered in the shop, in the order shown in the language picker. */
-export const LOCALES = ["de", "fr", "en"] as const;
+export const LOCALES = ["de", "fr", "en", "it"] as const;
 export type Locale = (typeof LOCALES)[number];
 
 /** Product and page content is written in English first; other languages fall back to it. */
@@ -12,6 +12,7 @@ export const LOCALE_NAMES: Record<Locale, string> = {
   de: "Deutsch",
   fr: "Français",
   en: "English",
+  it: "Italiano",
 };
 
 /** Swiss regional formats for dates and numbers. */
@@ -19,6 +20,7 @@ export const INTL_LOCALE: Record<Locale, string> = {
   de: "de-CH",
   fr: "fr-CH",
   en: "en-CH",
+  it: "it-CH",
 };
 
 export const isLocale = (value: unknown): value is Locale => LOCALES.includes(value as Locale);

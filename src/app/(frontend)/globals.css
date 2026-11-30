@@ -428,52 +428,6 @@ button {
   }
 }
 
-/* Desktop language pills: "DE FR EN", the current one filled. */
-.langswitch {
-  display: inline-flex;
-  align-items: center;
-  gap: 2px;
-  padding: 3px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: var(--paper);
-}
-.langswitch[data-pending="true"] {
-  opacity: 0.55;
-}
-.langswitch__icon {
-  margin: 0 4px 0 6px;
-  color: var(--ink-2);
-}
-.langswitch__btn {
-  min-width: 34px;
-  height: 26px;
-  padding: 0 8px;
-  border: 0;
-  border-radius: 999px;
-  background: none;
-  color: var(--ink-2);
-  font: inherit;
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.06em;
-  cursor: pointer;
-  transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out);
-}
-.langswitch__btn:hover:not([aria-pressed="true"]) {
-  color: var(--ink);
-  background: var(--pink-50);
-}
-.langswitch__btn[aria-pressed="true"] {
-  background: var(--gold);
-  color: var(--paper);
-  cursor: default;
-}
-.langswitch__btn:focus-visible {
-  outline: 2px solid var(--ink);
-  outline-offset: 1px;
-}
-
 /* ───────────── Layout helpers ───────────── */
 .section {
   max-width: var(--max);
@@ -2802,7 +2756,7 @@ button {
 
 /* First-visit prompt */
 .langprompt {
-  width: min(440px, calc(100vw - 32px));
+  width: min(540px, calc(100vw - 32px));
   max-height: calc(100dvh - 32px);
   margin: auto;
   padding: 0;
@@ -2849,11 +2803,17 @@ button {
 }
 .langprompt__list {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  /* Four languages: one row on wider screens, two by two on phones. */
+  grid-template-columns: repeat(4, 1fr);
   gap: 10px;
   margin: 0;
   padding: 0;
   list-style: none;
+}
+@media (max-width: 479px) {
+  .langprompt__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 .langprompt__option {
   display: flex;
@@ -3493,7 +3453,6 @@ body {
   font-weight: 600;
 }
 .nav-desk a,
-.langswitch__btn,
 .trust__list li,
 .pcard__brand,
 .pdp__brand,
@@ -4600,4 +4559,109 @@ body {
 .footer .btn--primary {
   background: linear-gradient(135deg, #ec407a, #f48fb1);
   color: #fff;
+}
+
+/* ───────────── Hero: text left, studio photo right; stacked on phones so the photo never covers the words ───────────── */
+.hero--photo {
+  display: block;
+  min-height: 0;
+  padding: calc(var(--header-h) + 40px) 0 96px;
+  background: linear-gradient(180deg, #fde4ee 0%, var(--pink-50) 60%, var(--ground) 100%);
+}
+.hero--photo .hero__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: clamp(32px, 5vw, 72px);
+}
+.hero--photo .hero__copy {
+  max-width: 34rem;
+}
+.hero--photo .hero__title {
+  max-width: 14ch;
+}
+.hero--photo .hero__lede {
+  max-width: 38ch;
+  font-weight: 600;
+  color: #2b2420;
+}
+.hero__photo {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  border-radius: 28px;
+  background: #fff;
+  box-shadow: 0 30px 60px -34px rgba(173, 20, 87, 0.5);
+}
+.hero__photo img {
+  object-fit: cover;
+  object-position: 50% 35%;
+}
+/* Tablets: the two columns get tight, so stack them. */
+@media (max-width: 899px) {
+  .hero--photo {
+    padding: calc(var(--header-h) + 24px) 0 88px;
+  }
+  .hero--photo .hero__inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .hero--photo .hero__copy {
+    max-width: 40rem;
+    margin-inline: auto;
+    text-align: center;
+  }
+  .hero--photo .hero__title,
+  .hero--photo .hero__lede {
+    margin-inline: auto;
+  }
+  .hero--photo .hero__actions {
+    justify-content: center;
+  }
+  .hero__photo {
+    width: 100%;
+    max-width: 640px;
+    margin-inline: auto;
+  }
+}
+@media (max-width: 699px) {
+  .hero__photo {
+    aspect-ratio: 4 / 3;
+    border-radius: 20px;
+  }
+  .hero--photo .hero__actions .btn {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+/* Laptops (1180–1499 px): six menu pills, the language picker and four icons share one row, so tighten the spacing. */
+@media (min-width: 1180px) and (max-width: 1499px) {
+  .header__inner {
+    gap: 12px;
+  }
+  .header__left {
+    gap: 10px;
+  }
+  .nav-desk ul {
+    gap: 2px;
+  }
+  .nav-desk a {
+    padding: 8px 10px;
+    font-size: 0.8125rem;
+    letter-spacing: 0.06em;
+  }
+  .header__tools .nav-desk {
+    padding-inline-end: 6px;
+  }
+  .header__tools {
+    gap: 0;
+  }
+  .logo::before,
+  .logo::after {
+    display: none;
+  }
+  .lang {
+    margin-inline-end: 0;
+  }
 }

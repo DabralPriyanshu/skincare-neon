@@ -129,14 +129,15 @@ export interface Config {
   db: {
     defaultIDType: number;
   };
-  fallbackLocale: ('false' | 'none' | 'null') | false | null | ('de' | 'fr' | 'en') | ('de' | 'fr' | 'en')[];
+  fallbackLocale:
+    ('false' | 'none' | 'null') | false | null | ('de' | 'fr' | 'en' | 'it') | ('de' | 'fr' | 'en' | 'it')[];
   globals: {
     home: Home;
   };
   globalsSelect: {
     home: HomeSelect<false> | HomeSelect<true>;
   };
-  locale: 'de' | 'fr' | 'en';
+  locale: 'de' | 'fr' | 'en' | 'it';
   widgets: {
     collections: CollectionsWidget;
   };

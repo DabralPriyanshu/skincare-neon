@@ -15,7 +15,7 @@ import { useBagUI } from "@/providers/BagUI";
 import { useWishlist } from "@/providers/Wishlist";
 
 import { BagIcon, CloseIcon, HeartIcon, MenuIcon, SearchIcon, UserIcon } from "./Icons";
-import { LanguageSelect, LanguageSwitch } from "./LanguageSelect";
+import { LanguageSelect } from "./LanguageSelect";
 
 type NavItem = { label: string; href: string };
 
@@ -100,7 +100,7 @@ export function Header() {
           <nav className="nav-desk" aria-label={t.header.mainMenu}>
             <NavLinks items={LEFT} pathname={pathname} />
           </nav>
-          <LanguageSwitch />
+          <LanguageSelect />
         </div>
 
         <Link className="logo" href="/" aria-label={fmt(t.header.home, { brand: BRAND })}>

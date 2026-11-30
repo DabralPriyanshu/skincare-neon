@@ -1,0 +1,798 @@
+{
+ "products": {
+  "mise-en-scene-perfect-serum-original": {
+   "tagline": "Siero per capelli",
+   "description": "Il siero per capelli coreano di culto per capelli lisci, lucenti e dall’aspetto sano senza appesantirli. Dona una brillantezza intensa, aiuta a proteggere da calore, raggi UV e danni quotidiani e nutre con una formula leggera e non grassa.",
+   "howToUse": "Applicare 1–2 erogazioni su lunghezze e punte tamponate o asciutte, evitando il cuoio capelluto. Non risciacquare."
+  },
+  "mise-en-scene-perfect-serum": {
+   "tagline": "Siero per capelli",
+   "description": "Il classico siero per capelli coreano per capelli visibilmente più lisci, lucenti e dall’aspetto più sano. Dona subito brillantezza e facilita la pettinatura, aiuta a proteggere da calore e raggi UV e aiuta a ridurre le doppie punte con una formula a rapido assorbimento che non risulta mai grassa.",
+   "howToUse": "Applicare 1–2 erogazioni su lunghezze e punte tamponate o asciutte, evitando il cuoio capelluto. Non risciacquare."
+  },
+  "dr-forhair-folligen-original-shampoo": {
+   "tagline": "Shampoo",
+   "description": "Uno shampoo clinicamente testato per cuoio capelluto grasso e problematico e capelli che si diradano. Sviluppato dal Dr.FORHAIR Scalp & Hair Research Center, riduce il sebo in eccesso fino al 71,4 % e aumenta la forza del cuoio capelluto fino al 40,2 %, con una formula delicata senza parabeni.",
+   "howToUse": "Massaggiare su capelli e cuoio capelluto bagnati, far schiumare e risciacquare accuratamente."
+  },
+  "lador-hydro-lpp-treatment": {
+   "tagline": "Trattamento per capelli",
+   "description": "Un trattamento professionale da salone con PPT a basso peso molecolare che ripara in profondità i capelli secchi e danneggiati. Rinforza i capelli dall’interno, ripristina idratazione ed elasticità e aiuta a proteggere i capelli colorati, senza siliconi né parabeni.",
+   "howToUse": "Dopo lo shampoo, applicare su lunghezze e punte, lasciare in posa qualche minuto e risciacquare."
+  },
+  "aromatica-rosemary-scalp-scrub": {
+   "tagline": "Uno scrub purificante per il cuoio capelluto con sale marino e rosmarino.",
+   "description": "AROMATICA Rosemary Scalp Scrub è uno scrub purificante per il cuoio capelluto formulato con sale marino e rosmarino. Aiuta a rimuovere residui, sebo in eccesso e cellule morte dal cuoio capelluto. Ingredienti come rosmarino, zenzero, mentolo, acido salicilico, pantenolo, caffeina e niacinamide completano la cura del cuoio capelluto. Adatto a tutti i tipi di cuoio capelluto, lascia una piacevole sensazione di freschezza e pulizia.",
+   "howToUse": "Inumidire bene capelli e cuoio capelluto con acqua tiepida. Con la punta dell’applicatore, applicare lo scrub direttamente sul cuoio capelluto, sezione per sezione. Massaggiare poi delicatamente con i polpastrelli, aggiungere un po’ d’acqua e far schiumare. Risciacquare accuratamente.\nAROMATICA consiglia l’uso 2–3 volte a settimana, al posto dello shampoo o come trattamento prima del lavaggio."
+  },
+  "aromatica-rosemary-root-enhancer": {
+   "tagline": "Un tonico per il cuoio capelluto leggero e rinfrescante per la cura quotidiana.",
+   "description": "Il Rosemary Root Enhancer è un tonico per il cuoio capelluto leggero e rinfrescante per la cura quotidiana. Formulato con olio ed estratto di rosmarino, caffeina, probiotici, vitamine e acido salicilico, favorisce un cuoio capelluto curato ed equilibrato. Mentolo e oli essenziali donano in più una piacevole sensazione di freschezza. Il tonico si assorbe rapidamente senza lasciare residui appiccicosi.",
+   "howToUse": "Agitare bene prima dell’uso, perché la formula bifasica può separarsi. Spruzzare direttamente su tutto il cuoio capelluto o su zone specifiche. Massaggiare poi delicatamente con i polpastrelli fino ad assorbimento. Si può usare ogni giorno o secondo necessità e non va risciacquato."
+  },
+  "aromatica-rosemary-scalp-scaling-shampoo": {
+   "tagline": "Shampoo",
+   "description": "Uno shampoo naturale per un cuoio capelluto equilibrato e capelli più forti e lucenti, ogni giorno. L’estratto di rosmarino rivitalizza il cuoio capelluto, mentre la formula detergente profonda elimina delicatamente sebo in eccesso e residui per un cuoio capelluto fresco, senza siliconi né solfati.",
+   "howToUse": "Massaggiare su capelli e cuoio capelluto bagnati, far schiumare e risciacquare accuratamente."
+  },
+  "labo-h-scalp-strengthening-shampoo": {
+   "tagline": "Shampoo",
+   "description": "Uno shampoo rinforzante per un cuoio capelluto equilibrato e capelli più forti e sani. Aiuta a rafforzare la barriera del cuoio capelluto e a ridurre la caduta dei capelli, riequilibra il microbioma del cuoio capelluto e deterge delicatamente donando forza e vitalità. Adatto a tutti i tipi di capelli.",
+   "howToUse": "Massaggiare su capelli e cuoio capelluto bagnati, far schiumare e risciacquare accuratamente."
+  },
+  "illiyoon-ultra-repair-deep-moisture-wash": {
+   "tagline": "Bagnoschiuma",
+   "description": "Un bagnoschiuma delicato e idratante che deterge senza seccare la pelle. Il suo complesso di ceramidi e agenti idratanti si prende cura della pelle secca e sensibile, e la formula a pH neutro è adatta a tutta la famiglia.",
+   "howToUse": "Far schiumare sulla pelle bagnata e risciacquare."
+  },
+  "illiyoon-ultra-moisture-scrub-wash": {
+   "tagline": "Bagnoschiuma esfoliante",
+   "description": "Un bagnoschiuma esfoliante delicato per una pelle liscia come la seta. Le particelle esfolianti naturali eliminano dolcemente la pelle secca e squamosa, mentre le ceramidi mantengono la pelle idratata. Adatto alla pelle sensibile e secca.",
+   "howToUse": "Massaggiare sulla pelle bagnata con movimenti circolari delicati e risciacquare. Usare 2–3 volte a settimana."
+  },
+  "illiyoon-ceramide-ato-lotion": {
+   "tagline": "Lozione idratante leggera e senza profumo per pelle secca e sensibile. Con ceramidi, madecassoside e squalano per la cura quotidiana di viso e corpo.",
+   "description": "ILLIYOON Ceramide Ato Lotion idrata la pelle secca e sostiene la sua barriera protettiva naturale. Glicerina e propanediolo aiutano a trattenere l’idratazione nella pelle. Squalano e olio di crusca di riso ammorbidiscono la pelle, mentre la ceramide NP nutre la barriera cutanea. Il madecassoside completa la formula come ingrediente lenitivo. La lozione leggera si stende facilmente, anche su zone più ampie del corpo.",
+   "howToUse": "Applicare uniformemente sulla pelle pulita dopo aver lavato il viso o fatto la doccia.\nStendere delicatamente su viso e corpo. Riapplicare sulle zone secche, come braccia e gambe, secondo necessità.\nSulle zone molto secche si può applicare in aggiunta una crema più ricca."
+  },
+  "illiyoon-ceramide-ato-6-0-top-to-toe-wash": {
+   "tagline": "ILLIYOON Ceramide Ato 6.0 Top to Toe Wash unisce bagnoschiuma e shampoo in un unico gel detergente.",
+   "description": "ILLIYOON Ceramide Ato 6.0 Top to Toe Wash unisce bagnoschiuma e shampoo in un unico gel detergente. All’applicazione forma una schiuma cremosa ed è adatto all’uso quotidiano sotto la doccia. La formula leggermente acida contiene ceramide NP e colesterolo, oltre a sorbitolo e butilenglicole, due ingredienti che trattengono l’idratazione. Il dispenser a pompa permette di dosare facilmente la quantità desiderata.",
+   "howToUse": "1. Applicare una quantità adeguata sulle mani bagnate o su una spugna e far schiumare.\n2. Distribuire delicatamente la schiuma sul corpo umido o tra capelli e cuoio capelluto bagnati, massaggiando.\n3. Risciacquare accuratamente con acqua.\nAvvertenze: solo per uso esterno. Evitare il contatto diretto con gli occhi. In caso di contatto, risciacquare accuratamente con acqua. Interrompere l’uso in caso di irritazione cutanea."
+  },
+  "illiyoon-ceramide-ato-concentrate-cream": {
+   "tagline": "Crema viso",
+   "description": "Una crema intensiva per pelle sensibile con il Ceramide Skin Complex di Illiyoon per rafforzare la barriera cutanea. Dona un’idratazione duratura ed è adatta alla pelle secca e sensibile di viso e corpo. Senza profumo e delicata.",
+   "howToUse": "Come ultimo passaggio della routine, mattina e sera, stendere su viso e collo."
+  },
+  "dr-althea-345-relief-cream": {
+   "tagline": "Una crema gel vegana per la cura quotidiana.",
+   "description": "Dr. Althea 345 Relief Cream (Renewal / Ver.2) è una crema gel vegana pensata per la cura quotidiana della pelle sensibile, irritata e soggetta a imperfezioni. Idrata intensamente, lenisce i rossori e sostiene la barriera cutanea naturale senza risultare grassa. La versione riformulata (Renewal) è dermatologicamente testata e adatta alla pelle sensibile.\nBenefici:\n•\tLenisce la pelle irritata e sensibile\n•\tSostiene la barriera cutanea\n•\tIdratazione duratura\n•\tCrema gel leggera a rapido assorbimento\n•\tVegana\n•\tNon comedogena (non ostruisce i pori)",
+   "howToUse": "1. Detergere accuratamente il viso.\n2. Applicare tonico e siero.\n3. Applicare una quantità adeguata di crema su viso e collo.\n4. Massaggiare delicatamente fino a completo assorbimento.\n5. Usare mattina e sera. Di giorno, completare con la protezione solare."
+  },
+  "purito-oat-in-calming-gel-cream": {
+   "tagline": "Una crema gel leggera e rinfrescante.",
+   "description": "La Oat-In Calming Gel Cream è una crema gel leggera e rinfrescante formulata appositamente per la pelle sensibile, irritata e disidratata. Con il 77 % di acqua di semi d’avena idrata intensamente, lenisce i rossori e sostiene la barriera naturale della pelle. La formula a rapido assorbimento non lascia residui appiccicosi ed è particolarmente adatta alla pelle normale, mista e grassa. Senza profumi né oli essenziali.",
+   "howToUse": "1. Detergere accuratamente il viso.\n2. Applicare tonico e siero.\n3. Applicare poi una quantità adeguata di crema gel su viso e collo.\n4. Picchiettare delicatamente fino a completo assorbimento.\n5. Usare mattina e sera come ultimo passaggio della routine."
+  },
+  "cosrx-advanced-snail-92-all-in-one-cream": {
+   "tagline": "Crema viso",
+   "description": "Una crema all-in-one quotidiana con il 92 % di filtrato di secrezione di lumaca per una pelle sana e luminosa. Idrata intensamente, favorisce la rigenerazione e rafforza la barriera cutanea, con una texture leggera che si assorbe rapidamente. Adatta a tutti i tipi di pelle.",
+   "howToUse": "Come ultimo passaggio della routine, mattina e sera, stendere su viso e collo."
+  },
+  "some-by-mi-snail-truecica-miracle-repair-cream": {
+   "tagline": "Crema viso",
+   "description": "Una crema rigenerante e protettiva per una pelle sana e luminosa. Il 42 % di Snail Truecica™ ripara la pelle danneggiata e idrata intensamente, mentre cinque tipi di ceramidi rafforzano la barriera cutanea. Dermatologicamente testata e adatta alla pelle sensibile.",
+   "howToUse": "Come ultimo passaggio della routine, mattina e sera, stendere su viso e collo."
+  },
+  "round-lab-mugwort-cleansing-foam": {
+   "tagline": "Schiuma detergente",
+   "description": "Una schiuma detergente delicata con estratto di artemisia che deterge in profondità calmando la pelle sensibile. La sua schiuma densa elimina impurità, sebo in eccesso e residui di trucco senza seccare e sostiene la barriera protettiva naturale. Per tutti i tipi di pelle, in particolare sensibile e soggetta a imperfezioni.",
+   "howToUse": "Far schiumare una piccola quantità con acqua, massaggiare sulla pelle umida e risciacquare con acqua tiepida."
+  },
+  "cosrx-low-ph-good-morning-gel-cleanser": {
+   "tagline": "Gel detergente",
+   "description": "Un gel detergente delicato a basso pH per iniziare la giornata con freschezza. Con un pH di circa 5,0 deterge a fondo senza seccare, rispetta la barriera naturale della pelle ed elimina sebo in eccesso e impurità. Olio di tea tree ed estratti vegetali mantengono la pelle calma e pulita.",
+   "howToUse": "Massaggiare una piccola quantità sulla pelle umida, mattina e sera, e risciacquare con acqua tiepida."
+  },
+  "lagom-cellup-micro-foam-cleanser": {
+   "tagline": "Schiuma detergente",
+   "description": "Un detergente in micro-schiuma delicato per una pelle splendidamente pulita. La sua schiuma fine pulisce i pori ed elimina sporco e sebo in eccesso, mentre la formula a pH neutro mantiene la pelle idratata ed equilibrata. Abbastanza delicato per l’uso quotidiano, anche sulla pelle sensibile.",
+   "howToUse": "Far schiumare una piccola quantità con acqua, massaggiare sulla pelle umida e risciacquare con acqua tiepida."
+  },
+  "b-plain-mung-bean-cleansing-foam": {
+   "tagline": "Schiuma detergente",
+   "description": "Una schiuma detergente delicata a base di fagioli mung per un glow naturale ogni giorno. Elimina dolcemente sporco e sebo in eccesso, lascia la pelle più fresca e luminosa e mantiene l’idratazione senza sensazione di tensione. Adatta a tutti i tipi di pelle, anche sensibile.",
+   "howToUse": "Far schiumare una piccola quantità con acqua, massaggiare sulla pelle umida e risciacquare con acqua tiepida."
+  },
+  "jipu-cleansing-balm": {
+   "tagline": "Balsamo detergente",
+   "description": "Un balsamo detergente idratante che rimuove efficacemente trucco, protezione solare, sporco e sebo in eccesso per una pelle pulita e fresca. Il balsamo morbido si scioglie al contatto e si risciacqua facilmente, pulisce i pori e lascia la pelle elastica. Vegano e dermatologicamente testato, adatto alla pelle sensibile.",
+   "howToUse": "Massaggiare sulla pelle asciutta per sciogliere trucco e protezione solare, aggiungere un po’ d’acqua per emulsionare e risciacquare. Proseguire con una schiuma detergente."
+  },
+  "innisfree-green-tea-amino-hydrating-cleansing-foam": {
+   "tagline": "Schiuma detergente",
+   "description": "Una schiuma detergente idratante delicata con tè verde e aminoacidi. Deterge dolcemente mantenendo la pelle elastica e confortevole ed elimina impurità e sebo in eccesso per un incarnato fresco e luminoso. Adatta a tutti i tipi di pelle.",
+   "howToUse": "Far schiumare una piccola quantità con acqua, massaggiare sulla pelle umida e risciacquare con acqua tiepida."
+  },
+  "mixsoon-bean-essence": {
+   "tagline": "Essenza",
+   "description": "Un’essenza pura a base di estratto di soia fermentata al 100 %. Dona un’idratazione duratura, affina e uniforma l’incarnato per un glow naturale e rafforza la barriera cutanea. Minimale ed efficace, per pelle sensibile, secca e irritata.",
+   "howToUse": "Dopo il tonico, picchiettare qualche goccia sulla pelle prima di siero e crema."
+  },
+  "anua-heartleaf-77-soothing-toner": {
+   "tagline": "Un tonico viso delicato e idratante",
+   "description": "ANUA Heartleaf 77% Soothing Toner è un tonico delicato e idratante formulato con il 77 % di estratto di Heartleaf (Houttuynia cordata). È pensato appositamente per la pelle sensibile, irritata e soggetta a imperfezioni. La sua texture leggera e acquosa si assorbe rapidamente, lenisce la pelle e la idrata intensamente senza lasciare residui appiccicosi. La formula senza profumo e non comedogena sostiene la barriera naturale della pelle e aiuta a ridurre rossori e sebo in eccesso.\nBenefici\n•\tLenisce la pelle sensibile e irritata\n•\tIdratazione intensa e duratura\n•\tSostiene la barriera cutanea\n•\tAiuta a ridurre i rossori\n•\tTexture acquosa leggera e rinfrescante\n•\tNon comedogeno – ideale per pelle mista e soggetta a imperfezioni\n•\tSenza profumo né oli essenziali",
+   "howToUse": "1. Detergere accuratamente il viso.\n2. Versare una piccola quantità di tonico su un dischetto di cotone o direttamente sui palmi delle mani.\n3. Applicare delicatamente su viso e collo picchiettando leggermente.\n4. Proseguire con siero e crema idratante.\n5. Adatto all’uso quotidiano, mattina e sera."
+  },
+  "cosrx-advanced-snail-96-mucin-power-essence": {
+   "tagline": "Idrata intensamente la pelle.",
+   "description": "COSRX Advanced Snail 96 Mucin Power Essence è un’essenza altamente concentrata con il 96,3 % di filtrato di secrezione di lumaca (bava di lumaca). Idrata intensamente, sostiene la rigenerazione della barriera cutanea e favorisce un incarnato liscio e luminoso. La texture gel leggera si assorbe rapidamente senza risultare appiccicosa ed è adatta a quasi tutti i tipi di pelle, in particolare secca, sensibile o soggetta a imperfezioni.\nBenefici\n•\tIdratazione duratura.\n•\tSostiene la rigenerazione naturale della pelle.\n•\tLenisce la pelle irritata e sensibile.\n•\tAffina la grana della pelle e migliora l’elasticità.\n•\tPuò attenuare l’aspetto dei segni dell’acne e dei rossori.\n•\tSenza profumo e adatta alla pelle sensibile.",
+   "howToUse": "1. Detergere accuratamente il viso e applicare il tonico.\n2. Distribuire 1–2 erogazioni di essenza su viso e collo.\n3. Picchiettare delicatamente con i polpastrelli fino a completo assorbimento.\n4. Proseguire con una crema idratante.\n5. Al mattino completare sempre con la protezione solare (SPF)."
+  },
+  "anua-pdrn-hyaluronic-glow-pad": {
+   "tagline": "Dischetti tonici",
+   "description": "Dischetti tonici con PDRN e acido ialuronico per una pelle luminosa, idratata e calma ogni giorno. Idratano in profondità, affinano la grana della pelle per un glow naturale e leniscono la pelle sensibile. Un dischetto, un passaggio: perfetti per una routine quotidiana veloce.",
+   "howToUse": "Dopo la detersione, passare un dischetto sul viso e picchiettare l’essenza rimasta sulla pelle."
+  },
+  "innisfree-green-tea-seed-hyaluronic-serum": {
+   "tagline": "Siero",
+   "description": "Un siero idratante con acido ialuronico e tè verde di Jeju per idratazione, equilibrio e una pelle luminosa. Previene la secchezza, calma e protegge con aminoacidi e antiossidanti e lascia la pelle rivitalizzata e radiosa. Leggero, a rapido assorbimento e mai appiccicoso.",
+   "howToUse": "Dopo il tonico, applicare 2–3 gocce sul viso e picchiettare prima della crema."
+  },
+  "beauty-of-joseon-revive-eye-serum-ginseng-retinal": {
+   "tagline": "Un siero contorno occhi leggero e nutriente.",
+   "description": "Beauty of Joseon Revive Eye Serum: Ginseng + Retinal è un siero contorno occhi leggero e nutriente formulato appositamente per la delicata pelle intorno agli occhi. La combinazione di estratto di radice di ginseng e retinale favorisce un aspetto più liscio e tonico e aiuta ad attenuare le linee sottili visibili e i segni di stanchezza o di opacità nella zona degli occhi.\nIl siero leggero si assorbe rapidamente senza lasciare residui pesanti o appiccicosi. Il ginseng sostiene l’idratazione, mentre il retinale stabilizzato agisce sui segni visibili dell’invecchiamento.",
+   "howToUse": "Dopo la detersione e l’applicazione di tonico o essenza, erogare 1–2 dosi. Picchiettare delicatamente una piccola quantità sotto gli occhi e intorno al contorno occhi con l’anulare, senza strofinare con forza.\nIl produttore consiglia l’uso mattina e sera. Se lo usi di giorno, completa con la protezione solare. Se la tua pelle non è ancora abituata al retinale, per precauzione puoi iniziare con poche applicazioni a settimana e aumentare la frequenza in base alla tollerabilità."
+  },
+  "beauty-of-joseon-glow-serum-propolis-niacinamide": {
+   "tagline": "Un siero viso idratante e lenitivo.",
+   "description": "Il Glow Serum: Propolis + Niacinamide è un siero viso idratante e lenitivo per un incarnato luminoso. È stato sviluppato per:\n• idratare intensamente la pelle,\n• lenire rossori e irritazioni,\n• affinare la grana della pelle e i pori,\n• riequilibrare la produzione di sebo,\n• donare alla pelle un glow naturale.",
+   "howToUse": "1. Detergere accuratamente il viso e applicare il tonico.\n2. Applicare 2–3 gocce di siero su viso e collo.\n3. Picchiettare delicatamente fino a completo assorbimento.\n4. Proseguire con una crema idratante.\n5. Di giorno applicare sempre la protezione solare (SPF)."
+  },
+  "torriden-dive-in-serum": {
+   "tagline": "Siero viso intensamente idratante",
+   "description": "Il Torriden DIVE IN Serum è un siero viso intensamente idratante con un complesso di acido ialuronico 5D che idrata la pelle sia in superficie sia negli strati più profondi. La sua texture leggera simile a un gel si assorbe in pochi secondi senza risultare appiccicosa e lascia la pelle fresca e rimpolpata. Il siero è particolarmente adatto alla pelle sensibile, secca e disidratata e sostiene anche la barriera cutanea. È senza profumo, quindi ideale per la pelle sensibile.\nModo d’uso\n1.\tDetergere accuratamente il viso.\n2.\tApplicare il tonico (facoltativo).\n3.\tApplicare 2–3 gocce di siero su viso e collo.\n4.\tPicchiettare delicatamente fino a completo assorbimento.\n5.\tProseguire con una crema idratante per sigillare l’idratazione.",
+   "howToUse": "Adatto all’uso mattina e sera. Per la pelle molto secca, il siero può essere applicato in due strati."
+  },
+  "anua-100-hyaluron-serum": {
+   "tagline": "Siero",
+   "description": "Un siero idratante intensivo con 10 tipi di acido ialuronico per una pelle rimpolpata e luminosa. Dona un’idratazione duratura, leviga le linee sottili, rafforza la barriera cutanea e si assorbe rapidamente: perfetto per la cura quotidiana e sotto il trucco. Adatto a tutti i tipi di pelle.",
+   "howToUse": "Dopo il tonico, applicare 2–3 gocce sul viso e picchiettare prima della crema."
+  },
+  "medicube-pdrn-pink-peptide-serum": {
+   "tagline": "Un siero viso idratante e rassodante.",
+   "description": "Il Medicube PDRN Pink Peptide Serum è un siero viso idratante e rassodante con PDRN e un complesso di cinque peptidi. Sostiene l’elasticità della pelle, rafforza la barriera cutanea e favorisce un incarnato più liscio, rimpolpato e luminoso. Niacinamide, acido ialuronico e adenosina completano la formula.",
+   "howToUse": "Dopo detersione e tonico, applicare 3–4 gocce su viso e collo e picchiettare delicatamente. Proseguire con una crema idratante. Il siero si può usare mattina e sera. Di giorno usare la protezione solare."
+  },
+  "beauty-of-joseon-relief-sun-rice-probiotics-spf50-pa": {
+   "tagline": "Una protezione solare leggera e idratante",
+   "description": "Relief Sun: Rice + Probiotics SPF50+ PA++++ di Beauty of Joseon è una protezione solare leggera e idratante con un’elevata protezione UVA e UVB. Si assorbe rapidamente, non lascia patina bianca e sembra più una crema viso nutriente che una classica protezione solare. Formulata con il 30 % di estratto di riso e ingredienti fermentati, idrata intensamente e lenisce la pelle favorendo un incarnato uniforme e luminoso. È adatta all’uso quotidiano e abbastanza delicata per la pelle sensibile.\nBenefici\n•\tSPF50+ PA++++ – protezione elevata contro i raggi UVA e UVB\n•\tTexture cremosa e leggera\n•\tNessuna patina bianca né sensazione di unto\n•\tIdratazione duratura\n•\tLenisce e nutre la pelle\n•\tIdeale come base trucco\n•\tAdatta a tutti i tipi di pelle, in particolare normale, secca e sensibile",
+   "howToUse": "1. Applicare al mattino come ultimo passaggio della routine.\n2. Applicare abbondantemente su viso, collo e décolleté.\n3. Applicare circa 15–20 minuti prima dell’esposizione al sole.\n4. In caso di esposizione prolungata, riapplicare ogni 2–3 ore oppure dopo il bagno o una forte sudorazione."
+  },
+  "laneige-water-sleeping-mask": {
+   "tagline": "Maschera notte",
+   "description": "Una maschera notte per una pelle luminosa e idratata al risveglio. Idrata intensamente mentre dormi, lascia un glow fresco e una pelle più liscia e morbida, con una texture gel leggera che si assorbe rapidamente. Dermatologicamente testata e adatta a tutti i tipi di pelle.",
+   "howToUse": "Come ultimo passaggio della routine serale, applicare uno strato sottile e lasciare agire tutta la notte. Risciacquare al mattino."
+  },
+  "merikit-regenerating-calming-mask": {
+   "tagline": "Maschera lenitiva",
+   "description": "Una maschera lenitiva e rigenerante per una pelle sana e luminosa. Lenisce irritazioni e rossori, idrata intensamente, sostiene la rigenerazione naturale della pelle e la rafforza. Ingredienti di qualità tra natura e scienza, adatta a tutti i tipi di pelle, anche sensibile.",
+   "howToUse": "Applicare uno strato generoso sulla pelle pulita, lasciare in posa 10–15 minuti e risciacquare. Usare 2–3 volte a settimana."
+  },
+  "torriden-balanceful-cica-mask": {
+   "tagline": "Maschera in tessuto, 1 pezzo",
+   "description": "Una maschera in tessuto lenitiva con cica che calma e riequilibra la pelle. Ideale dopo una lunga giornata o quando la pelle è stressata e irritata. Adatta a tutti i tipi di pelle.",
+   "howToUse": "Dopo il tonico, applicare la maschera sul viso per 15–20 minuti, rimuoverla e picchiettare l’essenza rimasta sulla pelle."
+  },
+  "mediheal-collagen-mask": {
+   "tagline": "Maschera in tessuto, 1 pezzo",
+   "description": "Una maschera in tessuto con collagene che idrata e migliora l’elasticità della pelle. Per la pelle secca o stanca che ha bisogno di un po’ di tono in più. Adatta a tutti i tipi di pelle.",
+   "howToUse": "Dopo il tonico, applicare la maschera sul viso per 15–20 minuti, rimuoverla e picchiettare l’essenza rimasta sulla pelle."
+  },
+  "abib-gummy-sheet-mask-heartleaf-sticker": {
+   "tagline": "Maschera in tessuto, 1 pezzo",
+   "description": "Una maschera in tessuto «gummy» lenitiva con heartleaf che calma la pelle sensibile. Il tessuto morbido e aderente si appoggia bene sulla pelle per un trattamento confortevole. Ideale per la pelle sensibile e irritata.",
+   "howToUse": "Dopo il tonico, applicare la maschera sul viso per 15–20 minuti, rimuoverla e picchiettare l’essenza rimasta sulla pelle."
+  },
+  "mediheal-vitamin-c-mask": {
+   "tagline": "Maschera in tessuto, 1 pezzo",
+   "description": "Una maschera in tessuto illuminante con vitamina C che rivitalizza la pelle per un incarnato più luminoso. Perfetta quando la pelle appare spenta o stanca. Adatta a tutti i tipi di pelle.",
+   "howToUse": "Dopo il tonico, applicare la maschera sul viso per 15–20 minuti, rimuoverla e picchiettare l’essenza rimasta sulla pelle."
+  },
+  "torriden-solid-in-lip-essence": {
+   "tagline": "Un’essenza labbra intensamente nutriente per labbra secche, screpolate e sensibili.",
+   "description": "Torriden SOLID IN Lip Essence è un’essenza labbra intensamente nutriente per labbra secche, screpolate e sensibili. Formulata con un complesso di 5 ceramidi, rafforza la barriera naturale delle labbra, dona un’idratazione duratura e lascia le labbra morbide ed elastiche. La texture è ricca ma confortevole, adatta sia all’uso di giorno sia come trattamento intensivo notturno.",
+   "howToUse": "• Applicare direttamente sulle labbra secondo necessità.\n• Usare più volte al giorno, soprattutto in caso di labbra secche.\n• La sera, applicare uno strato un po’ più spesso come maschera labbra e lasciare agire tutta la notte."
+  },
+  "laneige-lip-sleeping-mask-peach-iced-tea": {
+   "tagline": "Maschera labbra notte",
+   "description": "L’amatissima maschera labbra notte di Laneige con un fruttato profumo di tè freddo alla pesca. Dona un’idratazione intensa e duratura, sostiene la rigenerazione naturale delle labbra mentre dormi e al mattino le lascia visibilmente più morbide e lisce.",
+   "howToUse": "Applicare uno strato generoso prima di dormire e lasciare agire tutta la notte. Si può usare anche di giorno."
+  },
+  "round-lab-dokdo-hydration-routine": {
+   "tagline": "Set routine",
+   "description": "Una routine idratante in tre passaggi per una pelle idratata, calma e protetta ogni giorno. Comprende Round Lab Dokdo 1025 Toner (idratazione profonda), Birch Juice Moisturizing Sun Cream (idratazione e protezione UV) e Dokdo 1025 Mist Toner (rinfresca in qualsiasi momento). Formule delicate per tutti i tipi di pelle.",
+   "howToUse": "1. Tonico dopo la detersione. 2. Crema solare come ultimo passaggio al mattino. 3. Mist quando la pelle ha bisogno di freschezza, anche sopra il trucco."
+  },
+  "korean-routine-set-clear-hydrated-protected": {
+   "tagline": "Set routine",
+   "description": "Una routine coreana completa per detergere, lenire, idratare e proteggere. Comprende Lagom Cellup Micro Foam Cleanser, i dischetti tonici Anua, Manyo Pure Soybean Cleansing Oil e Mediheal Madecassoside Moisture Sun Serum. Formule delicate per tutti i tipi di pelle, anche sensibile.",
+   "howToUse": "Sera: olio detergente, poi schiuma detergente, poi un dischetto tonico. Mattina: schiuma detergente, dischetto tonico e il siero solare come ultimo passaggio."
+  },
+  "korean-skincare-set-glow-gentle": {
+   "tagline": "Set routine",
+   "description": "Una routine glow e di cura delicata in quattro passaggi. Comprende una crema solare SPF 50+ PA++++, Bringgreen Tea Tree Cica Soothing Toner, un gel peeling illuminante e Aromatica Rosemary 3-in-1 Treatment per i capelli. Formule delicate e clean, adatte alla pelle sensibile.",
+   "howToUse": "Tonico dopo la detersione, crema solare ogni mattina, gel peeling 1–2 volte a settimana sulla pelle pulita e asciutta, trattamento al rosmarino dopo lo shampoo."
+  },
+  "no-wash-water-ampoule-treatment": {
+   "tagline": "Spray balsamo leggero senza risciacquo per lunghezze lisce e punte lucenti.",
+   "description": "UNOVE No-Wash Water Ampoule Treatment si applica facilmente e in modo uniforme sui capelli tamponati. La sua formula, arricchita con camelia, argan e altri oli vegetali, oltre a proteine idrolizzate e aminoacidi, si prende cura delle lunghezze ruvide e delle punte danneggiate. I capelli risultano più lisci e morbidi e si pettinano più facilmente. Il trattamento non va risciacquato e lascia un profumo floreale e muschiato.",
+   "howToUse": "1. Dopo lo shampoo, tamponare delicatamente i capelli con un asciugamano.\n2. Al primo utilizzo, sbloccare l’erogatore premendo il pulsante «ON».\n3. Spruzzare uniformemente su lunghezze e punte dei capelli umidi da una distanza di 10–15 cm, insistendo sulle zone particolarmente ruvide o annodate.\n4. Non risciacquare e asciugare come al solito."
+  },
+  "silk-oil-essence-tender-bloom": {
+   "tagline": "Olio per capelli leggero e profumato con olio di argan, olio di camelia e seta idrolizzata. Si prende cura di lunghezze e punte secche e lascia i capelli morbidi ed elastici con una brillantezza setosa.",
+   "description": "UNOVE Silk Oil Essence Tender Bloom è un trattamento leggero per lunghezze e punte secche o ruvide. La formula unisce oli vegetali di argan, camelia, olivello spinoso, girasole e oliva con seta idrolizzata, cheratina idrolizzata e aminoacidi della seta. I siliconi, come dimeticonolo e dimeticone, contribuiscono a una texture dei capelli più liscia e a una maggiore brillantezza. L’olio si può applicare dopo il lavaggio o usare come prodotto di finitura sui capelli asciutti.",
+   "howToUse": "1. Distribuire una piccola quantità tra i palmi delle mani.\n2. Applicare su lunghezze e punte dei capelli umidi o asciutti, evitando radici e cuoio capelluto.\n3. Non risciacquare. Sui capelli asciutti l’olio si può usare anche come prodotto di finitura.\nAvvertenze: solo per uso esterno. Evitare il contatto con gli occhi. Interrompere l’uso in caso di irritazione. Tenere fuori dalla portata dei bambini."
+  },
+  "madeca-cream-time-reverse-zero": {
+   "tagline": "Crema viso coreana leggera con centella asiatica, niacinamide e retinolo. Pantenolo, acido ialuronico e ceramidi idratano ulteriormente e lasciano la pelle liscia ed elastica.",
+   "description": "Madeca Cream Time Reverse Zero unisce l’idratazione a ingredienti che favoriscono un incarnato dall’aspetto più levigato. Glicerina e acido ialuronico trattengono l’idratazione, mentre la ceramide NP sostiene la barriera cutanea. Centella asiatica, pantenolo e allantoina completano la formula con proprietà lenitive. Niacinamide e retinolo completano il trattamento e aiutano a ottenere un incarnato più uniforme e levigato.",
+   "howToUse": "1. Applicare una piccola quantità sul viso dopo la detersione ed eventualmente dopo tonico e siero. La crema è l’ultimo passaggio della routine.\n2. Al primo utilizzo, iniziare la sera a causa del retinolo contenuto e aumentare gradualmente la frequenza in base alla tollerabilità. Al mattino usare una protezione solare ad ampio spettro con SPF 30 o superiore.\n3. Evitare il contatto con gli occhi e interrompere l’uso in caso di irritazione. Se sei sensibile ai profumi, controlla la lista INCI: la formula contiene tra l’altro olio di arancia e di lavanda, oltre a limonene, linalolo e citrale."
+  },
+  "hydrating-hyaluron-water-volume-ampoule": {
+   "tagline": "Fiala viso idratante con otto forme di acido ialuronico. Aiuta a trattenere l’idratazione e lascia la pelle liscia ed elastica.",
+   "description": "La NizNoT 03 Hydrating Hyaluron Water Volume Ampoule completa la tua routine viso quando la pelle è secca o tira. Secondo il marchio, la formula unisce otto forme di acido ialuronico con diverse dimensioni molecolari. La fiala idrata e aiuta ad alleviare la sensazione di tensione tipica della pelle secca.",
+   "howToUse": "1. Dopo aver deterso il viso e, se desiderato, applicato il tonico, applicare qualche goccia sul viso.\n2. Stendere o picchiettare delicatamente sulla pelle.\n3. Proseguire con una crema idratante. Al mattino completare la routine con la protezione solare."
+  },
+  "the-retinol-0-5-oil": {
+   "tagline": "Un olio viso per la cura serale con lo 0,5 % di retinolo puro, squalano vegetale e vitamina E.",
+   "description": "Un olio viso per la cura serale, formulato con lo 0,5 % di retinolo puro, squalano vegetale e vitamina E. Pensato per la pelle già abituata al retinolo, con un uso regolare può aiutare ad attenuare l’aspetto delle linee sottili e a favorire una grana della pelle più levigata. L’olio setoso a base di squalano lascia la pelle morbida ed elastica.",
+   "howToUse": "1. La sera, applicare 1–2 gocce sul viso deterso e asciutto e stendere delicatamente, evitando il contorno occhi e labbra.\n2. Proseguire con una crema idratante.\n3. Iniziare con 2–3 sere a settimana. Dopo circa tre settimane, se ben tollerato, si può aumentare gradualmente la frequenza.\n4. Di giorno usare la protezione solare. COSRX consiglia di eseguire un test su una piccola zona di pelle prima del primo utilizzo.\nNon usare retinolo in gravidanza. Secondo COSRX, l’olio va consumato entro tre mesi dall’apertura."
+  },
+  "exosome-pdrn-booster-ampoule": {
+   "tagline": "Fiala viso idratante con niacinamide, estratto di foglie di centella asiatica e sodium DNA (PDRN). Completa la routine quotidiana e lascia la pelle elastica e dall’aspetto più levigato.",
+   "description": "La IZEZE EXOSOME PDRN Booster Ampoule è un prodotto viso per il passaggio tra tonico e crema. Glicerina, propanediolo e idrossietilurea trattengono l’idratazione. La niacinamide completa la cura per un incarnato dall’aspetto più uniforme. La formula contiene inoltre estratto di foglie di centella asiatica, estratto di alga wakame, adenosina e sodium DNA, indicato nella lista ingredienti per la componente PDRN.",
+   "howToUse": "1. Detergere il viso e applicare il tonico come al solito.\n2. Distribuire uniformemente una quantità adeguata di fiala sulla pelle del viso.\n3. Picchiettare delicatamente fino a completo assorbimento.\n4. Proseguire, se desiderato, con una crema viso.\nAvvertenze del produttore: non applicare su pelle danneggiata o lesa. In caso di arrossamento, gonfiore o prurito, interrompere l’uso e consultare un medico. Conservare al riparo dalla luce diretta del sole e fuori dalla portata dei bambini. La data di scadenza è indicata sulla confezione."
+  },
+  "the-6-peptide-skin-booster-serum": {
+   "tagline": "Booster viso leggero con sei peptidi, niacinamide e acido ialuronico. Questo siero simile a un tonico idrata, si assorbe rapidamente e lascia la pelle più levigata e fresca.",
+   "description": "COSRX The 6 Peptide Skin Booster Serum è il primo passaggio della routine dopo la detersione. La sua texture acquosa si stende facilmente e si può abbinare a un altro siero o a una crema viso. La formula unisce sei peptidi con niacinamide, sodio ialuronato, N-acetilglucosamina e aminoacidi. Nutre la pelle disidratata ed è pensata per rendere meno visibili linee sottili, pori dilatati e grana irregolare.",
+   "howToUse": "1. Detergere il viso.\n2. Applicare qualche goccia direttamente sul viso dopo la detersione e picchiettare delicatamente. Il booster può sostituire il tonico nella routine.\n3. Proseguire, se desiderato, con un altro siero o una fiala, poi applicare una crema viso. Al mattino completare la routine con la protezione solare."
+  },
+  "soothing-soft-milk-cleansing-200-ml": {
+   "tagline": "Un detergente viso cremoso e lattiginoso che a contatto con l’acqua si trasforma in una schiuma fine. Elimina sebo in eccesso, impurità quotidiane e residui di trucco. La formula contiene tre filtrati fermentati, glicerina, ceramide NP e collagene idrolizzato.",
+   "description": "Un detergente viso cremoso e lattiginoso che a contatto con l’acqua si trasforma in una schiuma fine. Elimina sebo in eccesso, impurità quotidiane e residui di trucco. La formula contiene tre filtrati fermentati, glicerina, ceramide NP e collagene idrolizzato.",
+   "howToUse": "1. Inumidire il viso con acqua tiepida.\n2. Far schiumare una piccola quantità tra le mani umide.\n3. Applicare delicatamente la schiuma sul viso e massaggiare, evitando il contorno occhi.\n4. Risciacquare accuratamente con acqua tiepida."
+  },
+  "recovery-retinol-turn-over-ampoule": {
+   "tagline": "Una fiala al retinolo leggera e lattiginosa per la routine serale. Si prende cura della pelle dall’aspetto irregolare e con il tempo aiuta a rendere meno visibili le linee sottili.",
+   "description": "La NizNoT 04 Recovery Retinol Turn Over Ampoule è un trattamento viso pensato per grana ruvida, linee sottili e perdita di tonicità. Con un uso regolare, il retinolo, una forma di vitamina A, può aiutare la pelle ad apparire più liscia e uniforme. Secondo le informazioni sul prodotto, la fiala contiene anche niacinamide, adenosina, un tripeptide e olivello spinoso.",
+   "howToUse": "1. La sera, dopo la detersione, applicare uno strato sottile sulla pelle asciutta del viso, evitando il contorno occhi immediato e la pelle irritata.\n2. Iniziare gradualmente: se non hai mai usato il retinolo, comincia con due sere a settimana. Se la pelle lo tollera bene, puoi aumentare gradualmente la frequenza. Proseguire con una crema idratante.\n3. Al mattino usare una protezione solare di almeno SPF 30. In caso di arrossamento persistente, bruciore o desquamazione, sospendere l’uso. Non usare retinolo in gravidanza o se stai pianificando una gravidanza."
+  },
+  "niznot-02-cica-tree-skin-calming-ampoule": {
+   "tagline": "Fiala viso lenitiva con cica e tea tree. Idrata ed è formulata per la cura della pelle sensibile.",
+   "description": "La NizNoT 02 Cica Tree Skin Calming Ampoule completa la routine viso nei momenti in cui la pelle è sensibile e ha bisogno di idratazione. Secondo la descrizione del prodotto, la fiala unisce cinque ingredienti derivati dalla cica con due componenti derivati dal tea tree. È pensata per una cura lenitiva e idratante.",
+   "howToUse": "Dopo aver deterso il viso, applicare uniformemente una piccola quantità sulla pelle e picchiettare delicatamente. Se usi un tonico, applica la fiala dopo. Poi puoi proseguire con la tua crema viso."
+  },
+  "black-cumin-ntp-bliss-cleansing-oil": {
+   "tagline": "Olio detergente a base di olio di girasole che scioglie trucco e residui sulla pelle e si risciacqua con acqua. Ideale come primo passaggio della detersione serale.",
+   "description": "IZEZE Black Cumin NTP Bliss Cleansing Oil scioglie trucco e impurità quotidiane grazie alla sua texture oleosa. Al risciacquo l’olio si emulsiona con l’acqua e si elimina facilmente dalla pelle. L’olio di semi di girasole è il primo ingrediente in lista. La formula contiene anche olio di semi di cumino nero e profumo.",
+   "howToUse": "1. Applicare una quantità adeguata sulla pelle asciutta del viso.\n2. Massaggiare per almeno 30 secondi con movimenti circolari delicati.\n3. Risciacquare accuratamente con acqua tiepida.\n4. Per la doppia detersione, proseguire con un detergente viso a base acquosa.\nI primi tre passaggi seguono le istruzioni del produttore. Non usare su pelle danneggiata. Interrompere l’uso in caso di arrossamento, gonfiore o prurito. Conservare al riparo dalla luce diretta del sole e fuori dalla portata dei bambini."
+  },
+  "soul-hna-hydro-cream": {
+   "tagline": "SOUL HNA Hydro Cream è una crema viso leggera per l’ultimo passaggio della routine, dopo tonico e siero.",
+   "description": "La SOUL HNA Hydro Cream è una crema viso leggera per l’ultimo passaggio della routine dopo tonico e siero. L’acqua di cipresso hinoki è in cima alla lista ingredienti. La formula unisce glicerina, acido ialuronico e acido poliglutammico per idratare con niacinamide, adenosina e allantoina. Contiene inoltre sette estratti fermentati, tra cui riso, orzo, soia e melograno.\nSe sei sensibile ai profumi\nLa crema contiene olio di scorza di bergamotto e le sostanze profumate da dichiarare limonene, linalolo e citrale. Se la tua pelle reagisce ai profumi, prova prima la crema su una piccola zona di pelle.",
+   "howToUse": "1. Detergere il viso al mattino o alla sera e applicare, se desiderato, tonico e siero.\n2. Prelevare una piccola quantità di crema con la spatola inclusa.\n3. Stendere uniformemente sul viso e lasciare assorbire. Al mattino proseguire con la protezione solare."
+  },
+  "madeca-mela-capture-ampoule-mask": {
+   "tagline": "Maschera in tessuto di cellulosa idratante con niacinamide, centella asiatica e un derivato della vitamina C. Per un aspetto fresco e curato e un incarnato più uniforme.",
+   "description": "La Madeca Mela Capture Ampoule Mask è composta da un morbido foglio di cellulosa che aderisce al viso. Glicerina e betaina aiutano a trattenere l’idratazione, mentre niacinamide e un derivato della vitamina C si prendono cura in più di un incarnato spento o irregolare. Estratto di centella asiatica e pantenolo completano la formula.",
+   "howToUse": "1. Detergere il viso e applicare, se desiderato, il tonico.\n2. Estrarre la maschera dalla bustina, aprirla e applicarla sul viso evitando occhi e labbra.\n3. Lasciare in posa 10–20 minuti, poi rimuovere il foglio.\n4. Picchiettare delicatamente l’essenza rimasta sulla pelle senza risciacquare. Usare la bustina subito dopo l’apertura.\nAvvertenze: la maschera contiene oli essenziali e specifiche sostanze profumate, tra cui geraniolo, limonene e linalolo. Non usare su pelle irritata o danneggiata. Interrompere l’uso in caso di reazione cutanea."
+  },
+  "lab-glutania-cream": {
+   "tagline": "Crema viso con glutatione e niacinamide per la cura della pelle con macchie scure e incarnato irregolare. Per un incarnato più uniforme e luminoso.",
+   "description": "Glutania Cream+ di IZEZE Lab è pensata per la cura della pelle con macchie pigmentate visibili, segni scuri dell’acne e incarnato irregolare. La combinazione di glutatione e niacinamide mira ad attenuare l’aspetto delle macchie scure e, con un uso regolare, a rendere l’incarnato più uniforme. La crema si applica dopo il siero come ultimo passaggio della routine.",
+   "howToUse": "1. Dopo la detersione ed eventualmente dopo tonico e siero, applicare una piccola quantità sul viso.\n2. Stendere delicatamente e lasciare assorbire.\n3. Usare al mattino e/o alla sera. Al mattino proseguire con la protezione solare."
+  },
+  "fresh-moisture-body-wash": {
+   "tagline": "ILLIYOON Fresh Moisture Body Wash è un bagnoschiuma rinfrescante e idratante che deterge a fondo la pelle lasciandola piacevolmente morbida.",
+   "description": "ILLIYOON Fresh Moisture Body Wash è un bagnoschiuma rinfrescante e idratante che deterge a fondo la pelle lasciandola piacevolmente morbida.\n\nLa sua formula ricca e schiumosa elimina sporco, sudore, sebo in eccesso e residui di protezione solare. Estratti vegetali come yuzu e ginseng completano la detersione, mentre un fresco profumo di agrumi rende la doccia rinvigorente.\n\nBenefici:\n- Deterge la pelle a fondo e con freschezza.\n- Aiuta a ridurre la secchezza della pelle dopo la doccia.\n- Elimina sudore, sebo e residui di protezione solare.\n- Lascia la pelle morbida e curata.\n- Piacevole profumo agrumato con note fresche e leggermente legnose.\n- Adatto alla detersione quotidiana del corpo.",
+   "howToUse": "1. Sotto la doccia, inumidire la pelle con acqua tiepida.\n2. Versare una quantità adeguata di gel doccia sulle mani o su una spugna.\n3. Far schiumare fino a ottenere una schiuma ricca.\n4. Distribuire delicatamente la schiuma su tutto il corpo e massaggiare.\n5. Risciacquare accuratamente con acqua tiepida.\nConsiglio: dopo la doccia, applica una lozione corpo idratante per una cura in più."
+  },
+  "ceramide-unscented-vegan-lip-balm": {
+   "tagline": "Balsamo labbra vegano senza profumo aggiunto, con ceramide NP, burro di karité e squalano. Nutre le labbra secche e ruvide e le lascia lisce con un finish semi-opaco.",
+   "description": "L’ILLIYOON Ceramide Unscented Vegan Lip Balm avvolge le labbra in un film delicato e nutriente. Burro di karité e squalano aiutano ad ammorbidire le labbra ruvide, mentre la ceramide NP e la fitosfingosina sostengono la barriera naturale delle labbra. Il balsamo si applica direttamente dallo stick e lascia un finish semi-opaco.",
+   "howToUse": "Applicare uno strato sottile direttamente sulle labbra. Riapplicare durante la giornata secondo necessità, ad esempio quando le labbra sono secche. Il balsamo si può usare anche la sera come trattamento labbra."
+  },
+  "ceramide-ato-soothing-gel": {
+   "tagline": "Crema gel idratante per viso e corpo",
+   "description": "ILLIYOON Ceramide Ato Soothing Gel unisce la texture leggera di un gel all’effetto nutriente di una crema idratante. Glicerina e betaina aiutano a trattenere l’idratazione. La ceramide NP completa la cura della barriera cutanea, mentre lo squalano mantiene la pelle elastica. La crema gel si stende facilmente, si assorbe rapidamente ed è adatta alla cura quotidiana delle zone secche di viso e corpo.",
+   "howToUse": "Dopo la detersione, applicare una quantità sufficiente sul viso o sulle zone secche del corpo e stendere delicatamente. Riapplicare secondo necessità. Nella routine viso puoi usare il gel dopo tonico e siero. Al mattino proseguire con la protezione solare."
+  },
+  "fresh-moisture-scrub-wash": {
+   "tagline": "Gel doccia con scrub corpo",
+   "description": "ILLIYOON Fresh Moisture Scrub Wash unisce la detersione del corpo a un’esfoliazione meccanica. Massaggiandolo sulla pelle, le particelle esfolianti ricavate da gusci di noce e vinaccioli aiutano a rimuovere le cellule morte. Questo gel doccia da risciacquare fa una bella schiuma e lascia la pelle più liscia. La formula contiene anche vitamina C, estratto di scorza di yuzu e oli vegetali.",
+   "howToUse": "1. Sotto la doccia, inumidire la pelle del corpo.\n2. Versare una piccola quantità su una spugna o un guanto umido e far schiumare.\n3. Distribuire delicatamente sul corpo, poi risciacquare accuratamente con acqua.\nEvitare il viso e le zone con pelle lesa o ferita. Interrompere l’uso in caso di irritazione cutanea."
+  },
+  "leave-in-haarpflege-mit-hitzeschutz": {
+   "tagline": "Per capelli secchi e danneggiati, spesso trattati con fonti di calore",
+   "description": "UNOVE Heating Guard No-Wash Treatment è un trattamento per capelli da usare dopo il lavaggio. La sua formula unisce oli vegetali con cheratina idrolizzata, componenti della seta e aminoacidi. Si prende cura di lunghezze e punte secche, ammorbidisce i capelli e aiuta a proteggerli dai danni dovuti al calore. Secondo il rivenditore, protegge dal calore fino a 200 °C.",
+   "howToUse": "Dopo il lavaggio, tamponare i capelli con un asciugamano.\nDistribuire una piccola quantità tra le mani e applicare uniformemente su lunghezze e punte.\nNon risciacquare. Poi asciugare con il phon o lasciare asciugare all’aria. Secondo il rivenditore, se ne può applicare una piccola quantità anche sulle lunghezze asciutte prima dello styling a caldo."
+  },
+  "intensive-haarmaske-zum-ausspulen": {
+   "tagline": "Maschera per capelli intensiva con cheratina idrolizzata, proteine della seta e cinque oli vegetali",
+   "description": "La UNOVE Deep Damage Repair Hair Mask – Tender Bloom è un trattamento ricco da risciacquare per capelli secchi, ruvidi o fragili. La formula unisce cheratina idrolizzata, collagene e seta con oli vegetali di camelia, argan, oliva, macadamia e girasole. La maschera offre una cura intensiva, mirata in particolare a lunghezze e punte danneggiate. Dopo il risciacquo, i capelli risultano più morbidi, lisci e facili da pettinare.",
+   "howToUse": "1. Lavare i capelli con lo shampoo e strizzare delicatamente l’acqua in eccesso.\n2. Distribuire uniformemente la maschera su lunghezze e punte dei capelli umidi, evitando radici e cuoio capelluto.\n3. Lasciare in posa 1–3 minuti.\n4. Risciacquare accuratamente con acqua tiepida.\nUsare 2–3 volte a settimana, secondo le esigenze dei capelli. Evitare il contatto con gli occhi. In caso di contatto, risciacquare accuratamente con acqua."
+  },
+  "deep-damage-repair-shampoo-sweet-breeze": {
+   "tagline": "Shampoo nutriente per capelli danneggiati.",
+   "description": "UNOVE Deep Damage Repair Shampoo Sweet Breeze unisce la detersione del cuoio capelluto alla cura delle lunghezze danneggiate. La sua formula schiumosa elimina il sebo in eccesso e dopo il lavaggio lascia i capelli più lisci e morbidi. Contiene cheratina idrolizzata, collagene e proteine della seta, oltre a pantenolo, glicerina e oli vegetali come argan, camelia e macadamia.",
+   "howToUse": "Inumidire capelli e cuoio capelluto con acqua tiepida.\nApplicare una quantità di shampoo adeguata alla lunghezza dei capelli e far schiumare.\nMassaggiare delicatamente la schiuma su cuoio capelluto e capelli.\nRisciacquare accuratamente con acqua tiepida."
+  },
+  "hyper-csa-cica-cleanser": {
+   "tagline": "Detergente viso purificante con centella asiatica e acidi esfolianti",
+   "description": "L’IZEZE HYPER CSA CICA Cleanser unisce detersione e cura della pelle in un unico prodotto. La sua formula contiene centella asiatica, acido salicilico (BHA) e acidi AHA e PHA.\n\nQuesta combinazione di principi attivi è pensata per detergere a fondo la pelle, eliminare il sebo in eccesso e staccare le cellule morte. La centella asiatica è nota per le sue proprietà lenitive e di cura della pelle.\n\nIl detergente è particolarmente adatto alla routine per pelle grassa e soggetta a imperfezioni. Chi ha la pelle sensibile dovrebbe usarlo con cautela, perché gli acidi contenuti possono causare irritazioni.",
+   "howToUse": "1. Inumidire il viso con acqua tiepida.\n2. Versare una piccola quantità di detergente sui palmi.\n3. Applicare e massaggiare delicatamente sul viso, evitando il contorno occhi.\n4. Risciacquare accuratamente con abbondante acqua tiepida.\n5. Proseguire con tonico, siero e crema idratante.\nNota: a causa degli acidi esfolianti nella formula, introdurlo gradualmente nella routine. Di giorno usare una protezione solare di almeno SPF 30. Non applicare su pelle irritata o danneggiata."
+  },
+  "reedle-shot-300": {
+   "tagline": "Un booster intensivo per la pelle con tecnologia Cica Reedle™.",
+   "description": "VT Reedle Shot 300 è un booster intensivo per la pelle con tecnologia Cica Reedle™. Utilizza particelle microscopiche ultrafini pensate per stimolare delicatamente la pelle e migliorare l’assorbimento dei prodotti applicati dopo.\nLa formula contiene ingredienti come centella asiatica (cica), niacinamide, acido ialuronico, propoli e aminoacidi. Favorisce un incarnato più levigato e uniforme, idrata e può affinare l’aspetto della grana della pelle e dei pori. Poiché Reedle Shot 300 è più intenso di Reedle Shot 100, se ne consiglia l’uso ogni tre giorni anziché ogni giorno.",
+   "howToUse": "La sera, dopo la detersione, applicare uniformemente una quantità adeguata sulla pelle asciutta e pulita e massaggiare delicatamente fino ad assorbimento. Proseguire con un siero e/o una crema idratante.\nUsare solo circa ogni 3 giorni. Non usare Reedle Shot 300 nello stesso giorno di Reedle Shot 100 o 700. Non usare subito dopo trattamenti dermatologici, su pelle lesa o insieme a dispositivi di bellezza o maschere LED. All’applicazione può verificarsi un leggero formicolio. Di giorno si consiglia una protezione solare costante."
+  },
+  "reedle-shot-100": {
+   "tagline": "Un booster coreano per la pelle da usare come primo passaggio della routine dopo la detersione.",
+   "description": "VT Reedle Shot 100 è un booster coreano per la pelle pensato come primo passaggio della routine dopo la detersione. La sua tecnologia CICA REEDLE™ unisce particelle di silice ultrafini con la centella asiatica; mira a levigare la grana della pelle e a migliorare l’assorbimento dei prodotti applicati dopo.\nIngredienti come centella asiatica, acido ialuronico e propoli offrono benefici lenitivi e idratanti, mentre anche la niacinamide è un componente chiave. All’applicazione può verificarsi un leggero formicolio o pizzicore.\nAdatto a: grana della pelle irregolare o ruvida, pori visibili e pelle che desidera un aspetto più levigato e raffinato. Secondo il produttore, Reedle Shot 100 è adatto a diversi tipi di pelle ed è non comedogeno.",
+   "howToUse": "Idealmente applicare la sera sulla pelle asciutta e pulita dopo la detersione. Stendere delicatamente una quantità adeguata con le dita e lasciare assorbire. Proseguire con un prodotto idratante.\nSecondo il produttore, Reedle Shot 100 si può usare ogni giorno. Non usare contemporaneamente a Reedle Shot 300 o 700. Non applicare su pelle lesa o subito dopo trattamenti dermatologici e non usare insieme a maschere LED o altri dispositivi di bellezza."
+  },
+  "cosmetics-niacinamide-glutathione-yellow-micro-bubble-serum": {
+   "tagline": "Un siero leggero a rapido assorbimento per un incarnato più uniforme, chiaro e luminoso.",
+   "description": "VT Cosmetics Niacinamide Glutathione Yellow Micro Bubble Serum è un siero leggero a rapido assorbimento pensato per favorire un incarnato più uniforme, chiaro e luminoso.\nLa formula unisce il 5 % di niacinamide (50 000 ppm) con glutatione (500 ppm) e il 68 % di acqua di frutto di limone. È arricchita inoltre con ingredienti come alfa-arbutina, pantenolo, allantoina, squalano e ceramidi. La sua particolare texture a micro-bolle si stende piacevolmente sulla pelle e si assorbe rapidamente.\nBenefici: la niacinamide sostiene un tono della pelle più uniforme e può attenuare l’aspetto di macchie scure e irregolarità. Il glutatione ha un’azione antiossidante e aumenta la luminosità della pelle. Pantenolo e allantoina hanno proprietà lenitive, mentre squalano e ceramidi completano la formula.",
+   "howToUse": "Applicare su viso e collo dopo la detersione (ed eventualmente il tonico), massaggiando o picchiettando delicatamente fino a completo assorbimento.\nPer la cura quotidiana si consigliano 2–3 erogazioni. Per una routine serale più intensiva se ne possono usare 4–5, picchiettandole delicatamente. Se usato al mattino, proseguire con la protezione solare."
+  },
+  "low-molecular-hyaluronic-acid-soothing-cream": {
+   "tagline": "Una crema gel leggera e rinfrescante che idrata intensamente la pelle e allo stesso tempo la lenisce.",
+   "description": "TORRIDEN DIVE IN Soothing Cream è una crema gel leggera e rinfrescante che idrata intensamente la pelle e allo stesso tempo la lenisce. Il suo complesso di acido ialuronico 5D unisce acido ialuronico di diverse dimensioni molecolari per un’idratazione su più livelli. Dopo l’applicazione la pelle risulta morbida, elastica e piacevolmente idratata.\nIl pantenolo sostiene l’idratazione e ha un effetto lenitivo, mentre l’allantoina calma la pelle sensibile o dall’aspetto irritato. TORRIDEN mette in evidenza anche un «Blue Complex» di ingredienti vegetali per una cura e un effetto lenitivo in più.\nLa texture gel leggera si assorbe piacevolmente ed è particolarmente adatta alla pelle normale, mista e disidratata. Il produttore la indica anche per la pelle con rossori visibili.",
+   "howToUse": "Dopo detersione, tonico e siero, applicare una quantità adeguata sul viso e, se desiderato, sul collo. Stendere delicatamente e picchiettare leggermente fino ad assorbimento.\nMattina: usare come ultimo passaggio della routine prima della protezione solare.\nSera: applicare come ultimo passaggio della routine. Per la pelle particolarmente secca o accaldata, se ne può applicare uno strato più generoso come maschera notte."
+  },
+  "solid-in-ceramide-cream": {
+   "tagline": "Una crema idratante ricca pensata appositamente per rafforzare la barriera cutanea.",
+   "description": "Torriden SOLID-IN Ceramide Cream è una crema idratante ricca pensata appositamente per rafforzare la barriera cutanea. Contiene un complesso di ceramidi 5D con cinque tipi di ceramidi, che aiuta a trattenere l’idratazione e a ridurne la perdita.\nLa formula comprende anche pantenolo, olio di jojoba, allantoina e acido ialuronico. La crema è adatta a tutti i tipi di pelle, in particolare secca, disidratata o sensibile.",
+   "howToUse": "Dopo detersione, tonico e siero, distribuire una quantità adeguata su viso e collo. Poi picchiettare delicatamente fino ad assorbimento. Si usa come ultimo passaggio della routine e si può applicare al mattino e/o alla sera."
+  },
+  "madagascar-centella-hyalu-cica-water-fit-sun-serum-spf50-pa": {
+   "tagline": "Protezione solare elevata con una cura leggera e idratante.",
+   "description": "Il SKIN1004 Madagascar Centella Hyalu-Cica Water-Fit Sun Serum unisce un’elevata protezione solare a una cura leggera e idratante. La sua texture simile a un siero si assorbe rapidamente, risulta piacevolmente leggera e lascia un finish fresco e leggermente luminoso senza patina bianca.\nLa combinazione di centella asiatica e diverse forme di acido ialuronico sostiene l’idratazione e ha un effetto lenitivo. Niacinamide e vari estratti vegetali completano la formula.\nCaratteristiche principali: elevata protezione solare SPF50+ PA++++, texture siero leggera, idratante e lenitivo, non appiccicoso, a rapido assorbimento e senza patina bianca visibile.",
+   "howToUse": "Come ultimo passaggio della routine del mattino, applicare uniformemente su tutte le zone della pelle esposte al sole, in particolare viso e collo. Secondo il produttore, il prodotto si può applicare anche su braccia e gambe.\nIn caso di esposizione al sole prolungata o intensa, applicare una quantità sufficiente di protezione solare e riapplicarla regolarmente."
+  },
+  "madagascar-centella-ampoule": {
+   "tagline": "Una fiala leggera e lenitiva con centella asiatica del Madagascar.",
+   "description": "La SKIN1004 Madagascar Centella Ampoule è una fiala leggera e lenitiva con centella asiatica del Madagascar. Idrata la pelle, sostiene la barriera cutanea naturale e aiuta a lenire la pelle sensibile o con rossori visibili.\nLa sua texture acquosa e piacevolmente leggera si stende facilmente, si assorbe rapidamente e non lascia residui appiccicosi: ideale per la routine quotidiana.\nEffetti e benefici\nLa fiala offre soprattutto una cura lenitiva e idratante. La centella asiatica è il principio attivo principale, utilizzato da SKIN1004 proprio per le sue proprietà lenitive. La formula favorisce inoltre una sensazione di pelle equilibrata e nutrita e sostiene la barriera cutanea naturale.",
+   "howToUse": "Dopo la detersione ed eventualmente il tonico, applicare con la pipetta una quantità adeguata su viso e collo. Stendere delicatamente e picchiettare leggermente fino a completo assorbimento. Si può applicare poi una crema viso.\nSi può inserire nella routine del mattino e della sera. Al mattino proseguire con la protezione solare."
+  },
+  "madagascar-centella-light-cleansing-oil": {
+   "tagline": "Un olio detergente leggero che elimina delicatamente trucco, protezione solare, sebo in eccesso e impurità quotidiane.",
+   "description": "SKIN1004 Madagascar Centella Light Cleansing Oil è un olio detergente leggero che elimina delicatamente dalla pelle trucco, protezione solare, sebo in eccesso e impurità quotidiane. La sua texture oleosa leggera, quasi acquosa, si stende piacevolmente e a contatto con l’acqua si trasforma in un’emulsione lattiginosa che si risciacqua facilmente.\nLa formula unisce la centella asiatica (tiger grass) a diversi oli vegetali, tra cui girasole, jojoba e oliva. Secondo il produttore, il prodotto è non comedogeno e pensato per detergere a fondo la pelle senza lasciare residui pesanti o troppo grassi.\nAdatto a: pelle normale, secca e mista; il produttore lo indica anche per la pelle sensibile.",
+   "howToUse": "Erogare qualche dose sulle mani asciutte e applicare sul viso asciutto. Massaggiare delicatamente con movimenti circolari per sciogliere trucco, protezione solare e impurità. Poi inumidire leggermente le mani con acqua e continuare a massaggiare finché l’olio si trasforma in un’emulsione lattiginosa. Infine risciacquare accuratamente con acqua tiepida.\nPer la doppia detersione si può usare poi una schiuma o un gel detergente a base acquosa."
+  },
+  "madagascar-centella-probio-cica-intensive-ampoule": {
+   "tagline": "Una fiala ricca e lenitiva per rafforzare la barriera cutanea.",
+   "description": "La Probio-Cica Intensive Ampoule è una fiala ricca e lenitiva pensata per rafforzare la barriera cutanea. La linea Probio-Cica unisce principi attivi della centella a componenti fermentati. È particolarmente adatta alla pelle secca, sensibile o indebolita. La pelle riceve un’idratazione intensa e risulta più liscia e nutrita. SKIN1004 la descrive come una fiala altamente concentrata per sostenere la barriera cutanea e la tonicità.",
+   "howToUse": "Dopo detersione e tonico, applicare qualche goccia su viso e collo. Stendere delicatamente e picchiettare con i polpastrelli fino a completo assorbimento. Proseguire con una crema viso. Si può usare mattina e sera. Le istruzioni ufficiali consigliano di applicare uniformemente una quantità adeguata e picchiettare delicatamente."
+  },
+  "glasting-melting-balm-07-mauve-whip": {
+   "tagline": "Un balsamo labbra colorato e nutriente in una delicata tonalità rosa malva.",
+   "description": "Il rom&nd Glasting Melting Balm 07 Mauve Whip è un balsamo labbra colorato e nutriente in una delicata tonalità rosa malva. La sua texture particolarmente morbida si scioglie all’applicazione e dona alle labbra una brillantezza liscia, effetto vetro.\nIl colore è modulabile: uno strato sottile crea un tono malva naturale e trasparente, mentre più strati intensificano il colore. Oli vegetali nutrienti e burro di karité aiutano a mantenere le labbra morbide e curate. rom&nd descrive la formula come vegana.\nCaratteristiche principali: idratante, colore modulabile, finish ultra brillante e texture balsamo morbida che si scioglie. Tra gli ingredienti: oli di argan, jojoba, mandorla, nocciolo di albicocca, enotera e oliva, oltre al burro di karité.",
+   "howToUse": "Far uscire una piccola quantità e applicare delicatamente direttamente sulle labbra. Uno strato sottile basta per un look naturale; si possono aggiungere altri strati per un colore e una brillantezza più intensi.\nImportante: poiché il balsamo è molto morbido, rom&nd consiglia di far uscire solo una piccola quantità di prodotto per evitare che lo stick si rompa. Proteggere dalla luce diretta del sole e dalle alte temperature."
+  },
+  "glasting-melting-balm-14-dear-apple": {
+   "tagline": "Un balsamo labbra colorato ultra brillante con una texture morbida che si scioglie.",
+   "description": "rom&nd Glasting Melting Balm #14 Dear Apple è un balsamo labbra colorato ultra brillante con una texture morbida che si scioglie. La tonalità «Dear Apple» è un rosso mela caldo e fresco con sottotoni corallo, che dona alle labbra un aspetto naturale e vivace.\nLa formula scivola dolcemente sulle labbra e crea un finish lucido, succoso, effetto vetro. Oli vegetali e ingredienti nutrienti aiutano a mantenere le labbra elastiche e a ridurre la perdita di idratazione. L’intensità del colore si può aumentare applicando più strati sottili.\nFinish: lucido / effetto «glass lip»\nCoprenza: da trasparente a media, modulabile\nColore: rosso mela caldo con sottotoni corallo\nIdeale per: look naturali di tutti i giorni, «glass lips» coreane e look labbra lucidi.",
+   "howToUse": "Applicare una piccola quantità direttamente sulle labbra e stendere uniformemente. Uno strato sottile basta per un look naturale; per un colore più intenso si possono applicare altri strati sottili.\nPer un effetto sfumato in stile coreano, applicare un po’ più di prodotto al centro delle labbra e sfumare delicatamente verso l’esterno. Poiché la texture è molto morbida, rom&nd consiglia di far uscire solo una piccola quantità di prodotto.\nCura e proprietà\nQuesto balsamo unisce colore e cura delle labbra. La formula contiene ingredienti come olio di jojoba, olio di mandorle dolci, olio di nocciolo di albicocca, olio di enotera, olio d’oliva, olio di argan, burro di karité e olio di semi di camelia japonica. La descrizione ufficiale del prodotto mette in evidenza anche il suo strato protettivo che trattiene l’idratazione e il finish ultra lucido."
+  },
+  "glasting-melting-balm-12-veiled-rose": {
+   "tagline": "Un balsamo labbra colorato e nutriente che idrata intensamente.",
+   "description": "Il rom&nd Glasting Melting Balm #12 Veiled Rose è un balsamo labbra colorato e nutriente che unisce un’idratazione intensa a una tonalità rosa dall’aspetto naturale. La sua texture morbida si scioglie all’applicazione e lascia le labbra lisce, lucide e rimpolpate.\nLa tonalità Veiled Rose è un rosa delicato e leggermente smorzato, ideale per un look naturale «le mie labbra, ma meglio». Formulato con diversi oli vegetali e burro di karité, crea un film idratante sulle labbra.",
+   "howToUse": "Applicare una piccola quantità direttamente sulle labbra pulite. Uno strato sottile basta per un look naturale. Per più colore e brillantezza, il balsamo si può applicare in più strati.\nConsiglio: a causa della texture morbida, far uscire solo una piccola quantità di prodotto e richiudere subito dopo."
+  },
+  "glasting-melting-balm": {
+   "tagline": "Un balsamo labbra colorato con una texture morbida che si scioglie.",
+   "description": "Il Glasting Melting Balm nella tonalità «Scotch Nude» è un balsamo labbra colorato con una texture morbida che si scioglie. «Scotch Nude» unisce un marrone caldo a un rosso delicato per creare una tonalità nude naturale.\nIl balsamo dona alle labbra un finish lucido, effetto vetro, e allo stesso tempo le idrata. Oli nutrienti come jojoba, mandorla, nocciolo di albicocca, enotera e argan, insieme al burro di karité, aiutano a mantenere le labbra morbide ed elastiche.",
+   "howToUse": "Applicare direttamente sulle labbra pulite e asciutte. Uno strato sottile basta per un look naturale. Applicare più volte per un colore più intenso. Si può usare da solo o sopra un altro prodotto labbra per una brillantezza in più."
+  },
+  "getonter-lippenbalsam-lippen-make-up": {
+   "tagline": "Un balsamo labbra colorato e nutriente in una calda tonalità rosa fico.",
+   "description": "Il Glasting Melting Balm 06 Kaya Fig è un balsamo labbra colorato e nutriente in una calda tonalità rosa fico. La sua texture morbida che si scioglie scivola piacevolmente sulle labbra e dona un finish lucido, effetto vetro. Oli vegetali e burro di karité aiutano a mantenere le labbra elastiche e a proteggerle dalla secchezza. Il colore si può intensificare applicando più strati.",
+   "howToUse": "Applicare una piccola quantità direttamente sulle labbra pulite. Uno strato sottile basta per un look naturale; per un colore più intenso si possono applicare altri strati. Far uscire solo una piccola quantità di balsamo, perché la texture morbida potrebbe rompersi se ne esce troppo."
+  },
+  "lip-tint-lippenfarbe": {
+   "tagline": "Una tinta labbra leggera e lucida in un delicato marrone rosato.",
+   "description": "La Juicy Lasting Tint #35 Earl Grey Lychee è una tinta labbra leggera e lucida in un delicato marrone rosato. La formula si stende uniformemente, risulta confortevole e leggerissima sulle labbra e lascia un finish succoso e lucido. Sia il colore sia la brillantezza sono pensati per durare a lungo.",
+   "howToUse": "Applicare uno strato sottile e uniforme sulle labbra con l’applicatore. Per un effetto sfumato naturale, applicare prima al centro delle labbra e sfumare verso l’esterno. Poi attendere un attimo perché colore e brillantezza si sviluppino."
+  },
+  "glasting-water-tint-04-vintage-ocean": {
+   "tagline": "Una tinta labbra leggera con un finish lucido, effetto vetro.",
+   "description": "La rom&nd Glasting Water Tint #04 Vintage Ocean è una tinta labbra leggera con un finish lucido, effetto vetro. La tonalità Vintage Ocean è un rosso profondo ed elegante con sottotoni caldi, leggermente brunastri. La sua texture leggera dona colore e brillantezza alle labbra senza risultare fastidiosamente appiccicosa. Anche quando la brillantezza svanisce con il tempo, sulle labbra resta un delicato velo di colore.",
+   "howToUse": "Applicare una piccola quantità sulle labbra con l’applicatore e stendere uniformemente dal centro verso l’esterno. Per un effetto sfumato naturale, applicare soprattutto al centro delle labbra e sfumare delicatamente. Per un colore più intenso e una brillantezza in più si può applicare una seconda passata."
+  },
+  "make-up-lippen-lip-tint": {
+   "tagline": "Una tinta labbra lucida in una tonalità marrone-rossa profonda e calda.",
+   "description": "La rom&nd The Juicy Lasting Tint #17 Dark Coconut è una tinta labbra lucida in una tonalità marrone-rossa profonda e calda. La texture leggera dona alle labbra un colore intenso con un finish succoso e lucido. Il colore si può costruire in più strati, da un effetto sfumato naturale a un look labbra più deciso.",
+   "howToUse": "Applicare una piccola quantità sulle labbra con l’applicatore e stendere uniformemente. Per un effetto sfumato naturale, applicare soprattutto al centro delle labbra e sfumare verso l’esterno. Applicare una seconda passata per un colore più intenso."
+  },
+  "no-3-bifida-bakuchiol-zero-pore-milky-toner-light": {
+   "tagline": "Un tonico viso leggero e lattiginoso pensato appositamente per i pori visibili.",
+   "description": "Un tonico viso leggero e lattiginoso pensato appositamente per pori visibili, grana irregolare e mancanza di idratazione. I fermenti di bifida e galactomyces sostengono la barriera cutanea e favoriscono un incarnato più levigato e nutrito. Il bakuchiol, una delicata alternativa al retinolo, aiuta a migliorare la grana e l’elasticità della pelle. Niacinamide e acido cogico contribuiscono inoltre a un incarnato più uniforme e luminoso. Secondo il produttore, la formula leggera è adatta anche alla pelle sensibile.",
+   "howToUse": "Dopo aver deterso il viso, applicare una quantità adeguata su viso e collo con le mani o con un dischetto di cotone. Picchiettare delicatamente fino ad assorbimento. Poi puoi proseguire con essenza, siero e crema viso. Il tonico è adatto all’uso quotidiano, mattina e sera."
+  },
+  "no-9-nad-retinal-volumetox-eye-cream": {
+   "tagline": "Sviluppata appositamente per la delicata zona del contorno occhi.",
+   "description": "La No.9 NAD+ Retinal Volumetox Eye Cream è stata sviluppata appositamente per la delicata zona del contorno occhi. La combinazione di retinale, NAD+, niacinamide, ceramide NP, acido ialuronico e un ampio complesso di peptidi favorisce una pelle più liscia e tonica e può ridurre visibilmente linee sottili e rughe.\nLa niacinamide aiuta inoltre a contrastare il tono irregolare e le occhiaie. L’acido ialuronico idrata, mentre le ceramidi sostengono la barriera cutanea.",
+   "howToUse": "Applicare delicatamente una piccola quantità intorno agli occhi e picchiettare o massaggiare con cura fino ad assorbimento. Poiché il prodotto contiene retinale, a chi inizia si consiglia di introdurlo gradualmente, preferibilmente la sera, per permettere alla pelle di abituarsi. Di giorno usare la protezione solare."
+  },
+  "no-5-glutathione-vitamin-concentrated-serum": {
+   "tagline": "Un siero K-beauty concentrato per macchie scure, segni dell’acne, tono irregolare e pelle spenta.",
+   "description": "Il No.5+ Vitamin Concentrated Serum è un siero K-beauty concentrato che agisce su macchie scure, segni dell’acne, tono irregolare e pelle spenta. La combinazione di glutatione, niacinamide, vitamina C e acido tranexamico favorisce un incarnato più uniforme e luminoso. Pantenolo, ceramidi e acido ialuronico completano la formula con una cura lenitiva e idratante.",
+   "howToUse": "Dopo detersione e tonico, applicare una quantità adeguata su viso e collo e picchiettare delicatamente fino ad assorbimento. Sulle zone con pigmentazione o altri punti specifici si può applicare una piccola goccia in più. Proseguire con una crema viso. Di giorno si consiglia la protezione solare."
+  },
+  "gesichtsessenz-first-treatment-essence": {
+   "tagline": "Un’essenza viso leggera e acquosa da usare subito dopo la detersione.",
+   "description": "Time Revolution The First Essence 5X è un’essenza viso leggera e acquosa pensata per essere usata subito dopo la detersione. Formulata con un’alta concentrazione di estratto di lievito fermentato, mira a idratare intensamente la pelle, uniformare il tono e levigare la grana. Ingredienti come niacinamide e ceramide NP sostengono inoltre la barriera cutanea. L’essenza ha un pH di circa 5,5.\nAdatta a: pelle normale, secca, sensibile, spenta e matura. Particolarmente utile in caso di disidratazione, tono irregolare e grana ruvida.",
+   "howToUse": "Dopo aver deterso il viso, versare una quantità adeguata sui palmi o su un dischetto di cotone. Stendere delicatamente su viso e collo, poi picchiettare leggermente con le mani fino ad assorbimento. Poi puoi applicare un siero o una fiala e una crema idratante. Per la pelle secca, l’essenza si può applicare anche in più strati sottili."
+  },
+  "the-n-m-f-ampoule-mask-original": {
+   "tagline": "Una maschera in tessuto intensamente idratante per pelle secca, disidratata e dall’aspetto stanco.",
+   "description": "La N.M.F. Ampoule Mask Original è una maschera in tessuto intensamente idratante per pelle secca, disidratata e dall’aspetto stanco. Il complesso idratante N.M.F., unito a diverse forme di acido ialuronico, dona alla pelle un’idratazione intensa. Ceramidi e squalano sostengono inoltre la barriera naturale della pelle. Dopo l’uso la pelle dovrebbe risultare più morbida, liscia e rimpolpata.\nParticolarmente adatta a: pelle secca e disidratata, e pelle che tira o è ruvida.",
+   "howToUse": "Detergere il viso e poi applicare un tonico. Estrarre la maschera dalla confezione e applicarla uniformemente sul viso. Lasciare in posa 10–20 minuti. Poi rimuovere la maschera e picchiettare delicatamente l’essenza rimasta sulla pelle. Si può applicare poi una crema idratante."
+  },
+  "collagen-capsule-patch-vitamin-c": {
+   "tagline": "Patch idratanti in idrogel.",
+   "description": "I MEDIHEAL Collagen Capsule Patch Vitamin C Firm Brightening sono patch idratanti in idrogel pensati per una cura mirata della zona occhi e delle guance. La combinazione di vitamina C, niacinamide e ingredienti nutrienti favorisce un incarnato più uniforme e luminoso. Dopo l’uso la pelle dovrebbe apparire più liscia, fresca e tonica.\nI patch sono particolarmente adatti alla pelle stanca o spenta e alle zone con macchie e tono irregolare. Si possono applicare non solo sotto gli occhi ma anche su zone come fronte, solchi naso-labiali o collo.",
+   "howToUse": "Dopo detersione e tonico, prelevare due patch con la spatola inclusa e applicarli sulla zona desiderata. Lasciare in posa 20–30 minuti. Poi rimuoverli e picchiettare delicatamente l’essenza rimasta."
+  },
+  "madecassoside-essential-mask-blemish-repair": {
+   "tagline": "Una maschera in tessuto lenitiva per pelle sensibile, irritata e soggetta a imperfezioni.",
+   "description": "La Madecassoside Essential Mask è una maschera in tessuto lenitiva per pelle sensibile, irritata e soggetta a imperfezioni. Il madecassoside, un principio attivo derivato dalla centella asiatica, aiuta a lenire i rossori e ad attenuare l’aspetto di imperfezioni e segni dell’acne. La niacinamide favorisce un tono della pelle più uniforme, mentre diverse forme di acido ialuronico idratano intensamente. Pantenolo e ceramidi sostengono inoltre la barriera cutanea.\nParticolarmente adatta a: pelle sensibile, pelle soggetta a imperfezioni, rossori, pelle secca/disidratata e barriera cutanea indebolita.",
+   "howToUse": "Detergere il viso e applicare, se desiderato, il tonico. Applicare con cura la maschera sul viso e lasciare in posa 10–20 minuti. Poi rimuovere la maschera e picchiettare delicatamente l’essenza rimasta senza risciacquare. Si può applicare poi una crema idratante. MEDIHEAL consiglia di usare la maschera circa 2–3 volte a settimana, o quando la pelle è irritata."
+  },
+  "madecassoside-blemish-pad": {
+   "tagline": "Dischetti tonici imbevuti di un’essenza nutriente per la cura quotidiana del viso.",
+   "description": "I MEDIHEAL Madecassoside Blemish Pads sono dischetti tonici imbevuti di un’essenza nutriente per la cura quotidiana del viso. Madecassoside e centella asiatica hanno un effetto lenitivo e aiutano a prendersi cura della pelle irritata. La niacinamide completa la formula e può contribuire a un incarnato più uniforme. I dischetti idratano e sono particolarmente adatti in caso di rossori, imperfezioni e grana irregolare.",
+   "howToUse": "Dopo aver deterso il viso, prendere un dischetto e passarlo delicatamente sul viso e sulle zone interessate, evitando il contorno occhi. I dischetti si possono usare ogni giorno, mattina e sera. Per un trattamento più intensivo, appoggiare un dischetto sulla zona desiderata per circa 15 minuti e poi rimuoverlo."
+  },
+  "pdrn-pink-collagen-capsule-cream": {
+   "tagline": "Un prodotto coreano idratante per la cura del viso.",
+   "description": "La Medicube PDRN Pink Collagen Capsule Cream è un prodotto coreano idratante con una particolare formula a doppia texture che unisce capsule rosa di PDRN a un gel trasparente. Le capsule si fondono con il gel all’applicazione.\nLa formula contiene ingredienti come PDRN da DNA di salmone (sodium DNA), niacinamide, collagene e diverse forme di acido ialuronico. È pensata per idratare intensamente, sostenere l’elasticità e favorire un look «glass skin» più uniforme e luminoso.\nParticolarmente adatta a: pelle secca, spenta e disidratata, e pelle con perdita di tonicità o tono irregolare.",
+   "howToUse": "Dopo detersione, tonico e siero, prelevare una quantità adeguata. Mescolare le capsule rosa con il gel trasparente, poi applicare uniformemente su viso e collo.\nUsare più gel per un trattamento più leggero; aumentare la quantità di capsule per un effetto più ricco e idratante. Adatta all’uso mattina e sera. Al mattino proseguire con la protezione solare."
+  },
+  "zero-pore-pad-2-0": {
+   "tagline": "Dischetti viso a doppia faccia imbevuti di tonico, pensati per detergere e affinare l’incarnato.",
+   "description": "I Medicube Zero Pore Pad 2.0 sono dischetti viso a doppia faccia imbevuti di tonico, pensati per detergere e affinare l’aspetto della pelle. Eliminano cellule morte e sebo in eccesso, aiutando a ridurre i pori ostruiti e a rendere la pelle più liscia e pulita.\nLa formula contiene AHA (acido lattico) e BHA (acido salicilico) per l’esfoliazione e la cura dei pori. Ingredienti lenitivi e idratanti come pantenolo, allantoina, glicerina e sodio ialuronato completano la cura.",
+   "howToUse": "Dopo aver deterso il viso, prendere un dischetto. Passare prima delicatamente il lato testurizzato sul viso, evitando occhi e labbra. Poi passare di nuovo sulla pelle il lato liscio. Picchiettare delicatamente il tonico rimasto sulla pelle senza risciacquare. Richiudere bene il contenitore dopo l’uso per evitare che i dischetti si secchino.\nPoiché il prodotto contiene AHA, il produttore consiglia di usare la protezione solare e, per chi ha la pelle sensibile, di fare prima un test."
+  },
+  "collagen-jelly-cream": {
+   "tagline": "Una crema gel leggera e trasparente che idrata intensamente la pelle.",
+   "description": "La Medicube Collagen Jelly Cream è una crema gel leggera e trasparente che idrata intensamente la pelle e aiuta a ottenere un incarnato più liscio, rimpolpato e luminoso. La texture gelatinosa si assorbe piacevolmente e aiuta a ottenere un finish «glass skin» curato.\nLa formula contiene, tra gli altri ingredienti, niacinamide, diverse forme di collagene, elastina, squalano e derivati dell’acido ialuronico. Secondo il produttore, è adatta a tutti i tipi di pelle.",
+   "howToUse": "Applicare sul viso deterso al mattino e/o alla sera come ultimo passaggio della routine. Stendere uniformemente una quantità adeguata e picchiettare delicatamente, evitando occhi e bocca. La sera si può applicare uno strato un po’ più spesso."
+  },
+  "collagen-night-wrapping-mask": {
+   "tagline": "Una maschera notte che dopo l’applicazione si asciuga formando uno strato sottile e trasparente e resta sulla pelle tutta la notte.",
+   "description": "La Medicube Collagen Night Wrapping Mask è una maschera notte che dopo l’applicazione si asciuga formando uno strato sottile e trasparente e resta sulla pelle tutta la notte. È pensata per idratare intensamente la pelle e favorire un incarnato più liscio, rimpolpato e luminoso.\nI principali principi attivi sono estratto di collagene, niacinamide, acido ialuronico, ceramide NP, adenosina e vitamina E. Questi ingredienti sostengono l’idratazione, la barriera cutanea, l’elasticità e un look più uniforme, detto «glass skin».",
+   "howToUse": "La sera, dopo la detersione e la solita routine, applicare uno strato uniforme sul viso, evitando occhi, labbra, sopracciglia e attaccatura dei capelli. Lasciare asciugare per circa 15 minuti e lasciare agire tutta la notte. Il mattino seguente, staccare delicatamente lo strato partendo dai bordi oppure risciacquare con acqua tiepida. Medicube consiglia un uso regolare circa 3–4 volte a settimana."
+  },
+  "idebenone-blackberry-intense-cream": {
+   "tagline": "Una crema viso ricca e ricca di antiossidanti per un’idratazione intensa.",
+   "description": "La Mary&May Idebenone Blackberry Intense Cream è una crema viso ricca e ricca di antiossidanti che idrata intensamente e aiuta a favorire una pelle dall’aspetto più liscio ed elastico. Contiene il 63 % di Blackberry Complex e 500 ppm di idebenone. Cinque diverse ceramidi e la fitosfingosina sostengono inoltre la barriera naturale della pelle e aiutano a ridurre la perdita di idratazione.\nDa segnalare in particolare niacinamide, pantenolo, adenosina e diverse forme di acido ialuronico. La crema è particolarmente adatta alla pelle secca, disidratata o dall’aspetto maturo.",
+   "howToUse": "Dopo tonico, essenza e siero, applicare una quantità adeguata su viso e collo e massaggiare o picchiettare delicatamente fino ad assorbimento. Si può usare mattina e sera come ultimo passaggio della routine. Al mattino proseguire con la protezione solare."
+  },
+  "reinigungsol-oil-cleanser": {
+   "tagline": "Un olio detergente coreano ricco per uno struccaggio accurato.",
+   "description": "Il ma:nyo Pure Cleansing Oil è un olio detergente coreano ricco pensato per eliminare a fondo trucco, protezione solare, sebo in eccesso e impurità. La formula contiene numerosi oli vegetali, come olio di soia, nocciola, vinaccioli, oliva, jojoba e argan. A contatto con l’acqua, l’olio si emulsiona in una consistenza lattiginosa e si risciacqua facilmente.",
+   "howToUse": "Erogare circa 4 dosi sulle mani asciutte e massaggiare sul viso asciutto con movimenti circolari delicati. Poi aggiungere un po’ d’acqua e continuare a massaggiare per circa 40 secondi finché l’olio si emulsiona in una consistenza lattiginosa. Risciacquare accuratamente con acqua tiepida. A seconda del tipo di pelle, si può proseguire con un detergente a base acquosa."
+  },
+  "yam-root-vegan-milk-cleanser": {
+   "tagline": "Un latte detergente delicato e cremoso con estratto di radice di igname.",
+   "description": "Lo Yam Root Vegan Milk Cleanser è un latte detergente delicato e cremoso con estratto di radice di igname (Dioscorea japonica). Elimina sporco, impurità e trucco leggero senza seccare eccessivamente la pelle. Estratti vegetali di riso, cocco, soia, avena e mandorla sostengono la cura della pelle e aiutano a trattenere l’idratazione.",
+   "howToUse": "Applicare una quantità adeguata sulla pelle asciutta. Massaggiare delicatamente con movimenti circolari per circa 1 minuto per eliminare trucco e impurità. Poi risciacquare accuratamente con acqua tiepida."
+  },
+  "hyaluronic-acid-watery-sun-gel-spf50-pa": {
+   "tagline": "Una protezione solare leggera a base acquosa con protezione UVA e UVB molto elevata.",
+   "description": "L’ISNTREE Hyaluronic Acid Watery Sun Gel è una protezione solare leggera a base acquosa con protezione UVA e UVB molto elevata. La formula contiene 8 diverse forme di acido ialuronico che idratano intensamente la pelle. La texture gel leggera si assorbe piacevolmente ed è adatta all’uso quotidiano e come base sotto il trucco.\nI principali principi attivi sono niacinamide, centella asiatica, ceramide NP, acido ialuronico, estratto di fico, vitamina E ed estratto di corteccia di pino.",
+   "howToUse": "Come ultimo passaggio della routine del mattino, applicare uniformemente una quantità generosa su viso e collo e picchiettare delicatamente. In caso di esposizione al sole prolungata, riapplicare regolarmente."
+  },
+  "mugwort-essence": {
+   "tagline": "Un’essenza viso leggera, acquosa e lenitiva.",
+   "description": "La I’M FROM Mugwort Essence è un’essenza viso leggera, acquosa e lenitiva a base di artemisia (Artemisia princeps) proveniente da Ganghwa, in Corea del Sud. È formulata per lenire la pelle sensibile e irritata, idratarla e ridurre i rossori. La texture si assorbe rapidamente ed è perfetta come passaggio lenitivo della routine prima di siero e crema.",
+   "howToUse": "Dopo detersione e tonico, applicare una quantità adeguata su viso e collo e picchiettare delicatamente fino ad assorbimento. Sulle zone particolarmente irritate o secche, puoi imbibire un dischetto di cotone con l’essenza e appoggiarlo sulla zona interessata per circa 5 minuti."
+  },
+  "rice-toner": {
+   "tagline": "Un tonico viso lattiginoso e idratante.",
+   "description": "L’I’M FROM Rice Toner è un tonico viso lattiginoso e idratante con il 77,78 % di estratto di riso di Yeoju, in Corea del Sud. La formula bifasica, composta da uno strato acquoso e uno strato in emulsione, idrata e nutre la pelle aiutando a mantenere un equilibrio tra idratazione e sebo.\nIl tonico aiuta la pelle secca e stanca ad apparire più liscia e luminosa. Anche la niacinamide aiuta a favorire un incarnato uniforme e radioso.",
+   "howToUse": "Agitare bene prima dell’uso per mescolare i due strati. Dopo aver deterso il viso, versare una piccola quantità su un dischetto di cotone o direttamente sui palmi. Stendere delicatamente su viso e collo oppure picchiettare con le mani fino ad assorbimento. Proseguire con siero e crema."
+  },
+  "black-rice-bakuchiol-eye-cream": {
+   "tagline": "Una crema contorno occhi coreana leggera e senza profumo per la cura della delicata pelle intorno agli occhi.",
+   "description": "Una crema contorno occhi coreana leggera e senza profumo pensata per la cura della delicata zona degli occhi. Bakuchiol (5000 ppm), riso nero fermentato e altri ingredienti antiossidanti aiutano a favorire una pelle più liscia ed elastica. La crema è formulata appositamente per agire su linee sottili, rughe e occhiaie. La sua texture leggera si assorbe rapidamente e non lascia residui appiccicosi.",
+   "howToUse": "Usare mattina e sera dopo tonico o siero. Prelevare una quantità molto piccola, circa quanto un chicco di riso, con i polpastrelli e picchiettare delicatamente sulla pelle intorno agli occhi fino a completo assorbimento."
+  },
+  "black-rice-moisture-deep-cleansing-oil": {
+   "tagline": "Un olio detergente delicato e senza profumo per la detersione quotidiana del viso.",
+   "description": "Il Black Rice Moisture Deep Cleansing Oil è un olio detergente delicato e senza profumo per la detersione quotidiana del viso. Elimina trucco, crema solare, sebo in eccesso e impurità senza lasciare la pelle secca o tesa dopo la detersione. La formula minimalista contiene solo 9 ingredienti e si basa, tra l’altro, su oli di crusca di riso, girasole, oliva, jojoba e macadamia. Secondo il produttore, il prodotto è non comedogeno e pensato anche per la pelle sensibile.\nParticolarmente adatto a: pelle normale, secca e sensibile, e a chi cerca un olio delicato per la doppia detersione quotidiana.",
+   "howToUse": "1. Versare una quantità adeguata sulle mani asciutte.\n2. Applicare sul viso asciutto e massaggiare delicatamente per circa 30 secondi.\n3. Inumidire leggermente le mani con acqua e continuare a massaggiare: l’olio si trasforma in un’emulsione lattiginosa.\n4. Poi risciacquare accuratamente con acqua tiepida.\n5. Per la doppia detersione, proseguire con una schiuma o un gel detergente a base acquosa."
+  },
+  "black-bamboo-daily-smoothing-body-oil": {
+   "tagline": "Un olio corpo leggero e lattiginoso che idrata intensamente la pelle secca e ruvida e la lascia più morbida.",
+   "description": "Il Black Bamboo Daily Smoothing Body Oil è un olio corpo leggero e lattiginoso che idrata intensamente la pelle secca e ruvida e la lascia più morbida. La texture si assorbe rapidamente e non lascia una sensazione di unto o appiccicosa.\nLa combinazione di acqua di bambù, urea e acido mandelico (AHA) aiuta a esfoliare delicatamente le cellule morte e a levigare le zone ruvide. Oli vegetali, squalano e olio di argan sostengono la barriera cutanea e lasciano la pelle morbida e nutrita con un glow naturale.\nParticolarmente adatto a: pelle secca e ruvida, gomiti, ginocchia e altre zone che richiedono una cura in più.",
+   "howToUse": "Dopo la doccia, applicare una quantità adeguata sulla pelle ancora leggermente umida e massaggiare delicatamente. L’olio si può usare anche direttamente sulla pelle asciutta. Sulle zone particolarmente secche o ruvide, come gomiti e ginocchia, si può applicare uno strato in più.\nNota: questo prodotto contiene acido mandelico (AHA), che può rendere la pelle più sensibile alla luce del sole. Di giorno, usare un prodotto di protezione solare adeguato sulle zone del corpo esposte al sole."
+  },
+  "sanftes-reinigungsgel-fur-das-gesicht": {
+   "tagline": "Un gel detergente delicato e idratante.",
+   "description": "Il Black Rice Triple AHA Gentle Cleansing Gel è un gel detergente delicato e idratante che elimina a fondo sporco, sebo in eccesso e impurità senza seccare inutilmente la pelle.\nLa formula unisce riso nero fermentato a tre acidi AHA: acido citrico, acido tartarico e acido mandelico. Questi aiutano a esfoliare delicatamente le cellule morte e, con un uso regolare, possono contribuire a un incarnato più levigato e uniforme. Glicerina e betaina aiutano a trattenere l’idratazione della pelle.",
+   "howToUse": "Applicare una piccola quantità sulla pelle umida. Massaggiare delicatamente con movimenti circolari per circa 30 secondi, poi risciacquare accuratamente con acqua tiepida. Proseguire con tonico, siero e crema idratante."
+  },
+  "black-rice-hyaluronic-toner": {
+   "tagline": "Un tonico leggero e idratante con riso nero fermentato e acido ialuronico.",
+   "description": "L’Haruharu Wonder Black Rice Hyaluronic Toner è un tonico leggero e idratante con riso nero fermentato e acido ialuronico. Idrata e lenisce la pelle, preparandola perfettamente a siero e crema. Riso nero ed estratto di bambù offrono una cura antiossidante, mentre acido ialuronico, glicerina e beta-glucano aiutano a trattenere l’idratazione.\nAdatto a: pelle normale, secca e mista e, in particolare nella versione senza profumo e senza alcol, pelle sensibile.",
+   "howToUse": "Dopo aver deterso il viso, versare una piccola quantità sulle mani o su un dischetto di cotone e stendere uniformemente su viso e collo. Poi picchiettare delicatamente fino a completo assorbimento. Per un’idratazione in più, puoi applicare 2–3 strati sottili uno dopo l’altro. Proseguire con siero e crema viso."
+  },
+  "soonjung-2x-barrier-intensive-cream-60-ml": {
+   "tagline": "Una crema idratante lenitiva.",
+   "description": "La SoonJung 2x Barrier Intensive Cream è una crema idratante lenitiva che aiuta a rafforzare la barriera naturale della pelle e idrata intensamente la pelle secca e sensibile.\nLa formula contiene pantenolo e madecassoside. Il pantenolo sostiene la barriera cutanea e lenisce la pelle secca, mentre il madecassoside calma la pelle irritata e la protegge dagli agenti esterni. La texture cremosa si stende facilmente, si assorbe bene e lascia la pelle morbida e nutrita.\nCaratteristiche principali: formula a pH bilanciato, senza profumi aggiunti, parabeni, olio minerale e olio di silicone.",
+   "howToUse": "Usare al mattino e/o alla sera come ultimo passaggio della routine. Applicare una quantità adeguata sul viso ed eventualmente sul collo, poi picchiettare delicatamente fino ad assorbimento. Di giorno proseguire con la protezione solare (SPF)."
+  },
+  "soonjung-ph-6-5-whip-cleanser-250-ml": {
+   "tagline": "Un detergente viso particolarmente delicato, già in schiuma.",
+   "description": "Detergente viso. La formula leggermente acida a pH 6,5 elimina sporco, sebo in eccesso e residui senza seccare inutilmente la pelle. Il SoonJung pH 6.5 Whip Cleanser è un detergente già in schiuma eccezionalmente delicato.\nIl pantenolo sostiene il livello di idratazione e la funzione barriera della pelle, mentre il madecassoside è noto per le sue proprietà lenitive. La formula è senza profumi sintetici ed è particolarmente adatta alla pelle sensibile, secca o leggermente irritata, ma in generale si può usare su tutti i tipi di pelle.",
+   "howToUse": "Inumidire il viso con acqua tiepida. Applicare 2–3 erogazioni di schiuma detergente sulla pelle umida e massaggiare delicatamente con movimenti circolari. Poi risciacquare accuratamente con acqua tiepida.\nSi può usare mattina e sera. In una routine di doppia detersione è adatto come secondo passaggio dopo un olio o un balsamo detergente."
+  },
+  "light-on-serum-centella-vita-c": {
+   "tagline": "Un siero alla vitamina C leggero e a rapido assorbimento.",
+   "description": "Il Light On Serum: Centella + Vita C è un siero alla vitamina C leggero e a rapido assorbimento. Unisce un derivato stabilizzato della vitamina C (acido 3-O-etil ascorbico) alla centella asiatica. La formula è pensata per illuminare l’incarnato, aiutare a ottenere un tono più uniforme e allo stesso tempo lenire la pelle. Il siero non è né appiccicoso né grasso e si abbina bene ad altri prodotti o al trucco.\nParticolarmente adatto a: pelle spenta o irregolare, macchie di pigmentazione e pelle che ha bisogno anche di una cura lenitiva.",
+   "howToUse": "Dopo detersione e tonico, applicare uniformemente una quantità adeguata su viso e collo e lasciare assorbire delicatamente. Proseguire con una crema idratante. Il siero si può usare mattina e sera. Se usato al mattino, applicare poi la protezione solare. Per la pelle sensibile, il produttore consiglia di fare prima un test."
+  },
+  "gesichtswasser-essence": {
+   "tagline": "Un’essenza viso leggera a base acquosa per la cura quotidiana.",
+   "description": "Ginseng Essence Water è un’essenza viso leggera a base acquosa per la cura quotidiana. Un complesso di ginseng, niacinamide e ingredienti idratanti aiutano a idratare intensamente la pelle, sostenere la barriera cutanea e favorire un incarnato più liscio e luminoso. La niacinamide aiuta inoltre a mantenere l’equilibrio tra sebo e idratazione. Secondo il produttore, il prodotto è senza alcol e senza profumo.\nParticolarmente adatta a: tutti i tipi di pelle, in particolare secca, spenta o matura.",
+   "howToUse": "Dopo aver deterso il viso, versare qualche goccia sulle mani e premere o picchiettare delicatamente su viso e collo. In alternativa, puoi applicare l’essenza con un dischetto di cotone, dal centro del viso verso l’esterno.\nSi può usare mattina e sera. Proseguire con un siero e una crema viso; al mattino applicare poi la protezione solare."
+  },
+  "dynasty-cream-50-ml": {
+   "tagline": "Una crema idratante ricca ma facile da assorbire",
+   "description": "La Dynasty Cream è una crema idratante ricca ma facile da assorbire di Beauty of Joseon. Dona alla pelle un’idratazione intensa e duratura per un incarnato liscio, rimpolpato e luminoso.\nI principali principi attivi sono acqua di crusca di riso, acqua di radice di ginseng, squalano e niacinamide. La niacinamide favorisce un incarnato più uniforme e aiuta a riequilibrare il sebo in eccesso. Lo squalano aumenta l’idratazione, mentre riso e ginseng nutrono la pelle e le donano un glow naturale. Secondo il produttore, la crema è non comedogena ed è adatta anche alla pelle sensibile o a tendenza acneica.\nAdatta a: pelle normale, secca, mista e sensibile. Particolarmente utile in caso di secchezza, disidratazione e incarnato spento.",
+   "howToUse": "Dopo detersione, tonico e siero, applicare una piccola quantità su viso e collo e picchiettare delicatamente fino a completo assorbimento.\nSi può usare mattina e sera. Per la pelle grassa o a tendenza acneica, Beauty of Joseon consiglia circa mezzo pisello di prodotto; per gli altri tipi di pelle se ne può usare un po’ di più. Al mattino proseguire con la protezione solare."
+  },
+  "clean-it-zero-cleansing-balm-original": {
+   "tagline": "Un balsamo detergente coreano che, massaggiato sulla pelle, passa da una texture solida simile a un sorbetto a un olio setoso.",
+   "description": "Il Clean It Zero Original Cleansing Balm di BANILA CO è un balsamo detergente coreano che, massaggiato sulla pelle, passa da una texture solida simile a un sorbetto a un olio setoso. Elimina trucco, trucco occhi, protezione solare, sebo in eccesso e altre impurità.\nLa ZERO BALANCE TECHNOLOGY™ è stata sviluppata per detergere a fondo la pelle senza alterarne inutilmente l’equilibrio idrico naturale. La formula contiene, tra gli altri ingredienti, estratti vegetali, acqua termale, vitamina E e vitamina C.",
+   "howToUse": "1. Prelevare una piccola quantità di balsamo con la spatola inclusa.\n2. Applicare sul viso asciutto.\n3. Massaggiare delicatamente con i polpastrelli con movimenti circolari fino a eliminare trucco e impurità.\n4. Aggiungere un po’ d’acqua: l’olio si emulsiona e diventa lattiginoso.\n5. Poi risciacquare accuratamente con acqua tiepida.\n6. Per la doppia detersione, si può proseguire con un detergente viso a base acquosa."
+  },
+  "fresh-green-rice-mochi-cleanser-120g": {
+   "tagline": "Un detergente viso cremoso e schiumoso con una particolare texture elastica «mochi».",
+   "description": "Il Fresh Green Rice Mochi Cleanser è un detergente viso cremoso e schiumoso con una particolare texture elastica «mochi». Elimina dai pori sebo in eccesso, sporco, residui di trucco e impurità senza intaccare inutilmente la barriera idrica naturale della pelle.\nÈ particolarmente adatto alla pelle mista, grassa, soggetta a imperfezioni e con tendenza ai pori ostruiti. Riso, tè verde, fagioli mung e amamelide aiutano a favorire una pelle più liscia e pulita, mentre centella e altri estratti vegetali hanno un effetto lenitivo.",
+   "howToUse": "Far schiumare una piccola quantità con acqua tra le mani. Applicare sul viso umido e massaggiare delicatamente con movimenti circolari, insistendo sulle zone con pori ostruiti o sebo in eccesso. Poi risciacquare accuratamente con acqua tiepida.\nIl detergente si può usare mattina e sera. Secondo Arencia, si può usare anche 1–2 volte a settimana come maschera da risciacquare, applicandone uno strato un po’ più spesso."
+  },
+  "collagen-eye-patch-jericho-rose-jelly": {
+   "tagline": "Patch occhi idratanti in idrogel per la cura intensiva della delicata zona del contorno occhi.",
+   "description": "Gli Abib Collagen Eye Patch Jericho Rose Jelly sono patch occhi idratanti in idrogel pensati per la cura intensiva della delicata zona del contorno occhi. La formula unisce collagene vegano, estratto di rosa di Gerico (Anastatica hierochuntica), niacinamide, acido ialuronico, caffeina, ceramidi e peptidi.\nI patch aiutano a idratare la pelle, rendono il contorno occhi più liscio e tonico e riducono gonfiori e segni visibili di stanchezza. Si possono usare anche su altre zone, come fronte o solchi naso-labiali.\nParticolarmente adatti a: contorno occhi secco, stanco o disidratato, linee sottili e gonfiori.",
+   "howToUse": "Dopo aver deterso il viso e applicato il tonico, prelevare i patch con la spatola inclusa. Applicarli sotto gli occhi premendo delicatamente. Lasciarli in posa circa 20–30 minuti, poi rimuoverli e picchiettare delicatamente l’essenza rimasta sulla pelle.\nConsiglio: per un effetto ancora più rinfrescante, puoi conservare i patch in frigorifero prima dell’uso."
+  },
+  "rice-probiotics-overnight-mask-barrier-jelly": {
+   "tagline": "Una maschera notte intensamente idratante con una texture jelly leggera ed elastica",
+   "description": "L’Abib Rice Probiotics Overnight Mask è una maschera notte intensamente idratante con una texture jelly leggera ed elastica. È pensata per idratare la pelle durante la notte e sostenere la barriera cutanea.\nLa combinazione di estratti di riso e ingredienti fermentati (probiotici) aiuta a favorire una pelle elastica ed equilibrata. L’acido ialuronico idrata, mentre l’allantoina aiuta a lenire la pelle. Al mattino la pelle dovrebbe apparire più liscia, rimpolpata e fresca. Secondo Abib, la maschera è adatta a tutti i tipi di pelle.",
+   "howToUse": "La sera, dopo la solita routine, applicare uniformemente una quantità adeguata su viso e collo come ultimo passaggio. Lasciare agire tutta la notte e detergere il viso come al solito il mattino seguente."
+  },
+  "rosemary-hair-thickening-conditioner": {
+   "tagline": "Un balsamo vegano senza siliconi per la cura dei capelli fini, secchi e danneggiati.",
+   "description": "AROMATICA Rosemary Hair Thickening Conditioner è un balsamo vegano senza siliconi pensato per la cura dei capelli fini, secchi e danneggiati. Formulato con rosmarino, oli vegetali, biotina, pantenolo e caffeina, idrata, migliora la pettinabilità e dona morbidezza e volume ai capelli senza appesantirli.",
+   "howToUse": "1. Lavare prima i capelli con lo shampoo.\n2. Massaggiare una quantità sufficiente di balsamo su lunghezze e punte.\n3. Lasciare in posa 2–3 minuti.\n4. Poi risciacquare accuratamente con acqua tiepida."
+  },
+  "birch-juice-moisturizing-pad": {
+   "tagline": "Dischetti tonici idratanti.",
+   "description": "I ROUND LAB Birch Juice Moisturizing Pads sono dischetti tonici idratanti pensati per la cura quotidiana del viso. Questi morbidi dischetti imbevuti di essenza idratano intensamente la pelle con un effetto lenitivo e rinfrescante.\nLa formula contiene ingredienti come linfa di betulla (Betula platyphylla japonica), diverse forme di acido ialuronico, pantenolo e allantoina. È particolarmente adatta alla pelle secca, disidratata o sensibile. I dischetti si possono anche appoggiare per qualche minuto su zone specifiche di pelle secca o irritata come trattamento mirato.",
+   "howToUse": "Dopo aver deterso il viso, prendere un dischetto e passarlo delicatamente su viso e collo, evitando il contorno occhi. Per una cura più intensiva, appoggiare il dischetto sulle zone particolarmente secche o stressate per 3–5 minuti. Poi picchiettare delicatamente l’essenza rimasta."
+  },
+  "aromatica-rosemary-3-in-1-treatment": {
+   "tagline": "Un trattamento intensivo per capelli e cuoio capelluto.",
+   "description": "AROMATICA Rosemary 3-in-1 Treatment è un trattamento intensivo per capelli e cuoio capelluto. È stato sviluppato appositamente per capelli sottili, fragili e soggetti a rottura.\nLa formula contiene olio ed estratto di rosmarino, diverse forme di acido ialuronico, proteine vegetali e oli di moringa, babassu e argan. Questa combinazione idrata i capelli, aiuta a nutrire le fibre danneggiate e lascia i capelli lisci e lucenti.",
+   "howToUse": "Dopo lo shampoo, applicare una quantità adeguata su cuoio capelluto e capelli e massaggiare delicatamente. Poi risciacquare accuratamente con acqua. Per capelli molto danneggiati, il trattamento si può usare insieme all’AROMATICA Rosemary Hair Thickening Conditioner."
+  },
+  "anua-pdrn-hyaluronic-acid-capsule-100-serum": {
+   "tagline": "Un siero viso intensamente idratante e nutriente.",
+   "description": "L’ANUA PDRN Hyaluronic Acid Capsule 100 Serum è un siero viso intensamente idratante e nutriente. Unisce PDRN (sodium DNA) a diverse forme di acido ialuronico, collagene idrolizzato e niacinamide. La formula favorisce una pelle dall’aspetto più rimpolpato e levigato e crea un incarnato fresco e luminoso. È particolarmente adatto alla pelle secca e disidratata.",
+   "howToUse": "Dopo detersione e tonico, applicare una piccola quantità su viso e collo e picchiettare delicatamente fino ad assorbimento. Proseguire con una crema idratante. Il siero si può usare al mattino e/o alla sera."
+  },
+  "cosrx-bha-blackhead-power-liquid-global-version-100-ml": {
+   "tagline": "Un esfoliante chimico delicato pensato appositamente per ridurre punti neri, pori ostruiti e sebo in eccesso.",
+   "description": "COSRX BHA Blackhead Power Liquid è un esfoliante chimico delicato formulato appositamente per ridurre punti neri, pori ostruiti e sebo in eccesso. Con betaina salicilato (BHA) e niacinamide, elimina le cellule morte, affina la grana della pelle e con un uso regolare favorisce un incarnato più pulito e uniforme. Il prodotto è particolarmente adatto alla pelle grassa, mista e soggetta a imperfezioni.",
+   "howToUse": "1. Detergere accuratamente il viso.\n2. Poi versare una piccola quantità su un dischetto di cotone o direttamente sulle mani.\n3. Applicare delicatamente sul viso, evitando occhi e labbra.\n4. Usare 2–3 volte a settimana e aumentare gradualmente la frequenza.\n5. Proseguire con una crema idratante.\n6. Di giorno applicare sempre la protezione solare (SPF 30 o superiore)."
+  },
+  "cellup-gel-to-water-cleanser": {
+   "tagline": "Un detergente viso delicato gel-to-water.",
+   "description": "Il LAGOM Cellup Gel To Water Cleanser è un detergente viso delicato gel-to-water. All’applicazione il gel si trasforma in una texture leggera e acquosa ed elimina sebo in eccesso, sporco, protezione solare e residui di trucco leggero senza seccare la pelle. Grazie ai suoi ingredienti idratanti e nutrienti, dopo la detersione la pelle è morbida e fresca. Questo detergente è adatto a tutti i tipi di pelle, in particolare normale, secca e sensibile.",
+   "howToUse": "1. Applicare una piccola quantità sul viso asciutto o leggermente umido.\n2. Massaggiare delicatamente.\n3. Risciacquare accuratamente con acqua tiepida.\nCome primo passaggio di detersione (struccaggio):\n1. Applicare sul viso asciutto.\n2. Massaggiare delicatamente.\n3. Risciacquare con acqua tiepida o rimuovere con un dischetto di cotone."
+  },
+  "beauty-of-joseon-revive-under-eye-patch-ginseng-retinal-60-stuck": {
+   "tagline": "Ginseng + Retinal: patch occhi rinfrescanti in idrogel.",
+   "description": "I Revive Under Eye Patch: Ginseng + Retinal sono patch occhi rinfrescanti in idrogel pensati per la cura intensiva della delicata zona del contorno occhi. Idratano la pelle, aiutano a levigare linee sottili e rughe e riducono visibilmente gonfiori e occhiaie. La combinazione di acqua di radice di ginseng, retinale, bakuchiol, collagene e peptidi favorisce un contorno occhi più tonico e fresco.",
+   "howToUse": "1. Detergere e asciugare accuratamente il viso.\n2. Prelevare due patch con la spatola inclusa.\n3. Applicare un patch sotto ciascun occhio.\n4. Lasciare in posa 20–30 minuti.\n5. Rimuovere i patch e picchiettare delicatamente l’essenza rimasta.\n6. Proseguire, se desiderato, con una crema contorno occhi.\nNota: poiché il prodotto contiene retinale, di giorno va usata una protezione solare aggiuntiva (SPF). Per la pelle sensibile si consiglia un test prima del primo utilizzo. L’uso di prodotti con retinale è sconsigliato in gravidanza e durante l’allattamento."
+  },
+  "holika-holika-aloe-99-soothing-gel-250-ml-ad-lf": {
+   "tagline": "Un gel idratante versatile per viso, corpo e capelli.",
+   "description": "Holika Holika Aloe 99% Soothing Gel è un gel idratante versatile per viso, corpo e capelli. Contiene il 99 % di succo di foglie di aloe vera, che idrata intensamente e lenisce la pelle lasciandola piacevolmente fresca. La texture gel leggera si assorbe rapidamente senza appiccicare ed è particolarmente adatta dopo l’esposizione al sole o per la pelle secca e sensibile.",
+   "howToUse": "• Applicare una quantità sufficiente su viso o corpo dopo la detersione.\n• Massaggiare delicatamente fino a completo assorbimento.\n• Si può usare ogni giorno e tutte le volte che serve.\n• Adatto anche per le punte secche dei capelli o come doposole."
+  },
+  "abib-heartleaf-spot-pad-calming-touch-150-ml-80-pads": {
+   "tagline": "Dischetti tonici lenitivi.",
+   "description": "Gli Abib Heartleaf Spot Pad Calming Touch sono dischetti tonici lenitivi per la cura quotidiana della pelle. Contengono estratto di heartleaf (Houttuynia cordata), che calma la pelle sensibile e irritata, riduce i rossori e idrata intensamente. I dischetti hanno due lati diversi:\n•\tLato testurizzato: elimina delicatamente cellule morte e sebo in eccesso.\n•\tLato liscio: lenisce la pelle e la idrata.",
+   "howToUse": "1. Detergere accuratamente il viso.\n2. Passare delicatamente il lato testurizzato sul viso.\n3. Poi usare il lato liscio per lenire la pelle.\n4. In alternativa, appoggiare singoli dischetti sulle zone irritate per 10–15 minuti come maschera lenitiva.\n5. Poi picchiettare delicatamente l’essenza rimasta e proseguire con siero e crema."
+  },
+  "no-3-skin-softening-serum-50ml": {
+   "tagline": "Siero levigante con ingredienti fermentati.",
+   "description": "Il No.3 Skin Softening Serum contiene un’alta concentrazione di ingredienti fermentati, come Bifida Ferment Lysate (42 %) e Galactomyces Ferment Filtrate (21 %). Questi sostengono la barriera cutanea, migliorano l’elasticità della pelle e le donano un aspetto più liscio e uniforme. Inoltre niacinamide, squalano e acido ialuronico idratano intensamente e donano un glow sano.",
+   "howToUse": "1. Detergere accuratamente il viso e applicare il tonico.\n2. Applicare 2–3 gocce di siero su viso e collo.\n3. Picchiettare delicatamente fino a completo assorbimento.\n4. Proseguire con una crema idratante.\n5. Al mattino applicare, se necessario, anche la protezione solare."
+  },
+  "balanceful-cream-80ml": {
+   "tagline": "Una crema viso leggera e lenitiva",
+   "description": "Torriden BALANCEFUL Cream è una crema viso leggera e lenitiva per pelle sensibile, irritata, mista e grassa. Idrata intensamente, rafforza la barriera cutanea e aiuta ad alleviare rossori e irritazioni senza lasciare una sensazione di unto. La crema si assorbe rapidamente ed è adatta all’uso quotidiano, mattina e sera.",
+   "howToUse": "1. Preparare il viso con detersione e siero.\n2. Applicare una quantità adeguata di crema su viso e collo.\n3. Massaggiare delicatamente e picchiettare leggermente fino a completo assorbimento.\n4. Al mattino proseguire con la protezione solare."
+  },
+  "torriden-dive-in-multi-pad-80-pads-160-ml": {
+   "tagline": "Dischetti tonici intensamente idratanti",
+   "description": "I DIVE IN Multi Pads sono dischetti tonici intensamente idratanti per la cura quotidiana del viso. Idratano subito la pelle, leniscono le irritazioni e hanno un effetto rinfrescante. I dischetti si possono usare come tonico dopo la detersione o come maschera idratante veloce sulle zone secche. Sono adatti a tutti i tipi di pelle, in particolare sensibile e disidratata.",
+   "howToUse": "1. Detergere accuratamente il viso.\n2. Prendere un dischetto e appoggiarlo sulle zone secche o irritate per 3–5 minuti.\n3. Poi passare delicatamente il dischetto sul viso (evitando il contorno occhi).\n4. Picchiettare leggermente l’essenza rimasta fino a completo assorbimento.\n5. Proseguire con siero e crema idratante."
+  },
+  "torriden-dive-in-toner-300-ml": {
+   "tagline": "Un tonico viso leggero a pH bilanciato.",
+   "description": "Torriden DIVE IN Toner (300 ml) è un tonico viso leggero a pH bilanciato che idrata intensamente dopo la detersione. Formulato con acido ialuronico 5D, pantenolo e allantoina, aiuta a rafforzare la barriera cutanea, ridurre la secchezza e lasciare la pelle morbida ed elastica. È particolarmente adatto alla pelle sensibile, secca e disidratata.",
+   "howToUse": "1. Detergere accuratamente il viso.\n2. Versare una quantità adeguata di tonico sulle mani o su un dischetto di cotone.\n3. Applicare delicatamente su viso e collo.\n4. Picchiettare leggermente fino a completo assorbimento.\n5. Proseguire con siero e crema idratante."
+  },
+  "round-lab-birch-juice-moisturizing-cream-80-ml": {
+   "tagline": "Una crema viso intensamente idratante",
+   "description": "Round Lab Birch Juice Moisturizing Cream è una crema viso intensamente idratante adatta alla pelle secca, normale e sensibile. La sua texture crema gel leggera si assorbe rapidamente senza risultare grassa, rafforza la barriera cutanea e dona un’idratazione duratura. La formula contiene linfa di betulla coreana, pantenolo e acido ialuronico per lenire la pelle e proteggerla dalla perdita di idratazione. Senza profumi artificiali, alcol né oli essenziali, la crema è adatta alla pelle sensibile.",
+   "howToUse": "1. Detergere accuratamente il viso e applicare tonico, siero o fiala.\n2. Come ultimo passaggio della routine, applicare una quantità adeguata di crema su viso e collo.\n3. Massaggiare delicatamente e picchiettare fino a completo assorbimento.\n4. Usare mattina e sera. Al mattino proseguire con la protezione solare."
+  },
+  "round-lab-1025-dokdo-cleansing-water-400-ml": {
+   "tagline": "Un’acqua micellare particolarmente delicata",
+   "description": "ROUND LAB 1025 Dokdo Cleansing Water è un’acqua micellare eccezionalmente delicata che elimina a fondo trucco, protezione solare, sebo in eccesso e sporco senza seccare la pelle. La sua formula ha un pH leggermente acido che sostiene la barriera naturale della pelle e la lascia fresca e confortevole. L’acqua di mare profondo della regione di Dokdo, ricca di minerali, nutre la pelle con minerali preziosi, mentre ingredienti idratanti e lenitivi se ne prendono cura durante la detersione. È adatta a tutti i tipi di pelle, in particolare sensibile e secca.\n•\tElimina a fondo trucco, protezione solare e sporco.\n•\tNon secca la pelle.\n•\tIdrata mentre deterge.\n•\tRafforza la barriera cutanea.\n•\tSenza profumo e senza alcol – ideale per la pelle sensibile.",
+   "howToUse": "1. Versare una quantità sufficiente su un dischetto di cotone.\n2. Passare delicatamente sul viso, dal centro verso l’esterno.\n3. In caso di trucco pesante, appoggiare il dischetto sulla zona per qualche secondo, poi passare delicatamente.\n4. Il risciacquo non è strettamente necessario. In una routine di doppia detersione si può usare poi un detergente a base acquosa."
+  },
+  "round-lab-birch-juice-moisturizing-sunscreen-spf50-pa": {
+   "tagline": "Una protezione solare idratante per il viso",
+   "description": "Round Lab Birch Juice Moisturizing Sunscreen SPF50+ PA++++ è una protezione solare viso idratante con protezione UVA e UVB molto elevata. La sua texture cremosa e leggera si assorbe rapidamente senza lasciare patina bianca, ideale come ultimo passaggio della routine del mattino o come base trucco.\nBenefici principali:\n•\tSPF50+ PA++++, protezione ad ampio spettro contro i raggi UVA e UVB\n•\tIdratazione intensa grazie alla linfa di betulla e all’acido ialuronico\n•\tContiene niacinamide per favorire un incarnato uniforme\n•\tLenisce la pelle con allantoina ed estratti vegetali\n•\tTexture leggera e non grassa\n•\tAdatta a tutti i tipi di pelle, in particolare secca, normale e sensibile",
+   "howToUse": "1. Applicare la protezione solare come ultimo passaggio della routine del mattino.\n2. Stendere uniformemente una quantità sufficiente su viso, collo e altre zone esposte al sole.\n3. Applicare circa 15–20 minuti prima dell’esposizione al sole.\n4. Riapplicare ogni 2 ore e dopo il bagno, una forte sudorazione o dopo essersi asciugati con l’asciugamano, per mantenere la protezione."
+  },
+  "skin1004-madagascar-centella-ampoule-100-ml": {
+   "tagline": "Una fiala lenitiva e idratante",
+   "description": "La SKIN1004 Madagascar Centella Ampoule è una fiala lenitiva e idratante per pelle sensibile, irritata o secca. Contiene estratto di centella asiatica del Madagascar di alta qualità, noto per le sue proprietà lenitive e rigeneranti. La texture leggera e acquosa si assorbe rapidamente senza appiccicare e sostiene la barriera naturale della pelle. Il prodotto è adatto a tutti i tipi di pelle, in particolare alla pelle sensibile con tendenza ai rossori.\nBenefici\n•\tLenisce la pelle irritata e arrossata\n•\tIdratazione intensa\n•\tSostiene la barriera cutanea\n•\tFavorisce un incarnato equilibrato\n•\tTexture leggera e non appiccicosa\n•\tSenza profumo e adatta alla pelle sensibile",
+   "howToUse": "1. Detergere accuratamente il viso.\n2. Dopo il tonico, applicare 2–3 gocce di fiala su viso e collo.\n3. Picchiettare delicatamente fino a completo assorbimento.\n4. Proseguire con una crema idratante.\n5. Adatta all’uso mattina e sera. Di giorno applicare la protezione solare."
+  },
+  "skin1004-madagascar-centella-light-cleansing-oil-200-ml": {
+   "tagline": "Un olio detergente leggero che elimina trucco e protezione solare",
+   "description": "SKIN1004 Madagascar Centella Light Cleansing Oil è un olio detergente leggero che elimina a fondo trucco, protezione solare, sebo in eccesso e sporco senza seccare la pelle. Grazie a una miscela di centella asiatica (tiger grass) e diversi oli vegetali, lenisce la pelle durante la detersione e la lascia fresca e pulita senza residui oleosi. La sua texture leggera, simile all’acqua, a contatto con l’acqua si emulsiona in una consistenza lattiginosa: ideale come primo passaggio della doppia detersione coreana.\nBenefici\n•\tElimina efficacemente trucco, protezione solare e impurità\n•\tLenisce la pelle sensibile e irritata\n•\tSostiene la barriera cutanea naturale\n•\tNon ostruisce i pori (non comedogeno)\n•\tTexture leggera senza finish grasso\n•\tAdatto alla pelle normale, secca, mista e sensibile",
+   "howToUse": "1. Erogare 2–3 dosi sulle mani asciutte.\n2. Applicare sul viso asciutto e massaggiare delicatamente.\n3. Aggiungere un po’ d’acqua tiepida finché l’olio si emulsiona in una consistenza lattiginosa.\n4. Poi risciacquare accuratamente con acqua tiepida.\n5. Per la doppia detersione coreana, proseguire con un detergente a base acquosa."
+  },
+  "medicube-collagen-jelly-cream-50-ml": {
+   "tagline": "Una crema gel leggera",
+   "description": "•\tIdratazione duratura.\n•\tFavorisce un incarnato più rimpolpato e levigato.\n•\tAiuta ad attenuare visibilmente linee sottili e segni di disidratazione.\n•\tRafforza la barriera cutanea.\n•\tDona un glow fresco e naturale.\n•\tTexture jelly leggera – ideale sotto il trucco.\n•\tAdatta a tutti i tipi di pelle, in particolare normale, secca e disidratata.",
+   "howToUse": "1. Detergere accuratamente il viso.\n2. Applicare tonico e siero come al solito.\n3. Distribuire una piccola quantità di Collagen Jelly Cream su viso e collo.\n4. Massaggiare delicatamente fino a completo assorbimento.\n5. Usare mattina e sera come ultimo passaggio della routine.\n6. Di giorno proseguire con la protezione solare (SPF)."
+  },
+  "dr-lactocell-microbiome-scalp-tonic-refill-300ml": {
+   "tagline": "Tonico per il cuoio capelluto al microbioma, ricarica",
+   "description": "Un tonico siero leggero per il cuoio capelluto di Dr.Lactocell, pensato intorno al microbioma del cuoio capelluto. Rinfresca il cuoio capelluto, aiuta a mantenerlo equilibrato e confortevole e lascia i capelli leggeri, non grassi. Questa ricarica da 300 ml serve a riempire il flacone della spazzola Lactocell+.\n\nBenefici\n• Aiuta a mantenere il cuoio capelluto equilibrato e confortevole\n• Rinfresca senza appesantire i capelli\n• Formato ricarica per la spazzola tonico Lactocell+\n• Beccuccio preciso per applicare direttamente sul cuoio capelluto",
+   "howToUse": "1. Dopo il lavaggio, tamponare i capelli con un asciugamano.\n2. Dividere i capelli e applicare direttamente sul cuoio capelluto con il beccuccio, oppure riempire il flacone della spazzola Lactocell+.\n3. Massaggiare delicatamente con i polpastrelli o con la spazzola.\n4. Non risciacquare. Usare ogni giorno, al mattino o alla sera."
+  },
+  "lactocell-plus-scalp-tonic-brush": {
+   "tagline": "Spazzola districante per il cuoio capelluto con flacone per tonico ricaricabile",
+   "description": "Una spazzola districante imbottita con un flacone trasparente e ricaricabile integrato nel manico. Riempilo con il tonico per il cuoio capelluto Dr.Lactocell: mentre spazzoli, la spazzola lo rilascia sul cuoio capelluto, così cura e massaggio avvengono in un solo passaggio. La testa ovale aperta lascia passare l’aria e scorre tra i capelli bagnati o asciutti.\n\nBenefici\n• Applica il tonico per il cuoio capelluto mentre spazzoli\n• Setole morbide e flessibili che massaggiano delicatamente il cuoio capelluto\n• Testa ovale aperta che districa i capelli bagnati o asciutti\n• Manico con flacone ricaricabile\n• Disponibile in rosa, crema, magenta, menta o viola (colore secondo disponibilità)",
+   "howToUse": "1. Svitare il flacone e riempirlo con il tonico per il cuoio capelluto Dr.Lactocell.\n2. Spazzolare dall’attaccatura dei capelli verso la nuca; il tonico raggiunge il cuoio capelluto mentre spazzoli.\n3. Dopo l’uso, risciacquare la testa della spazzola con acqua tiepida e lasciarla asciugare."
+  },
+  "dr-lactocell-microbiome-scalp-tonic-serum-spray-120ml": {
+   "tagline": "Tonico probiotico per il cuoio capelluto con nebulizzazione uniforme",
+   "description": "Un tonico siero quotidiano per il cuoio capelluto di Dr.Lactocell (Biomebiolabs, Corea), formulato con cinque fermenti probiotici e pensato intorno al microbioma naturale del cuoio capelluto. Idrata e si prende cura del cuoio capelluto, lasciandolo fresco e confortevole. Testato dermatologicamente sul cuoio capelluto presso la Semyung University (Corea): non irritante.\n\nBenefici\n• Nebulizzazione uniforme che copre tutto il cuoio capelluto\n• Idrata e cura il cuoio capelluto secco\n• Cinque fermenti probiotici per una sensazione di equilibrio\n• Leggero, non grasso, senza risciacquo",
+   "howToUse": "1. Agitare bene.\n2. Dividere i capelli e spruzzare uniformemente sul cuoio capelluto.\n3. Massaggiare delicatamente con i polpastrelli. Non risciacquare.\n4. Usare una o due volte al giorno."
+  },
+  "dr-lactocell-microbiome-scalp-tonic-serum-guasha-120ml": {
+   "tagline": "Tonico probiotico per il cuoio capelluto con punta massaggiante gua sha",
+   "description": "Un tonico siero quotidiano per il cuoio capelluto di Dr.Lactocell (Biomebiolabs, Corea), formulato con cinque fermenti probiotici e pensato intorno al microbioma naturale del cuoio capelluto. Idrata e si prende cura del cuoio capelluto, lasciandolo fresco e confortevole. Testato dermatologicamente sul cuoio capelluto presso la Semyung University (Corea): non irritante.\n\nBenefici\n• La punta applicatrice gua sha massaggia mentre applichi\n• Idrata e cura il cuoio capelluto secco\n• Cinque fermenti probiotici per una sensazione di equilibrio\n• Un massaggio rilassante del cuoio capelluto nella tua routine",
+   "howToUse": "1. Dividere i capelli e premere leggermente la punta sul cuoio capelluto.\n2. Applicare il siero massaggiando con movimenti circolari delicati.\n3. Procedere sul cuoio capelluto sezione per sezione. Non risciacquare.\n4. Usare una o due volte al giorno."
+  },
+  "dr-lactocell-microbiome-scalp-tonic-serum-rolling-20ml": {
+   "tagline": "Tonico probiotico roll-on per l’attaccatura dei capelli",
+   "description": "Un tonico siero quotidiano per il cuoio capelluto di Dr.Lactocell (Biomebiolabs, Corea), formulato con cinque fermenti probiotici e pensato intorno al microbioma naturale del cuoio capelluto. Idrata e si prende cura del cuoio capelluto, lasciandolo fresco e confortevole. Testato dermatologicamente sul cuoio capelluto presso la Semyung University (Corea): non irritante.\n\nBenefici\n• Roll-on per una cura precisa dell’attaccatura e delle piccole zone\n• Formato compatto da 20 ml, facile da portare con sé\n• Cinque fermenti probiotici per una sensazione di equilibrio\n• Applicazione pulita e senza sprechi",
+   "howToUse": "1. Passare il roll-on sull’attaccatura dei capelli, sulla riga o su qualsiasi zona che ha bisogno di una cura in più.\n2. Massaggiare delicatamente con i polpastrelli. Non risciacquare.\n3. Usare una o due volte al giorno."
+  }
+ },
+ "pages": {
+  "impressum": {
+   "title": "Impressum",
+   "html": "<p><strong>Zürich-K-Beauty</strong><br/>Ditta individuale<br/>8005 Zurigo<br/>Svizzera</p>\n<p>E-mail: zurichkbeauty@gmail.com<br/>IDI: CHE-160.889.789<br/>N. registro di commercio: CH-020-1107207-1<br/>Registro di commercio: Cantone di Zurigo</p>\n<h4>Responsabile dei contenuti</h4>\n<p>Zürich-K-Beauty<br/>8005 Zurigo<br/>Svizzera</p>\n<h4>Esclusione di responsabilità</h4>\n<p>Zürich-K-Beauty si impegna a mantenere le informazioni pubblicate su questo sito corrette, complete e aggiornate. Non è tuttavia possibile garantire l’esattezza, la completezza o l’attualità delle informazioni fornite.</p>\n<h4>Diritti d’autore</h4>\n<p>I contenuti, i testi, le immagini e gli altri elementi di questo sito sono protetti dal diritto d’autore, ove applicabile. I contenuti di terzi sono utilizzati o contrassegnati di conseguenza. I contenuti protetti possono essere utilizzati o riprodotti solo con l’autorizzazione del rispettivo titolare dei diritti.</p>\n<h4>IA</h4>\n<p>Le immagini dei prodotti sono state elaborate con l’intelligenza artificiale.</p>"
+  },
+  "about": {
+   "title": "Chi siamo",
+   "intro": "Ciao, sono Jacqueline Rudiger.",
+   "html": "<p>Zürich K Beauty è nata dalla mia passione personale per la skincare coreana.</p><p>Mi affascina la cura con cui vengono sviluppati i prodotti K-Beauty e la coerenza con cui si punta su una cura delicata, sull’idratazione e su una barriera cutanea sana. È proprio questa la filosofia che voglio portare in Svizzera con Zürich K Beauty.</p><p>Seleziono i prodotti con grande cura, prestando particolare attenzione alla qualità, a texture piacevoli, a ingredienti comprensibili e a un uso quotidiano semplice.</p><p>Il mio obiettivo è rendere il tuo ingresso nel mondo della beauty coreana il più semplice possibile. Senza complicazioni inutili, senza promesse esagerate e con prodotti che si possono combinare in modo sensato.</p><p>Zürich K Beauty significa una selezione personale, consigli sinceri e una skincare moderna curata nei dettagli.</p><p>È bello averti qui.</p><blockquote>Korean Beauty – selezionata con cura, scelta personalmente e con amore da Zurigo.</blockquote><p><em>Jacqueline</em></p>"
+  },
+  "agb": {
+   "title": "Condizioni generali di vendita (CGV)",
+   "html": "<h3>Zürich-K-Beauty</h3><p>Zürich-K-Beauty<br/>8005 Zurigo<br/>Svizzera</p><p>E-mail: <a href=\"mailto:zurichkbeauty@gmail.com\">zurichkbeauty@gmail.com</a></p><p>IDI: CHE-160.889.789<br/>Registro di commercio: Cantone di Zurigo</p><p>Versione: agosto 2026</p><hr/><h3>1. Campo di applicazione</h3><p>Le presenti Condizioni generali di vendita (CGV) si applicano a tutti gli ordini e acquisti effettuati tramite il negozio online di Zürich-K-Beauty.</p><p>Zürich-K-Beauty è un negozio online svizzero specializzato in prodotti di bellezza, skincare e cosmetici, in particolare provenienti dalla Corea.</p><p>Inviando un ordine, il cliente o la cliente accetta le CGV in vigore al momento dell’ordine.</p><h3>2. Offerta e conclusione del contratto</h3><p>La presentazione dei prodotti nel negozio online ha scopo informativo e, di regola, non costituisce un’offerta vincolante per la conclusione di un contratto.</p><p>Inviando l’ordine, il cliente o la cliente effettua un ordine vincolante per i prodotti selezionati.</p><p>Dopo il ricevimento dell’ordine viene inviata una conferma d’ordine via e-mail.</p><p>Zürich-K-Beauty si riserva il diritto di rifiutare o annullare ordini, in particolare se un prodotto non è disponibile, se è presente un evidente errore di prezzo o di prodotto, oppure se altri motivi importanti impediscono l’esecuzione dell’ordine.</p><p>I pagamenti già effettuati per ordini non eseguiti vengono rimborsati.</p><h3>3. Prezzi e pagamento</h3><p>Tutti i prezzi indicati nel negozio online sono in franchi svizzeri (CHF).</p><p>Eventuali spese di spedizione vengono indicate separatamente prima della conclusione dell’ordine.</p><p>I metodi di pagamento disponibili vengono mostrati durante la procedura d’ordine.</p><p>L’addebito e l’elaborazione del pagamento avvengono secondo il metodo di pagamento scelto e le condizioni del rispettivo fornitore di servizi di pagamento.</p><h3>4. Consegna e spedizione</h3><p>Zürich-K-Beauty consegna di norma a indirizzi di consegna in Svizzera.</p><p>Il tempo di consegna previsto può variare a seconda della disponibilità dei prodotti, del volume degli ordini e del fornitore di servizi di spedizione.</p><p>Le spese di spedizione vengono indicate al cliente o alla cliente prima della conclusione dell’ordine.</p><p>Zürich-K-Beauty si impegna a garantire una consegna il più rapida e affidabile possibile. Nei limiti consentiti dalla legge, non si assume alcuna responsabilità per ritardi dovuti a circostanze al di fuori del nostro controllo, in particolare ritardi dei fornitori di servizi di spedizione, cause di forza maggiore o eventi imprevedibili.</p><h3>5. Diritto volontario di recesso e di reso</h3><p>Zürich-K-Beauty concede volontariamente ai clienti e alle clienti un diritto di recesso e di reso di 7 giorni dal ricevimento della merce.</p><p>La richiesta di reso deve essere comunicata entro questo termine via e-mail a zurichkbeauty@gmail.com.</p><p>Dopo averci contattato, riceverai le informazioni necessarie per il reso. Ti preghiamo di non rispedire alcuna merce senza averci prima contattato.</p><p>Un reso è possibile di norma solo se la merce è inutilizzata, non aperta, non danneggiata e nella confezione originale.</p><h4>Esclusione per motivi igienici</h4><p>Per motivi di tutela della salute e di igiene, i prodotti cosmetici, di bellezza, skincare e per la cura del corpo aperti, usati o privi di sigillo sono esclusi dal diritto volontario di recesso e di reso.</p><p>Ciò vale in particolare se un sigillo o una confezione protettiva è stata rimossa o aperta dopo la consegna.</p><h4>Costi del reso</h4><p>I costi e il rischio di un reso nell’ambito del diritto volontario di recesso e di reso sono di norma a carico del cliente o della cliente.</p><p>Ciò non vale se la merce è difettosa, danneggiata o consegnata per errore e Zürich-K-Beauty ha confermato il reso di conseguenza.</p><h4>Rimborso</h4><p>Dopo il ricevimento e il controllo della merce restituita in condizioni regolari, l’importo dovuto per la merce restituita viene di norma rimborsato tramite il metodo di pagamento utilizzato originariamente.</p><p>Il diritto volontario di recesso e di reso non pregiudica i diritti legali imperativi dei clienti in caso di merce difettosa o consegnata per errore.</p><h3>6. Merce danneggiata, difettosa o consegnata per errore</h3><p>Ti preghiamo di controllare la merce consegnata il prima possibile dopo il ricevimento.</p><p>Se un prodotto è danneggiato, difettoso o consegnato per errore, contattaci il prima possibile via e-mail all’indirizzo zurichkbeauty@gmail.com.</p><p>Se possibile, indica il numero d’ordine e inviaci delle foto del prodotto interessato ed eventualmente dell’imballaggio di spedizione.</p><p>Esamineremo il caso e ti informeremo sui passi successivi.</p><p>Restano riservati i diritti legali in caso di merce difettosa.</p><h3>7. Informazioni e immagini dei prodotti</h3><p>Zürich-K-Beauty si impegna a presentare nel negozio online tutte le descrizioni, le immagini, gli ingredienti, le quantità e le istruzioni d’uso dei prodotti nel modo più completo e corretto possibile.</p><p>I produttori possono tuttavia modificare composizioni, ingredienti, design, confezioni o informazioni sui prodotti.</p><p>Le immagini nel negozio online servono a presentare i prodotti. Sono possibili lievi differenze nella confezione, nel colore o nel design.</p><p>In caso di differenze, occorre tenere conto in particolare delle informazioni e delle istruzioni attuali riportate sulla confezione originale del produttore.</p><h3>8. Prodotti cosmetici, ingredienti e tollerabilità</h3><p>I prodotti cosmetici e di skincare possono avere effetti diversi a seconda del tipo di pelle.</p><p>Prima dell’uso, il cliente o la cliente è responsabile di verificare gli ingredienti e le istruzioni d’uso riportati sulla confezione del prodotto.</p><p>In caso di allergie note, intolleranze o pelle sensibile, gli ingredienti devono essere controllati con particolare attenzione prima dell’uso.</p><p>In caso di irritazioni cutanee o altre reazioni indesiderate, occorre interrompere l’uso del prodotto in questione.</p><h3>9. Protezione dei dati</h3><p>Zürich-K-Beauty tratta i dati personali in modo confidenziale e in conformità con le disposizioni vigenti in materia di protezione dei dati.</p><p>I dati personali vengono trattati in particolare nella misura necessaria per l’elaborazione di ordini, pagamenti, consegne, resi e per il servizio clienti.</p><p>Ulteriori informazioni sul trattamento dei dati personali sono disponibili nella nostra informativa sulla privacy.</p><h3>10. Responsabilità</h3><p>Zürich-K-Beauty risponde nell’ambito delle disposizioni legali imperative.</p><p>Nei limiti consentiti dalla legge, è esclusa in particolare la responsabilità per danni derivanti da un uso improprio o non conforme dei prodotti.</p><p>Zürich-K-Beauty non può assumersi alcuna responsabilità per reazioni allergiche o intolleranze individuali, nella misura in cui sono soddisfatti i presupposti legali per un’esclusione della responsabilità.</p><p>Restano salve le disposizioni legali imperative in materia di responsabilità, in particolare per danni causati intenzionalmente o per negligenza grave.</p><h3>11. Modifiche delle CGV</h3><p>Zürich-K-Beauty si riserva il diritto di adeguare le presenti CGV, se necessario.</p><p>Per ogni ordine si applica la versione delle CGV pubblicata nel negozio online al momento della conclusione dell’ordine.</p><h3>12. Diritto applicabile</h3><p>Si applica il diritto svizzero.</p><p>Restano riservate le disposizioni legali imperative e i diritti imperativi dei consumatori.</p><hr/><h3>Contatto</h3><p>Zürich-K-Beauty<br/>8005 Zurigo<br/>Svizzera</p><p>E-mail: <a href=\"mailto:zurichkbeauty@gmail.com\">zurichkbeauty@gmail.com</a></p><p>IDI: CHE-160.889.789<br/>Registro di commercio: Cantone di Zurigo</p><p>Versione: agosto 2026</p>"
+  },
+  "datenschutz": {
+   "title": "Informativa sulla privacy",
+   "html": "<h2>Informativa sulla privacy</h2>\n<p><strong>Zürich-K-Beauty</strong><br/>Zurigo, Svizzera<br/>E-mail: Zurichkbeauty@gmail.com<br/>Versione: agosto 2026</p>\n<h3>1. In generale</h3>\n<p>La protezione dei tuoi dati personali è importante per noi. Trattiamo i tuoi dati personali in modo confidenziale e in conformità con le disposizioni vigenti in materia di protezione dei dati in Svizzera.</p>\n<h3>2. Dati che trattiamo</h3>\n<p>Quando utilizzi il nostro negozio online o effettui un ordine, possiamo trattare in particolare i seguenti dati:</p>\n<ul>\n<li>Nome e cognome</li>\n<li>Indirizzo di fatturazione e di consegna</li>\n<li>Indirizzo e-mail</li>\n<li>Numero di telefono, se indicato</li>\n<li>Informazioni sull’ordine e sul pagamento</li>\n<li>Dati tecnici generati durante la visita del nostro sito</li>\n</ul>\n<h3>3. Utilizzo dei dati</h3>\n<p>Utilizziamo i tuoi dati personali in particolare per:</p>\n<ul>\n<li>L’elaborazione e la consegna del tuo ordine</li>\n<li>L’elaborazione dei pagamenti</li>\n<li>Il servizio clienti</li>\n<li>La risposta alle richieste</li>\n<li>Il funzionamento e la sicurezza del nostro negozio online</li>\n<li>L’adempimento dei nostri obblighi legali</li>\n</ul>\n<h3>4. Comunicazione dei dati</h3>\n<p>I dati personali vengono comunicati a terzi solo se ciò è necessario per la fornitura dei nostri servizi, ad esempio a fornitori di servizi di pagamento, servizi di consegna o fornitori tecnici.</p>\n<p>Una comunicazione per altri scopi avviene solo se si basa su un fondamento giuridico o se hai dato il tuo consenso.</p>\n<h3>5. Elaborazione dei pagamenti con Stripe</h3>\n<p>Per l’elaborazione dei pagamenti online utilizziamo il fornitore di servizi di pagamento Stripe.</p>\n<p>Quando effettui un pagamento tramite Stripe, i dati necessari per l’elaborazione del pagamento vengono trasmessi a Stripe e lì trattati. Possono includere in particolare il tuo nome, le informazioni di pagamento, i dati di fatturazione e i dati tecnici.</p>\n<p>Stripe tratta i dati personali secondo la propria informativa sulla privacy. Ulteriori informazioni sono disponibili nell’informativa sulla privacy di Stripe.</p>\n<h3>6. Consegna</h3>\n<p>Per la consegna del tuo ordine, le informazioni necessarie, come il tuo nome e l’indirizzo di consegna, possono essere trasmesse all’azienda incaricata della consegna.</p>\n<h3>7. Cookie e dati tecnici</h3>\n<p>Il nostro sito può utilizzare cookie e tecnologie simili necessari per il funzionamento, la sicurezza e la fruibilità del nostro negozio online.</p>\n<p>Se vengono utilizzati ulteriori servizi di analisi o di marketing, ti informeremo di conseguenza.</p>\n<h3>8. Conservazione e sicurezza</h3>\n<p>Conserviamo i dati personali solo per il tempo necessario agli scopi previsti o richiesto dagli obblighi legali di conservazione.</p>\n<p>Adottiamo misure tecniche e organizzative adeguate per proteggere i tuoi dati.</p>\n<h3>9. I tuoi diritti</h3>\n<p>Nell’ambito della legislazione vigente in materia di protezione dei dati, puoi in particolare richiedere informazioni sui tuoi dati personali memorizzati, nonché la loro rettifica o cancellazione, a meno che vi si opponga un obbligo legale.</p>\n<h3>10. Contatto</h3>\n<p>Per qualsiasi domanda sulla protezione dei dati puoi contattarci:</p>\n<p>Zürich-K-Beauty<br/>Zurigo, Svizzera<br/>E-mail: Zurichkbeauty@gmail.com</p>\n<h3>11. Modifiche</h3>\n<p>Possiamo modificare la presente informativa sulla privacy, se necessario. Si applica la versione attuale pubblicata sul nostro sito.</p>"
+  },
+  "versand": {
+   "title": "Spedizione e consegna",
+   "html": "<p>Consegniamo i nostri prodotti in Svizzera con la Posta Svizzera.</p>\n\n<h2>Spese di spedizione</h2>\n<ul>\n<li><strong>Piccolo invio:</strong> CHF 3.00</li>\n<li><strong>Pacco:</strong> CHF 9.00</li>\n</ul>\n<p>Le spese di spedizione applicabili vengono indicate durante l’ordine.</p>\n<p>La consegna avviene all’indirizzo di consegna indicato dal cliente o dalla cliente.</p>"
+  },
+  "guide": {
+   "title": "Guida K-Beauty",
+   "html": "<p>La K-Beauty è sinonimo di una skincare delicata e ben coordinata. Al centro ci sono una barriera cutanea sana, un’idratazione sufficiente e una protezione solare costante.</p><p>Una buona routine non deve essere complicata. Ciò che conta è che i prodotti siano adatti al tuo tipo di pelle e vengano usati con regolarità.</p><h2>La routine K-Beauty semplice</h2><h4>Detersione delicata</h4><p>Al mattino spesso basta un detergente delicato o acqua tiepida. La sera la pelle va liberata accuratamente da protezione solare, trucco e impurità.</p><blockquote>Dopo la detersione la pelle dovrebbe essere pulita, ma non secca né tirare.</blockquote><h4>Doppia detersione la sera</h4><p>Con la doppia detersione la pelle viene pulita in due passaggi:</p><ul><li>Un olio o un balsamo detergente scioglie trucco, sebo e protezione solare.</li><li>Una schiuma o un gel detergente delicato elimina i residui rimasti.</li></ul><p>La doppia detersione è particolarmente utile se usi trucco o una protezione solare resistente all’acqua. Per la pelle molto secca o sensibile non è necessaria ogni sera.</p><h4>Tonico</h4><p>Un tonico coreano lenisce la pelle dopo la detersione e la idrata. Si applica picchiettando delicatamente con le mani o con un dischetto di cotone.</p><blockquote>I tonici con molto alcol o ingredienti troppo aggressivi possono irritare ulteriormente la pelle sensibile.</blockquote><h4>Essenza</h4><p>Un’essenza è più leggera di un siero e prepara la pelle ai passaggi successivi. Idrata e può sostenere la barriera cutanea.</p><h4>Siero o fiala</h4><p>I sieri contengono principi attivi concentrati per esigenze specifiche della pelle.</p><p>Principi attivi popolari:</p><ul><li>Acido ialuronico per l’idratazione</li><li>Niacinamide per un incarnato più uniforme</li><li>Centella asiatica per lenire</li><li>Vitamina C per più luminosità</li><li>Ceramidi per sostenere la barriera cutanea</li><li>Peptidi per la pelle matura o esigente</li></ul><blockquote>Inizia con un solo principio attivo e osserva come reagisce la tua pelle.</blockquote><h4>Crema idratante</h4><p>La crema sigilla i prodotti applicati prima e protegge la pelle dalla perdita di idratazione.</p><ul><li>Creme gel leggere per la pelle grassa</li><li>Creme più ricche per la pelle secca</li><li>Formule semplici con ceramidi o centella per la pelle sensibile</li></ul><h4>Protezione solare</h4><p>La protezione solare è il passaggio più importante della routine del mattino.</p><p>Applica ogni giorno una protezione solare ad ampio spettro di almeno SPF 30, meglio SPF 50. Vale anche nelle giornate nuvolose.</p><p>Rinnova l’applicazione dopo una lunga permanenza all’aperto, dopo aver sudato o dopo esserti asciugato/a.</p><h2>L’ordine giusto</h2><h4>Mattino</h4><p>Detergente → Tonico → Essenza → Siero → Crema → Protezione solare</p><h4>Sera</h4><p>Olio detergente → Detergente → Tonico → Essenza → Siero → Crema</p><blockquote>Non tutte le routine hanno bisogno di tutti i passaggi. Detersione, idratazione e protezione solare sono già una buona base.</blockquote><h2>La cura in base al tipo di pelle</h2><h4>Pelle secca</h4><p>Ingredienti adatti:</p><ul><li>Acido ialuronico</li><li>Glicerina</li><li>Ceramidi</li><li>Squalano</li><li>Pantenolo</li></ul><blockquote>Evita detersioni troppo aggressive ed esfoliazioni frequenti.</blockquote><h4>Pelle grassa o con imperfezioni</h4><p>Ingredienti adatti:</p><ul><li>Niacinamide</li><li>Acido salicilico</li><li>Tè verde</li><li>Centella asiatica</li></ul><blockquote>Anche la pelle grassa ha bisogno di idratazione. Seccarla troppo può irritarla ulteriormente.</blockquote><h4>Pelle sensibile</h4><p>Ingredienti adatti:</p><ul><li>Centella asiatica</li><li>Pantenolo</li><li>Ceramidi</li><li>Beta-glucano</li><li>Estratto di avena</li></ul><blockquote>Mantieni la routine semplice e introduci i nuovi prodotti uno alla volta. Fai attenzione a profumi, oli essenziali e acidi forti.</blockquote><h4>Pelle mista</h4><p>Tratta ogni zona del viso secondo le sue esigenze.</p><p>Ad esempio:</p><ul><li>Una crema più leggera sulla zona T</li><li>Una cura più ricca sulle zone secche</li></ul><h2>Maschere ed esfoliazione</h2><p>Le maschere in tessuto sono una coccola in più, non un passaggio quotidiano necessario. Una o due volte a settimana di solito bastano.</p><p>Gli esfolianti chimici con AHA, BHA o PHA vanno introdotti gradualmente. Inizia con una frequenza bassa e non combinare più principi attivi forti contemporaneamente.</p><blockquote>Dopo un’esfoliazione, una protezione solare costante è particolarmente importante.</blockquote><h2>Errori frequenti</h2><ul><li>Usare troppi prodotti nuovi contemporaneamente</li><li>Detergere la pelle in modo troppo aggressivo</li><li>Esfoliare troppo spesso</li><li>Considerare bruciore o forte arrossamento come un effetto normale</li><li>Saltare la protezione solare</li><li>Provare ogni tendenza senza tenere conto del proprio tipo di pelle</li></ul><blockquote>Una buona skincare richiede tempo. I cambiamenti visibili raramente avvengono da un giorno all’altro.</blockquote><h2>Il consiglio K-Beauty più importante</h2><p>Inizia con una routine di base semplice e aggiungi altri prodotti solo quando la tua pelle ne ha davvero bisogno.</p><blockquote>I cosmetici non sostituiscono un trattamento medico. In caso di problemi cutanei persistenti, irritazioni gravi o acne infiammatoria, è opportuno consultare un/una dermatologo/a.</blockquote>"
+  }
+ },
+ "faqs": {
+  "1": {
+   "question": "Quanto tempo richiede la consegna?",
+   "answer": "Gli ordini in Svizzera vengono consegnati di solito entro 2–4 giorni lavorativi. Quando il tuo ordine viene spedito, ricevi un’e-mail di conferma."
+  },
+  "2": {
+   "question": "Da quale importo la consegna è gratuita?",
+   "answer": "La consegna in Svizzera è gratuita per ordini a partire da CHF 80.00."
+  },
+  "3": {
+   "question": "Quali metodi di pagamento sono accettati?",
+   "answer": "Accettiamo TWINT, carte di credito e di debito (Visa, Mastercard), Apple Pay e Google Pay. I pagamenti vengono elaborati in modo sicuro dal nostro partner di pagamento Stripe."
+  },
+  "4": {
+   "question": "Tutti i prodotti sono autentici?",
+   "answer": "Sì, garantiamo prodotti autentici al 100%. Tutti i prodotti provengono direttamente da marchi coreani o da distributori autorizzati."
+  },
+  "5": {
+   "question": "Posso restituire il mio ordine?",
+   "answer": "Sì, i prodotti non aperti e integri possono essere restituiti entro 7 giorni dal ricevimento. Le spese di reso sono a carico dell’acquirente. Contattaci prima di rispedire gli articoli."
+  },
+  "6": {
+   "question": "I prodotti sono adatti alla pelle sensibile?",
+   "answer": "Molti dei nostri prodotti sono formulati appositamente per la pelle sensibile. Fai attenzione alle indicazioni sul tipo di pelle e a caratteristiche come “per pelle sensibile” o “senza profumo”. In caso di dubbi, saremo felici di consigliarti."
+  }
+ },
+ "categories": {
+  "cleansers": "Detergenti",
+  "toners": "Tonici ed essenze",
+  "serums": "Sieri e fiale",
+  "moisturisers": "Idratanti",
+  "suncare": "Protezione solare",
+  "treatments": "Maschere e trattamenti",
+  "sets": "Set routine",
+  "hair": "Capelli e cuoio capelluto",
+  "body": "Cura del corpo",
+  "lips": "Cura delle labbra",
+  "eyes": "Contorno occhi"
+ },
+ "home": {
+  "hero": {
+   "title": "La beauty coreana, selezionata a Zurigo",
+   "lede": "Una selezione di prodotti di bellezza coreani per la tua routine di skincare quotidiana."
+  },
+  "routine": {
+   "6aec575dcbd66c557ce0165b": {
+    "title": "Detergere",
+    "note": "Elimina sebo e protezione solare senza seccare la pelle."
+   },
+   "6aec575dcbd66c557ce0165c": {
+    "title": "Tonificare",
+    "note": "Prepara la pelle perché tutto ciò che segue venga assorbito meglio."
+   },
+   "6aec575dcbd66c557ce0165d": {
+    "title": "Trattare",
+    "note": "Un siero per l’esigenza che ti sta più a cuore."
+   },
+   "6aec575dcbd66c557ce0165e": {
+    "title": "Idratare",
+    "note": "Sigilla il tutto con una crema adatta alla tua pelle."
+   },
+   "6aec575dcbd66c557ce0165f": {
+    "title": "Proteggere",
+    "note": "Completa ogni mattina con una protezione solare ad ampio spettro."
+   }
+  }
+ }
+}

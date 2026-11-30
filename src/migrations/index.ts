@@ -5,6 +5,7 @@ import * as migration_20261126_065233_brands_pages_faq_drop_italian from './2026
 import * as migration_20261126_102419_order_returns from './20261126_102419_order_returns';
 import * as migration_20261126_124606_home_reviews from './20261126_124606_home_reviews';
 import * as migration_20261127_050857_users_google_id from './20261127_050857_users_google_id';
+import * as migration_20261130_043605_add_italian from './20261130_043605_add_italian';
 
 export const migrations = [
   {
@@ -40,6 +41,11 @@ export const migrations = [
   {
     up: migration_20261127_050857_users_google_id.up,
     down: migration_20261127_050857_users_google_id.down,
-    name: '20261127_050857_users_google_id'
+    name: '20261127_050857_users_google_id',
+  },
+  {
+    up: migration_20261130_043605_add_italian.up,
+    down: migration_20261130_043605_add_italian.down,
+    name: '20261130_043605_add_italian'
   },
 ];
