@@ -79,10 +79,6 @@ export default async function HomePage() {
     payload.find({ collection: "faqs", sort: "order", limit: 6, depth: 0, locale }),
   ]);
   const tiles = categoryTiles(categories.docs, all.docs as Product[]);
-  const brandIds = new Set(
-    (all.docs as Product[]).map((p) => (typeof p.brand === "object" ? p.brand?.id : p.brand)).filter(Boolean),
-  );
-  const facts = { products: all.docs.length, brands: brandIds.size };
 
   const steps: RoutineStep[] = (home.routine ?? []).map((s) => ({
     title: s.title,
@@ -93,7 +89,7 @@ export default async function HomePage() {
 
   return (
     <>
-      <Hero title={home.hero?.title} lede={home.hero?.lede} facts={facts} />
+      <Hero title={home.hero?.title} />
       <TrustStrip />
       <Carousel
         id="bestsellers"
@@ -102,6 +98,7 @@ export default async function HomePage() {
         intro={t.home.bestsellersIntro}
         products={bestsellers}
         more={{ href: "/shop?badge=bestseller", label: t.site.viewAll }}
+        center
       />
       <CategoryTiles tiles={tiles} />
       <PromoBanner />

@@ -5019,3 +5019,360 @@ body {
     margin-inline-end: min(0px, calc(56px - var(--gutter) - max(0px, (100vw - var(--max)) / 2)));
   }
 }
+
+/* ───────────── Hero: the studio photo fills the background, headline and buttons centred on top ───────────── */
+.hero--cover {
+  justify-content: center;
+  min-height: clamp(600px, 92svh, 880px);
+  padding: calc(var(--header-h) + 24px) 0 72px;
+  background: #fde4ee;
+  text-align: center;
+}
+.hero--cover .hero__bg {
+  z-index: 0;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+/* Soft pink veil: firm behind the words so they stay sharp, lighter at the edges so the faces show,
+   and fading into the page at the bottom. The header text above it stays readable too. */
+.hero--cover .hero__veil {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    radial-gradient(ellipse 52% 50% at 50% 50%, rgba(255, 246, 250, 0.9) 0%, rgba(255, 238, 245, 0.72) 55%, rgba(253, 228, 238, 0.32) 100%),
+    linear-gradient(180deg, rgba(255, 246, 250, 0.7) 0%, rgba(255, 246, 250, 0) 26%, rgba(255, 246, 250, 0) 72%, var(--ground) 100%);
+}
+.hero--cover .hero__bubbles {
+  z-index: 1;
+}
+.hero--cover .hero__inner {
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+}
+.hero--cover .hero__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 54rem;
+}
+.hero--cover .hero__eyebrow {
+  justify-content: center;
+}
+/* Two lines: "Korean beauty, / curated in Zürich". */
+.hero--cover .hero__title {
+  max-width: 19ch;
+  margin-inline: auto;
+  font-size: clamp(2.25rem, 1rem + 4vw, 4.5rem);
+  line-height: 1.04;
+  text-wrap: balance;
+}
+.hero--cover .hero__lede {
+  max-width: 42ch;
+  margin-inline: auto;
+  font-size: clamp(1rem, 0.95rem + 0.3vw, 1.1875rem);
+  font-weight: 600;
+  color: #2b2420;
+  text-wrap: pretty;
+}
+/* Both buttons side by side on one line, centred. */
+.hero--cover .hero__actions {
+  flex-wrap: nowrap;
+  justify-content: center;
+  gap: 14px;
+}
+.hero--cover .hero__actions .btn {
+  white-space: nowrap;
+}
+.hero--cover .hero__actions .btn--ghost {
+  background: rgba(255, 255, 255, 0.85);
+}
+.hero--cover .hero__facts {
+  justify-content: center;
+  align-items: center;
+  gap: 12px 0;
+  margin-top: 32px;
+}
+.hero--cover .hero__facts li::before {
+  content: none;
+}
+.hero--cover .hero__stat:has(+ .hero__ship) {
+  border: 0;
+  margin-inline-end: 0;
+  padding-inline-end: 0;
+}
+.hero--cover .hero__ship {
+  flex-basis: 100%;
+  justify-content: center;
+}
+@media (max-width: 699px) {
+  .hero--cover {
+    min-height: 86svh;
+    padding-top: calc(var(--header-h) + 16px);
+  }
+  .hero--cover .hero__bg {
+    object-position: 50% 35%;
+  }
+  .hero--cover .hero__veil {
+    background:
+      linear-gradient(180deg, rgba(255, 246, 250, 0.8) 0%, rgba(255, 240, 246, 0.74) 50%, var(--ground) 100%);
+  }
+  /* Smaller buttons so both still fit on one line on a phone. */
+  .hero--cover .hero__actions {
+    gap: 10px;
+  }
+  .hero--cover .hero__actions .btn {
+    padding-inline: 16px;
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+  }
+}
+
+/* Cover hero, round two: a shorter hero and a much lighter veil so the faces show. The words get a soft
+   white glow instead, which keeps them sharp without hiding the photo. */
+.hero--cover {
+  min-height: clamp(500px, 74svh, 700px);
+  padding-bottom: 56px;
+}
+.hero--cover .hero__bg {
+  object-position: 50% 38%;
+}
+.hero--cover .hero__veil {
+  background:
+    radial-gradient(ellipse 30% 34% at 50% 52%, rgba(255, 246, 250, 0.72) 0%, rgba(255, 242, 247, 0.4) 60%, rgba(255, 242, 247, 0) 100%),
+    linear-gradient(180deg, rgba(255, 246, 250, 0.62) 0%, rgba(255, 246, 250, 0) 22%, rgba(255, 246, 250, 0) 84%, var(--ground) 100%);
+}
+.hero--cover .hero__title {
+  text-shadow: 0 0 28px rgba(255, 255, 255, 0.95), 0 0 10px rgba(255, 255, 255, 0.8);
+}
+.hero--cover .hero__lede {
+  text-shadow: 0 0 14px rgba(255, 255, 255, 1), 0 0 6px rgba(255, 255, 255, 0.9);
+}
+@media (max-width: 699px) {
+  .hero--cover {
+    min-height: 0;
+    padding-bottom: 48px;
+  }
+  .hero--cover .hero__veil {
+    background:
+      radial-gradient(ellipse 70% 40% at 50% 46%, rgba(255, 246, 250, 0.68) 0%, rgba(255, 242, 247, 0.3) 70%, rgba(255, 242, 247, 0) 100%),
+      linear-gradient(180deg, rgba(255, 246, 250, 0.6) 0%, rgba(255, 246, 250, 0) 25%, rgba(255, 246, 250, 0) 82%, var(--ground) 100%);
+  }
+}
+/* The gradient city name is see-through text, so a text glow would show through it: glow it from outside instead. */
+.hero--cover .hero__accent {
+  text-shadow: none;
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.9));
+}
+.hero--cover .hero__eyebrow .ko--section {
+  text-shadow: 0 0 12px rgba(255, 255, 255, 1), 0 0 4px rgba(255, 255, 255, 1);
+}
+/* The trust card overlaps the hero's foot by 56 px, so leave room under the buttons. */
+.hero--cover {
+  padding-bottom: 104px;
+}
+@media (max-width: 699px) {
+  .hero--cover {
+    padding-bottom: 96px;
+  }
+}
+/* A little shorter again: less air above the words and under the buttons. */
+.hero--cover {
+  min-height: clamp(460px, 64svh, 620px);
+  padding-top: calc(var(--header-h) + 4px);
+  padding-bottom: 88px;
+}
+@media (max-width: 699px) {
+  .hero--cover {
+    min-height: 0;
+    padding-top: calc(var(--header-h) + 8px);
+    padding-bottom: 84px;
+  }
+}
+/* Shorter still: a slightly smaller headline and tighter spacing between the lines. */
+.hero--cover {
+  min-height: clamp(420px, 56svh, 540px);
+  padding-bottom: 80px;
+}
+.hero--cover .hero__eyebrow {
+  margin-bottom: 12px;
+}
+.hero--cover .hero__title {
+  font-size: clamp(2.125rem, 1rem + 3.4vw, 3.875rem);
+  margin-bottom: 14px;
+}
+.hero--cover .hero__lede {
+  margin-top: 0;
+  margin-bottom: 22px;
+}
+.hero--cover .hero__actions {
+  margin-top: 0;
+}
+@media (max-width: 699px) {
+  .hero--cover {
+    min-height: 0;
+    padding-bottom: 76px;
+  }
+}
+/* Less zoomed in: on wide screens the photo keeps to a centred 1000 px band (so more of its height shows),
+   and its sides fade softly into the pink. */
+.hero--cover .hero__bgwrap {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  z-index: 0;
+  width: min(100%, 1000px);
+  transform: translateX(-50%);
+}
+@media (min-width: 1000px) {
+  .hero--cover .hero__bgwrap {
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 16%, #000 84%, transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0, #000 16%, #000 84%, transparent 100%);
+  }
+}
+/* Only the headline and buttons sit on the photo now: set them low, under the faces, with a smaller veil. */
+.hero--cover {
+  align-items: flex-end;
+}
+.hero--cover .hero__title {
+  margin-bottom: 24px;
+}
+.hero--cover .hero__veil {
+  background:
+    radial-gradient(ellipse 30% 26% at 50% 70%, rgba(255, 246, 250, 0.7) 0%, rgba(255, 242, 247, 0.35) 60%, rgba(255, 242, 247, 0) 100%),
+    linear-gradient(180deg, rgba(255, 246, 250, 0.55) 0%, rgba(255, 246, 250, 0) 22%, rgba(255, 246, 250, 0) 84%, var(--ground) 100%);
+}
+@media (max-width: 699px) {
+  .hero--cover {
+    min-height: 420px;
+  }
+  .hero--cover .hero__veil {
+    background:
+      radial-gradient(ellipse 75% 32% at 50% 68%, rgba(255, 246, 250, 0.7) 0%, rgba(255, 242, 247, 0.3) 70%, rgba(255, 242, 247, 0) 100%),
+      linear-gradient(180deg, rgba(255, 246, 250, 0.55) 0%, rgba(255, 246, 250, 0) 25%, rgba(255, 246, 250, 0) 82%, var(--ground) 100%);
+  }
+}
+/* Centred carousel heading: the arrows keep their place at the right edge. */
+.section__head--center:has(> .arrows) {
+  position: relative;
+}
+.section__head--center > .arrows {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+/* The photo starts under the header, so the round logo never sits on the faces; a touch more zoom, and its
+   top edge fades into the pink as well as its sides. */
+.hero--cover .hero__bgwrap {
+  top: calc(var(--header-h) - 8px);
+  width: min(100%, 1040px);
+}
+.hero--cover {
+  min-height: clamp(460px, 62svh, 580px);
+}
+@media (min-width: 1000px) {
+  .hero--cover .hero__bgwrap {
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 16%, #000 84%, transparent 100%), linear-gradient(180deg, transparent 0, #000 14%);
+    -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(90deg, transparent 0, #000 16%, #000 84%, transparent 100%), linear-gradient(180deg, transparent 0, #000 14%);
+    mask-composite: intersect;
+  }
+}
+@media (max-width: 699px) {
+  .hero--cover .hero__bgwrap {
+    -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 14%);
+    mask-image: linear-gradient(180deg, transparent 0, #000 14%);
+  }
+}
+/* No glow behind the headline: the words sit straight on the photo. */
+.hero--cover .hero__title {
+  text-shadow: none;
+}
+.hero--cover .hero__accent {
+  filter: none;
+}
+/* The photo shown as it is: no pink veil over it and no faded edges. */
+.hero--cover .hero__veil {
+  display: none;
+}
+.hero--cover .hero__bgwrap {
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+/* ───────────── Editorial hero: headline on the pink, 15 px above a wide photo with the buttons on its foot ───────────── */
+.hx {
+  position: relative;
+  isolation: isolate;
+  padding: calc(var(--header-h) - 8px) 0 72px; /* the trust card overlaps the last 56 px, leaving 16 px under the photo */
+  background: linear-gradient(180deg, #fde4ee 0%, var(--ground) 100%);
+}
+.hx__wrap {
+  position: relative;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+.hx__title {
+  max-width: 18ch;
+  margin: 0 auto;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2.25rem, 1.2rem + 2.6vw, 3.5rem);
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  text-align: center;
+  color: #1a1418;
+  text-wrap: balance;
+}
+.hx__accent {
+  font-style: normal;
+  background: linear-gradient(100deg, #d81b60 10%, #ec407a 60%, #f06292 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.hx__media {
+  position: relative;
+  overflow: hidden;
+  margin-top: 15px;
+  /* Sized to the screen so the headline, photo and buttons all fit in the first view at 100% zoom. */
+  height: clamp(260px, calc(100svh - 470px), 560px);
+  border-radius: 32px;
+}
+.hx__media img {
+  object-fit: cover;
+  object-position: 50% 38%;
+}
+.hx__actions {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+.hx .btn--ghost {
+  background: rgba(255, 255, 255, 0.9);
+}
+
+@media (max-width: 899px) {
+  .hx {
+    padding-top: calc(var(--header-h) + 32px);
+  }
+  .hx__media {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+}
+@media (max-width: 699px) {
+  .hx__actions {
+    flex-wrap: nowrap;
+    gap: 10px;
+  }
+  .hx__actions .btn {
+    padding-inline: 16px;
+    font-size: 0.75rem;
+  }
+}

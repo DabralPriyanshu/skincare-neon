@@ -17,13 +17,15 @@ type Props = {
   intro?: string;
   korean?: string;
   products: Product[];
+  /** Centre the heading block (the arrows stay on the right). */
+  center?: boolean;
   /** Optional "View all" link under the intro. */
   more?: { href: string; label: string };
   children?: React.ReactNode;
 };
 
 /** Scroll-snap carousel. No autoplay; arrows, touch, wheel and keyboard (focus the track, use arrow keys). */
-export function Carousel({ id, title, intro, korean, products, more, children }: Props) {
+export function Carousel({ id, title, intro, korean, products, more, center, children }: Props) {
   const { t } = useI18n();
   const trackRef = useRef<HTMLDivElement>(null);
   const [atStart, setAtStart] = useState(true);
@@ -54,7 +56,7 @@ export function Carousel({ id, title, intro, korean, products, more, children }:
 
   return (
     <section className="section" id={id} aria-labelledby={`${id}-title`}>
-      <div className="section__head">
+      <div className={center ? "section__head section__head--center" : "section__head"}>
         <div>
           <Korean className="ko--section">{korean}</Korean>
           <h2 id={`${id}-title`} className="section__title">
