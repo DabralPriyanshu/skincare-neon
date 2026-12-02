@@ -4686,16 +4686,6 @@ body {
     line-height: 1.3;
   }
 }
-/* Laptops and up: each promise on one line ("Shipped from Switzerland" no longer breaks); the columns size to their text. */
-@media (min-width: 1180px) {
-  .trust__list {
-    grid-template-columns: repeat(4, auto);
-    justify-content: space-between;
-  }
-  .trust__list li {
-    white-space: nowrap;
-  }
-}
 @media (max-width: 699px) {
   .hero__photo {
     aspect-ratio: 4 / 3;
