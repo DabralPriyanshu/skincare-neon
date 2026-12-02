@@ -180,6 +180,8 @@ export const en = {
     noPhoto: "No photo yet",
     photos: "Product photos",
     showPhoto: "Show photo {n} of {total}",
+    prevPhoto: "Previous photo",
+    nextPhoto: "Next photo",
   },
   bag: {
     title: "Your bag",

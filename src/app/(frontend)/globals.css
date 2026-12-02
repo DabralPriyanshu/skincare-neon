@@ -4050,6 +4050,48 @@ body {
   border-color: var(--rose);
   box-shadow: 0 0 0 1px var(--rose);
 }
+/* Previous / next arrows on the main photo, with a "3 / 12" counter. */
+.gallery__arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--pink-200);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--ink);
+  box-shadow: 0 6px 18px -8px rgba(173, 20, 87, 0.45);
+  transform: translateY(-50%);
+  cursor: pointer;
+  transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out);
+}
+.gallery__arrow:hover {
+  background: var(--rose);
+  color: #fff;
+}
+.gallery__arrow--prev {
+  left: 12px;
+}
+.gallery__arrow--next {
+  right: 12px;
+}
+.gallery__count {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  z-index: 2;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(26, 20, 24, 0.7);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
 .pdp__title {
   font-weight: 500;
 }

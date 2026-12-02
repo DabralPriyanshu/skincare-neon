@@ -179,6 +179,8 @@ export const de: Messages = {
     noPhoto: "Noch kein Foto",
     photos: "Produktfotos",
     showPhoto: "Foto {n} von {total} anzeigen",
+    prevPhoto: "Vorheriges Foto",
+    nextPhoto: "Nächstes Foto",
   },
   bag: {
     title: "Dein Warenkorb",
