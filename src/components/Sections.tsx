@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import type { CSSProperties } from "react";
 
 import { INGREDIENTS, REVIEWS } from "@/data/sample-content";
 import { fmt, plural } from "@/i18n/format";
@@ -17,6 +16,7 @@ import { HeartIcon, LeafIcon, PinIcon, ShieldIcon, StarIcon } from "./Icons";
 import { Korean } from "./Korean";
 import { NewsletterForm } from "./NewsletterForm";
 import { Price } from "./Price";
+import { ReviewSlider } from "./ReviewSlider";
 // Carefully curated · 100% authentic · Shipped from Switzerland · Clean beauty
 const TRUST_ICONS = [HeartIcon, ShieldIcon, PinIcon, LeafIcon];
 
@@ -365,36 +365,28 @@ function sampleReviews(t: Messages): ReviewItem[] {
   });
 }
 
-/**
- * Reviews drifting slowly left to right in an endless strip (paused on hover or keyboard focus, still for
- * people who prefer less motion). The list is repeated so the loop never shows a gap.
- */
+/** Reviews in a row the shopper moves themselves: arrows on wider screens, swipe on phones. No autoplay. */
 export async function Reviews({ reviews }: { reviews: ReviewItem[] }) {
   const { t } = await getI18n();
   const items = reviews.length ? reviews : sampleReviews(t);
   if (!items.length) return null;
-  // Enough copies to fill wide screens; the animation moves exactly one half of the track.
-  const half = Array.from({ length: Math.max(2, Math.ceil(8 / items.length)) }, () => items).flat();
   return (
     <section className="section reviews-band" id="reviews" aria-labelledby="rev-title">
-      <div className="section__head section__head--center">
-        <div>
-          <Korean className="ko--section">{SECTION_KO.reviews}</Korean>
-          <h2 id="rev-title" className="section__title">
-            {t.reviews.title}
-          </h2>
-        </div>
-      </div>
-      <div className="marquee" style={{ "--marquee-s": `${half.length * 9}s` } as CSSProperties}>
-        <ul className="marquee__track" role="list">
-          {[...half, ...half].map((r, i) => (
-            // Screen readers hear each review once; the repeats are only there to keep the strip moving.
-            <li key={i} aria-hidden={i >= items.length || undefined}>
-              <ReviewCard review={r} t={t} />
-            </li>
-          ))}
-        </ul>
-      </div>
+      <ReviewSlider
+        title={t.reviews.title}
+        head={
+          <div>
+            <Korean className="ko--section">{SECTION_KO.reviews}</Korean>
+            <h2 id="rev-title" className="section__title">
+              {t.reviews.title}
+            </h2>
+          </div>
+        }
+      >
+        {items.map((r, i) => (
+          <ReviewCard key={i} review={r} t={t} />
+        ))}
+      </ReviewSlider>
     </section>
   );
 }

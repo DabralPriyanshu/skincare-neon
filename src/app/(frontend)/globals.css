@@ -3759,6 +3759,69 @@ body {
   margin-inline: auto;
   padding-inline: var(--gutter);
 }
+/* Review slider: the band is full-bleed, so the row sets its own page width and gutters.
+   Phones: one card with the next peeking in (swipe). Tablets: two. Laptops and up: three. */
+.track--reviews {
+  max-width: var(--max);
+  margin-inline: auto;
+  gap: 20px;
+  padding-block: 8px 24px;
+}
+.track--reviews .track__item {
+  flex: 0 0 min(86%, 380px);
+}
+.track--reviews .rv {
+  width: 100%;
+}
+/* No scrollbar under the reviews: the arrows (and swiping on phones) move the row. */
+.track--reviews {
+  scrollbar-width: none;
+}
+.track--reviews::-webkit-scrollbar {
+  display: none;
+}
+/* Arrows beside the first and last visible review, at the cards' mid-height. Hidden on phones (swipe). */
+.rvslider {
+  position: relative;
+}
+.rvslider__arrow {
+  display: none;
+}
+@media (min-width: 700px) {
+  .rvslider__arrow {
+    position: absolute;
+    top: calc(50% - 8px);
+    z-index: 3;
+    display: grid;
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 8px 20px -10px rgba(173, 20, 87, 0.5);
+    transform: translateY(-50%);
+  }
+  /* The site-wide ring-button hover scales the button and spins its icon. Here that would drop the button
+     (the scale replaces the centring transform) and turn the arrow upright, so keep both in place. */
+  .rvslider__arrow:hover {
+    transform: translateY(-50%) scale(1.08);
+  }
+  .rvslider__arrow:hover svg {
+    transform: none;
+  }
+  .rvslider__arrow--left {
+    left: max(4px, calc((100vw - var(--max)) / 2 + var(--gutter) - 22px));
+  }
+  .rvslider__arrow--right {
+    right: max(4px, calc((100vw - var(--max)) / 2 + var(--gutter) - 22px));
+  }
+}
+@media (min-width: 700px) {
+  .track--reviews .track__item {
+    flex-basis: calc((100% - 20px) / 2);
+  }
+}
+@media (min-width: 1000px) {
+  .track--reviews .track__item {
+    flex-basis: calc((100% - 40px) / 3);
+  }
+}
 .marquee {
   overflow: hidden;
   padding-block: 8px 24px;
